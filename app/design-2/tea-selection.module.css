@@ -1,0 +1,84 @@
+.section {
+  padding: 5vw 6.8vw 7vw;
+  background: #d5cbb9;
+  color: #292921;
+  font-family: var(--font-roobert), sans-serif;
+}
+.eyebrow, .meta, .note {
+  font: 300 12px/1.5 var(--font-source-code), monospace;
+}
+.eyebrow { display: flex; justify-content: space-between; gap: 20px; padding-top: 18px; border-top: 1px solid currentColor; }
+.heading { display: flex; justify-content: space-between; align-items: flex-end; gap: 40px; margin: 55px 0 70px; }
+.heading h2 { margin: 0; font-size: clamp(64px, 9.5vw, 180px); line-height: .9; letter-spacing: -.065em; font-weight: 700; }
+.aside { width: 25%; min-width: 220px; }
+.aside p { margin: 0 0 32px; font-size: clamp(16px, 1.3vw, 23px); line-height: 1.4; letter-spacing: -.025em; }
+.link { display: flex; justify-content: space-between; align-items: center; gap: 32px; padding: 12px 0; border-bottom: 1px solid currentColor; font-size: 24px; }
+.link span { font-size: 34px; transition: transform .3s ease; }
+.grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
+.card { display: block; min-width: 0; border-top: 1px solid currentColor; padding-top: 12px; scroll-margin-top: 30px; }
+.meta { display: flex; justify-content: space-between; gap: 8px; }
+.photo { position: relative; aspect-ratio: 1; overflow: hidden; margin: 16px 0 24px; }
+.photo img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: contain; transform: scale(2.2); transition: transform .65s cubic-bezier(.2,.7,.2,1); }
+.name { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.name h3 { font-size: clamp(21px, 2vw, 36px); font-weight: 400; letter-spacing: -.045em; margin: 0; line-height: 1.1; }
+.name > span { font-size: 24px; }
+.note { margin: 10px 0 0; }
+.footer { display: flex; justify-content: space-between; gap: 24px; border-top: 1px solid currentColor; margin-top: 56px; padding-top: 20px; font-size: clamp(16px, 1.65vw, 26px); letter-spacing: -.025em; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  a.card:hover .photo img { transform: rotate(-7deg) scale(2.28); }
+  .link:hover span { transform: translate(4px, -4px); }
+}
+@media (max-width: 900px) {
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 36px; }
+  .heading { margin-block: 40px 50px; }
+}
+@media (max-width: 600px) {
+  .section { padding: 40px 6vw 60px; }
+  .eyebrow { font-size: 10px; }
+  .heading { align-items: flex-start; flex-direction: column; gap: 30px; }
+  .heading h2 { font-size: 19vw; }
+  .aside { width: 100%; }
+  .aside p { margin-bottom: 16px; }
+  .grid { gap: 30px 16px; }
+  .meta, .note { font-size: 10px; }
+  .meta { flex-direction: column; gap: 2px; }
+  .photo { margin: 8px 0 16px; }
+  .name h3 { font-size: 23px; }
+  .footer { flex-direction: column; gap: 12px; margin-top: 36px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .photo img, .link span { transition: none; }
+}
+
+.preview {
+  height: 100vh;
+  height: 100svh;
+  display: grid;
+  grid-template-rows: auto auto minmax(0, 1fr) auto;
+  gap: 2.5vh;
+  padding-block: 3vh;
+}
+.preview .eyebrow { padding-top: 10px; }
+.preview .heading { margin: 0; }
+.preview .heading h2 { font-size: min(8vw, 13vh); }
+.preview .aside p { margin-bottom: 14px; }
+.preview .grid { min-height: 0; grid-template-rows: minmax(0, 1fr); }
+.preview .card { min-height: 0; display: grid; grid-template-rows: auto minmax(0, 1fr) auto auto; }
+.preview .photo { min-height: 0; aspect-ratio: auto; margin: 8px 0 12px; }
+.preview .footer { margin-top: 0; padding-top: 12px; }
+@media (max-width: 900px) {
+  .preview .grid { grid-template-rows: repeat(2, minmax(0, 1fr)); gap: 16px 24px; }
+  .preview .name h3 { font-size: clamp(18px, 2.5vw, 26px); }
+}
+@media (max-width: 600px) {
+  .preview { gap: 14px; padding-block: 20px; }
+  .preview .heading { flex-direction: row; align-items: flex-end; gap: 16px; }
+  .preview .heading h2 { font-size: min(13vw, 10vh); }
+  .preview .aside { min-width: 0; width: 35%; }
+  .preview .aside p { display: none; }
+  .preview .link { font-size: 16px; gap: 8px; padding: 6px 0; }
+  .preview .link span { font-size: 24px; }
+  .preview .meta { flex-direction: row; font-size: 9px; }
+  .preview .note { font-size: 9px; margin-top: 5px; }
+  .preview .footer { font-size: 13px; gap: 6px; }
+}

@@ -1,0 +1,23 @@
+.tea-steps { position: relative; padding: 100px 24px 64px; background: #d5cbb9; color: #292921; font-family: var(--font-roobert), sans-serif; }
+.tea-steps-intro { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto 1fr; column-gap: 48px; padding-bottom: 5vw; }
+.tea-steps-intro h2 { grid-column: 1; }
+.tea-steps-intro > p { grid-column: 1; align-self: center; }
+.tea-steps-intro-image { grid-area: 1 / 2 / 3; place-self: center end; display: block; width: 56%; height: auto; margin-right: -24px; }
+.tea-steps-intro h2 { margin: 0 0 24px; font: 300 12px/1.4 var(--font-source-code), monospace; }
+.tea-steps-intro > p { max-width: 39ch; margin: 0; font-size: clamp(18px, 1.5vw, 26px); line-height: 1.25; letter-spacing: -.025em; }
+.tea-steps-list { list-style: none; padding: 0; margin: 0; }
+.tea-step { position: relative; display: grid; grid-template-columns: 15% 1fr 24%; grid-template-rows: auto 1fr; gap: 0 16px; min-height: 50svh; padding: 12px 0 48px; border-top: 1px solid #29292170; background: #d5cbb9; }
+.tea-step-number, .tea-step h3 { margin: 0; font-size: clamp(36px, 4vw, 76px); font-weight: 700; line-height: 1; letter-spacing: -.055em; }
+.tea-step-description { margin: 2px 0 0; max-width: 30ch; font-size: clamp(14px, 1.12vw, 20px); line-height: 1.22; letter-spacing: -.02em; }
+.tea-step-details { grid-column: 2; grid-row: 2; align-self: center; padding: 40px 0 0; }
+.tea-step-details p { margin: 0 0 18px; font: 300 10px/1.4 var(--font-source-code), monospace; }
+.tea-step-details ul { list-style: none; margin: 0; padding: 0; font-size: clamp(17px, 1.4vw, 25px); line-height: 1.25; letter-spacing: -.025em; }
+@media (max-width: 700px) {
+  .tea-steps { padding: 64px 20px 32px; }
+  .tea-steps-intro { grid-template-columns: 1fr; padding-bottom: 56px; }
+  .tea-steps-intro-image { grid-column: 1; grid-row: 3; width: 78%; margin-top: 32px; margin-right: -20px; }
+  .tea-step { grid-template-columns: 48px 1fr; gap: 24px 12px; min-height: 0; padding: 16px 0 40px; }
+  .tea-step-number, .tea-step h3 { font-size: clamp(30px, 8vw, 48px); }
+  .tea-step-description { grid-column: 2; grid-row: 2; max-width: 38ch; font-size: 15px; line-height: 1.4; }
+  .tea-step-details { grid-column: 2; grid-row: 3; padding: 0; }
+}

@@ -1,0 +1,31 @@
+.section { padding-top: clamp(48px, 6vw, 120px); background: #d5cbb9; color: #292921; font-family: var(--font-roobert), sans-serif; }
+.grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.card { position: relative; display: flex; flex-direction: column; min-width: 0; aspect-ratio: 3 / 4; padding: 20px; }
+.arrow { flex-shrink: 0; font-size: 22px; line-height: 1; transition: transform .3s ease; }
+.photo { position: relative; flex: 1; min-height: 0; overflow: hidden; }
+.photo img { object-fit: contain; transform: scale(1.65); transition: transform .6s ease; }
+.caption { position: relative; display: flex; justify-content: space-between; align-items: flex-end; gap: 14px; padding-top: 16px; }
+.caption h2 { margin: 0; font-size: clamp(14px, 1.15vw, 21px); font-weight: 600; text-transform: uppercase; letter-spacing: -.025em; }
+.caption p { margin: 7px 0 0; font-size: 12px; }
+.note { max-width: 90px; font: 300 10px/1.4 var(--font-source-code), monospace; text-align: right; }
+.catalog { display: flex; justify-content: space-between; align-items: center; padding: 18px 20px; font-size: 14px; }
+.catalog > span { font-size: 22px; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .card:hover .photo img { transform: scale(1.73) rotate(-5deg); }
+  .card:hover .arrow { transform: translate(2px, -2px); }
+}
+@media (max-width: 900px) {
+  .caption { align-items: flex-start; flex-direction: column; gap: 8px; }
+  .note { max-width: none; text-align: left; }
+  .caption { padding-right: 26px; }
+  .arrow { position: absolute; right: 0; top: 16px; }
+}
+@media (max-width: 600px) {
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .card { padding: 14px; }
+  .caption p { font-size: 10px; }
+  .note { font-size: 9px; }
+  .arrow { font-size: 20px; }
+  .catalog { padding-inline: 14px; }
+}
+@media (prefers-reduced-motion: reduce) { .photo img, .arrow { transition: none; } }

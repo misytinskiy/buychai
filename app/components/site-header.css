@@ -1,0 +1,65 @@
+.site-header {
+  position: absolute;
+  z-index: 3;
+  inset: 0 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  padding: clamp(40px, 4vw, 80px) 3.1vw 0;
+  color: #403535;
+}
+.site-logo { font: 700 35px/1 var(--font-roobert), sans-serif; letter-spacing: -.035em; }
+.site-header-right { display: flex; align-items: flex-start; gap: clamp(48px, 5.2vw, 100px); padding-top: 5px; }
+.site-header button {
+  position: relative;
+  display: block;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #403535;
+  font-family: var(--font-source-code), monospace;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.6;
+  cursor: pointer;
+}
+.site-languages { display: flex; gap: 10px; }
+.site-languages button { text-transform: lowercase; }
+.site-nav { display: flex; flex-direction: column; align-items: flex-start; gap: 0; min-width: 75px; }
+.site-nav button { text-transform: uppercase; text-align: left; }
+.site-header button::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 2px;
+  left: 0;
+  height: .5px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform .38s cubic-bezier(.22, 1, .36, 1);
+}
+.site-header button:hover::after,
+.site-header button:focus-visible::after,
+.site-languages button[aria-pressed="true"]::after { transform: scaleX(1); }
+.site-dialog { width: min(420px, calc(100vw - 40px)); margin: auto; padding: 40px; border: 1px solid #40353540; background: var(--background); color: var(--ink); }
+.site-dialog::backdrop { background: #40353545; }
+.site-dialog h2 { margin: 0 24px 20px 0; font: 700 28px/1.2 var(--font-roobert), sans-serif; }
+.site-dialog p { margin: 0; font: 400 15px/1.6 var(--font-raleway), sans-serif; }
+.site-dialog-close { position: absolute; top: 12px; right: 18px; padding: 0; border: 0; background: transparent; font-size: 28px; cursor: pointer; }
+@media (max-width: 600px) {
+  .site-header { padding: max(32px, env(safe-area-inset-top)) 24px 0; gap: 20px; }
+  .site-logo { font-size: 28px; }
+  .site-header button { font-size: 14px; }
+  .site-header-right { gap: 24px; }
+  .site-languages { gap: 8px; }
+  .site-nav { min-width: 65px; }
+}
+@media (max-width: 380px) {
+  .site-header { padding-inline: 18px; }
+  .site-header-right { flex-direction: column; gap: 20px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .site-header button::after { transition: none; }
+}

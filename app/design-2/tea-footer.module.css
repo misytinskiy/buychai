@@ -1,0 +1,33 @@
+.footer {
+  padding: 0 6.8vw 24px;
+  background: #d5cbb9;
+  color: #292921;
+  font-family: var(--font-roobert), sans-serif;
+}
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 48px;
+  padding-top: 28px;
+  border-top: 1px solid currentColor;
+}
+.label, .bottom { font: 300 12px/1.5 var(--font-source-code), monospace; }
+.message p { margin: 28px 0 0; font-size: clamp(36px, 4.8vw, 80px); font-weight: 700; line-height: 1.02; letter-spacing: -.05em; }
+.navigation { width: 25%; min-width: 230px; display: grid; }
+.navigation a { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 14px 0; border-bottom: 1px solid currentColor; font-size: clamp(16px, 1.4vw, 24px); }
+.navigation a:first-child { padding-top: 0; }
+.navigation a span { transition: transform .25s ease; }
+.wordmark { display: block; width: fit-content; margin: 6vw auto 3vw; font-weight: 700; font-size: 24.5vw; line-height: .9; letter-spacing: -.055em; }
+.bottom { display: flex; justify-content: space-between; gap: 20px; border-top: 1px solid currentColor; padding-top: 18px; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .navigation a:hover span { transform: translateY(-3px); }
+}
+@media (max-width: 600px) {
+  .footer { padding: 0 6vw 20px; }
+  .top { flex-direction: column; gap: 32px; padding-top: 20px; }
+  .message p { margin-top: 18px; }
+  .navigation { width: 100%; min-width: 0; }
+  .wordmark { margin-block: 48px 24px; }
+  .bottom { font-size: 9px; gap: 12px; }
+}
