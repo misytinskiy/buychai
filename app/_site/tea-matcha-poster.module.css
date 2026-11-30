@@ -33,7 +33,7 @@
   justify-content: space-between;
   gap: 24px;
   padding: 0 4vw 3vw;
-  font: 400 clamp(13px, 1.35vw, 22px)/1.5 var(--font-source-code), monospace;
+  font: 400 16px var(--font-source-code), monospace;
 }
 .intro p { margin: 0; }
 .link {
@@ -68,7 +68,7 @@
   .section { min-height: 85svh; }
   .topline { padding: 24px 5vw 0; gap: 16px; font-size: 9px; }
   .topline span:last-child { text-align: right; }
-  .intro { flex-direction: column; align-items: flex-start; gap: 28px; padding: 0 5vw 10vw; }
+  .intro { flex-direction: column; align-items: flex-start; gap: 20px; padding: 0 5vw 10vw; }
 }
 @media (prefers-reduced-motion: reduce) {
   .link::after { transition: none; }

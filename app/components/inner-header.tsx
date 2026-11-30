@@ -1,5 +1,6 @@
 "use client";
 
+import MobileNavigation from "./mobile-navigation";
 import Link from "next/link";
 import CartTrigger from "../_site/cart-trigger";
 import { useCart } from "../_site/cart-store";
@@ -27,5 +28,6 @@ export default function InnerHeader({ current }: InnerHeaderProps) {
         </Link>
       </div>
     </nav>
+    <MobileNavigation labels={["Каталог", "B2B", "Блог", "Контакты"]} />
   </header>;
 }

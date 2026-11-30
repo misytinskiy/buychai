@@ -1,5 +1,6 @@
 "use client";
 
+import MobileNavigation from "./mobile-navigation";
 import Link from "next/link";
 import CartTrigger from "../_site/cart-trigger";
 import { useCart } from "../_site/cart-store";
@@ -44,6 +45,7 @@ export default function SiteHeader() {
             </div>
           </nav>
         </div>
+        <MobileNavigation labels={content.menu} languages={<div className="site-languages" role="group" aria-label={content.languages}>{(["en", "ru", "kz"] as const).map(item => <button type="button" key={item} aria-pressed={language === item} onClick={() => changeLanguage(item)}>{item}</button>)}</div>} />
       </header>
       <dialog className="site-dialog" ref={dialog} onClick={event => { if (event.target === event.currentTarget) dialog.current?.close(); }} aria-labelledby="section-title">
         <button className="site-dialog-close" type="button" aria-label={content.close} onClick={() => dialog.current?.close()}>×</button>

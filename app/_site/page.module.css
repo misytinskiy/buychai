@@ -16,7 +16,7 @@
 }
 
 .hero :global(.site-header) {
-  padding: 4.5vw 4.6vw 0 4.17vw;
+  padding: 2.5vw 4vw 0 4.17vw;
 }
 
 .hero :global(.site-logo) {
@@ -74,6 +74,10 @@
   .hero :global(.site-header-right) { flex-direction: row; flex-wrap: wrap; gap: 16px; padding-top: 2px; }
   .hero :global(.site-nav) { justify-content: flex-end; gap: 14px; margin-left: auto; }
   .wordmark { font-size: 26vw; }
+
+  .heroPhoto {
+    background: #191c12 url(/mainBg.jpg) 34% / cover no-repeat;
+  }
 }
 @media (max-width: 380px) {
   .hero :global(.site-header-right) { flex-direction: column; }

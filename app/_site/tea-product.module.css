@@ -8,7 +8,7 @@
 .titleRow h1.longTitle { font-size: clamp(64px, 8vw, 135px); }
 .titleRow > p { flex-shrink: 0; margin: 12px 0 0; text-transform: uppercase; font: 300 14px/1.5 var(--font-source-code), monospace; }
 .composition { display: grid; grid-template-columns: 26fr 41fr 33fr; align-items: center; gap: 2vw; margin-top: 12px; }
-.story h2 { max-width: 12ch; font-size: clamp(25px, 2.7vw, 44px); line-height: 1.05; letter-spacing: -.035em; margin: 0 0 22px; }
+.story h2 { max-width: 20ch; font-size: clamp(25px, 2.7vw, 44px); line-height: 1.05; letter-spacing: -.035em; margin: 0 0 22px; }
 .story p, .story dl { max-width: 32ch; font-size: clamp(15px, 1.25vw, 20px); line-height: 1.5; margin: 0; }
 .story .facts { margin-top: 24px; }
 .facts > div { display: flex; flex-wrap: wrap; column-gap: .4em; padding-block: 8px; border-top: 1px solid color-mix(in srgb, currentColor 25%, transparent); }
@@ -18,7 +18,7 @@
 .photo { aspect-ratio: 1; width: 100%; overflow: hidden; }
 .photo img { width: 100%; height: 100%; object-fit: cover; transform: scale(2); }
 .purchase h2 { font-size: clamp(22px, 2vw, 32px); letter-spacing: -.03em; line-height: 1.15; margin: 0 0 28px; }
-.price { font-size: clamp(23px, 2.2vw, 36px); font-weight: 700; letter-spacing: -.03em; margin: 0 0 28px; }
+.price { font-size: clamp(23px, 2.2vw, 36px); font-weight: 500; letter-spacing: -.03em; margin: 0 0 28px; }
 .weights { border: 0; padding: 0; margin: 0 0 28px; display: flex; gap: 12px; }
 .weights legend { font: 300 11px/1.4 var(--font-source-code), monospace; margin-bottom: 10px; }
 .weights label { position: relative; flex: 1; cursor: pointer; }
@@ -46,23 +46,23 @@
 .kicker { font: 300 12px var(--font-source-code), monospace; }
 .dialog .order { margin-top: 28px; }
 @media (max-width: 1000px) { .composition { grid-template-columns: 1fr 1fr; gap: 24px; } .photo { grid-column: 1; grid-row: 1; } .purchase { grid-column: 2; grid-row: 1; } .story { grid-column: 1 / -1; } .story h2, .story p { max-width: none; } .titleRow > p { font-size: 11px; } }
-@media (max-width: 600px) { .page { padding: 0 5vw 40px; } .header { gap: 16px; flex-wrap: wrap; padding-top: 20px; } .logo { font-size: 29px; } .header nav { order: 3; width: 100%; gap: 22px; font-size: 14px; padding-bottom: 12px; } .back { font-size: 13px; } .breadcrumb { font-size: 10px; gap: 8px; margin: 22px 0; } .titleRow { flex-direction: column-reverse; gap: 12px; } .titleRow h1, .titleRow h1.longTitle { font-size: clamp(50px, 13vw, 78px); overflow-wrap: anywhere; } .titleRow > p { margin: 0; } .composition { display: flex; flex-direction: column; gap: 28px; margin-top: 10px; } .photo { order: 0; max-width: 400px; } .purchase { order: 1; width: 100%; } .story { order: 2; width: 100%; margin-top: 12px; } .purchase h2 { margin-bottom: 16px; } .price { font-size: 28px; margin-bottom: 22px; } .weights { margin-bottom: 20px; } .story ul { margin-top: 20px; } .information { margin-top: 36px; } .tabs { gap: 20px; } .tabs button { font-size: 20px; } }
+@media (max-width: 600px) { .page { padding: 0 5vw 60px; } .header { gap: 16px; flex-wrap: wrap; padding-top: 20px; } .logo { font-size: 29px; } .header nav { order: 3; width: 100%; gap: 22px; font-size: 14px; padding-bottom: 12px; } .back { font-size: 13px; } .breadcrumb { font-size: 10px; gap: 8px; margin: 0 0 22px; } .titleRow { flex-direction: column-reverse; gap: 12px; } .titleRow h1, .titleRow h1.longTitle { font-size: clamp(50px, 13vw, 78px); overflow-wrap: anywhere; } .titleRow > p { margin: 0; } .composition { display: flex; flex-direction: column; gap: 28px; margin-top: 10px; } .photo { order: 0; max-width: 400px; } .purchase { order: 1; width: 100%; } .story { order: 2; width: 100%; margin-top: 36px; } .purchase h2 { display: none; } .price { font-size: 28px; margin-bottom: 22px; } .weights { margin-bottom: 20px; } .story ul { margin-top: 20px; } .information { margin-top: 60px; } .tabs { gap: 20px; } .tabs button { font-size: 20px; } }
 
 @media (min-width: 1001px) {
   .page { height: 100vh; height: 100svh; min-height: 0; padding-bottom: 2svh; display: grid; grid-template-rows: 9svh minmax(0, 1fr); }
   .header { min-height: 0; }
   .overview { min-height: 0; display: grid; grid-template-rows: auto auto minmax(0, 1fr) auto; gap: 1.5svh; }
   .breadcrumb { margin: 0; font-size: min(13px, 1.7svh); }
-  .titleRow h1 { font-size: min(10.5vw, 15svh, 174px); }
+  .titleRow h1 { font-size: min(10.5vw, 9svh, 174px); }
   .titleRow h1.longTitle { font-size: min(8vw, 13svh, 135px); }
   .titleRow > p { margin-top: 1svh; font-size: min(14px, 1.8svh); }
   .composition { min-height: 0; margin-top: 0; }
   .photo { width: min(100%, 45svh); justify-self: center; }
-  .story h2 { font-size: min(2.7vw, 4.5svh, 44px); margin-bottom: 2svh; }
-  .story p, .story dl { font-size: min(1.25vw, 2.1svh, 20px); line-height: 1.4; }
+  .story h2 { font-size: min(2vw, 3.4svh, 32px); margin-bottom: 2svh; }
+  .story p, .story dl { font-size: min(1.25vw, 1.9svh, 20px); line-height: 1.4; }
   .story ul { margin-top: 2.5svh; font-size: min(17px, 2.2svh); }
-  .purchase h2 { font-size: min(2vw, 3.4svh, 32px); margin-bottom: 2.5svh; }
-  .price { font-size: min(2.2vw, 3.8svh, 36px); margin-bottom: 2.5svh; }
+  .purchase h2 { font-size: min(2vw, 3.4svh, 32px); margin-bottom: 1svh; }
+  .price { font-size: min(1.25vw, 1.9svh, 20px); margin-bottom: 2.5svh; }
   .weights { margin-bottom: 2.5svh; }
   .weights legend { margin-bottom: 1svh; }
   .weights span { padding-block: 1.4svh; font-size: min(17px, 2.2svh); }
@@ -75,11 +75,12 @@
 /* Real supplier names and descriptions may be considerably longer than demo copy. */
 .titleRow h1 { overflow-wrap: anywhere; min-width: 0; }
 @media (min-width: 1001px) { .page > header { min-height: 0; } }
-@media (max-width: 600px) { .page > header { margin-inline: -5vw; } }
-.photo img { object-fit: contain; }
+@media (max-width: 600px) { .page > header { margin-inline: -5vw; } .story h2 {margin: 0 0 10px;} .story .facts {margin-top:10px;} .delivery {display:none;} }
+.photo img { object-fit: contain; .facts {margin-top:10px;}  }
+
 @media (min-width: 1001px) {
  .titleRow h1.longTitle { font-size: min(4.6vw, 7svh, 84px); }
- .titleRow > p { max-width: 18ch; }
+ .titleRow > p { max-width: 23ch; }
  .story { max-height: 100%; overflow: auto; }
  .information > p { height: 6em; min-height: 0; overflow: auto; padding-right: 12px; white-space: pre-line; }
 }
@@ -88,4 +89,13 @@
 @media (min-width: 1001px) {
   .page { height: auto; min-height: 100svh; grid-template-rows: 9svh auto; }
   .overview { height: 89svh; }
+}
+
+.breadcrumbCategory { display: none; }
+@media (max-width: 600px) {
+  .breadcrumb { flex-wrap: nowrap; align-items: center; }
+  .breadcrumb [aria-current="page"] { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .breadcrumbCategory { display: block; flex: none; max-width: 42%; margin-left: auto; text-align: right; text-transform: uppercase; font-size: 11px; line-height: 1.5; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .titleRow > p { display: none; }
+  .titleRow { flex-direction: row; }
 }

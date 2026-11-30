@@ -77,3 +77,8 @@
 @media (prefers-reduced-motion: reduce) {
   .site-header button::after, .site-nav > a::after, .site-actions a::after { transition: none; }
 }
+@media(max-width:760px){
+.site-header{padding:24px 4vw 0;align-items:center;flex-wrap:nowrap;gap:12px}
+.site-header-right{display:none}
+.site-logo{font-size:32px}
+}

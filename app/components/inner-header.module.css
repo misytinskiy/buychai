@@ -15,3 +15,4 @@
 @media(max-width:520px){.nav{justify-content:flex-start;width:100%;margin-left:0}.actions{margin-left:auto}}
 @media(max-width:380px){.nav{gap:10px}}
 @media(prefers-reduced-motion:reduce){.nav>a::after,.actions a::after{transition:none}}
+@media(max-width:760px){.header{flex-wrap:nowrap;gap:12px;padding:20px 5vw;min-height:84px}.nav{display:none}.logo{font-size:32px}}

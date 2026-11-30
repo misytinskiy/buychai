@@ -1,0 +1,20 @@
+.mobile{display:none}
+@media(max-width:760px){.mobile{display:flex;align-items:center;gap:8px;margin-left:auto}}
+.mobile .icon{position:relative;display:grid;place-items:center;width:36px;height:44px;padding:4px;border:0;background:transparent;color:inherit;cursor:pointer}
+.mobile .icon::after{display:none}
+.icon svg{width:27px;height:27px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.count{position:absolute;right:-2px;top:0;font:10px var(--font-roobert);background:var(--ink);color:var(--background);border-radius:50%;min-width:15px;text-align:center}
+.dialog{position:fixed;inset:0;box-sizing:border-box;width:100%;max-width:none;height:100dvh;max-height:none;margin:0;padding:max(24px,env(safe-area-inset-top)) 6vw max(28px,env(safe-area-inset-bottom));border:0;background:var(--background);color:var(--ink);font-family:var(--font-roobert),sans-serif;overflow-y:auto}
+.dialog[open]{display:flex;flex-direction:column}
+.dialog::backdrop{background:rgb(0 0 0 / .22)}
+.top{display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:32px;font-weight:700;letter-spacing:-.035em}
+.links{margin:48px 0 32px;display:grid}
+.links a{display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-bottom:1px solid currentColor;font-size:clamp(30px,8vw,44px);line-height:1.15;letter-spacing:-.035em}
+.links a:first-child{border-top:1px solid currentColor}
+.links span{font-size:28px}
+.bottom{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;font-size:18px}
+.caption{margin: auto 0 0;padding-top:50px;font:12px var(--font-source-code),monospace}
+.icon:focus-visible,.dialog a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.mobile .dialog button{color:var(--ink)}
+.mobile .dialog .top button,.mobile .dialog .bottom button{color:var(--ink)}
