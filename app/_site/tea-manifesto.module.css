@@ -1,0 +1,95 @@
+.section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: calc(100svh + 80px);
+  padding: 3vw 2vw;
+  background: var(--background);
+  color: var(--ink);
+}
+.text {
+  width: 100%;
+  margin: 0;
+  font: 700 7.2vw / 1.06 var(--font-roobert), sans-serif;
+  letter-spacing: -.045em;
+}
+.line {
+  width: 90%;
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  --spread: 1;
+  justify-content: flex-start;
+  gap: calc(.08em + (var(--rest-gap, .2em) - .08em) * var(--spread));
+  min-height: 1.12em;
+  white-space: nowrap;
+}
+.line > span { flex-shrink: 0; }
+.line [data-fit-word] {
+  --word-tracking: calc(var(--base-tracking, -.045em) + var(--tracking-extra, 0px) * var(--spread));
+  letter-spacing: var(--word-tracking);
+  /* CSS includes tracking after the last glyph; remove it at the edge. */
+  margin-inline-end: calc(-1 * var(--word-tracking));
+}
+.today { --base-tracking: .005em; }
+.line [data-end-stop] { margin-inline-end: 0; }
+.endStop { letter-spacing: 0; }
+.oolong { --base-tracking: .035em; }
+.tomorrow { --base-tracking: -.1em; }
+.puer { --base-tracking: -.04em; }
+.then { --base-tracking: -.015em; }
+.jasmine { --base-tracking: -.076em; }
+.line img {
+  display: block;
+  flex-shrink: 0;
+  object-fit: contain;
+}
+.leaves { width: 2.5em; height: 1.05em; transform: rotate(-8deg); }
+.cup { width: 1.8em; height: 1.05em; }
+.teapot { width: 1.9em; height: 1.12em; }
+.petals { width: 1.2em; height: 1.05em; transform: rotate(12deg); }
+.blend { width: 1.15em; height: 1.05em; }
+
+
+@media (max-width: 700px) {
+  .section { min-height: 65svh; padding: 24px 3vw 36px; }
+}
+
+.object {
+  position: relative;
+  display: block;
+  flex: 0 0 auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font: inherit;
+  line-height: inherit;
+  color: inherit;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.objectVisual { position: relative; display: block; pointer-events: none; }
+.object:focus-visible { outline: 1px solid currentColor; outline-offset: 5px; border-radius: 12px; }
+.steam {
+  position: absolute;
+  left: 7%;
+  top: 16%;
+  width: 25%;
+  height: 50%;
+  pointer-events: none;
+}
+.steam > span {
+  position: absolute;
+  bottom: 0;
+  width: 30%;
+  height: 100%;
+  opacity: 0;
+  border-left: 2px solid #fff8e8;
+  border-radius: 50%;
+  filter: blur(2px);
+}
+.steam > span:nth-child(2) { left: 30%; height: 80%; }
+.steam > span:nth-child(3) { left: 60%; height: 65%; }
+@media (prefers-reduced-motion: reduce) {
+  .steam { display: none; }
+}

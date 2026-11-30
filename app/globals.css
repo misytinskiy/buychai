@@ -1,4 +1,4 @@
-:root { --background: #d1c6b4; --ink: #403535; }
+:root { --background: #e3f2af; --ink: #3c3c31; }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--background); color: var(--ink); font-family: var(--font-raleway), sans-serif; -webkit-font-smoothing: antialiased; }
 button, a { -webkit-tap-highlight-color: transparent; }

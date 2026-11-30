@@ -1,0 +1,21 @@
+.section{width:100%;color:var(--ink)}
+.panels{display:flex;min-height:100svh}
+.panel{box-sizing:border-box;display:flex;flex-direction:column;min-width:0;flex:1 1 0;padding:clamp(18px,2vw,40px) clamp(16px,1.5vw,30px);color:inherit;text-decoration:none;transition:flex-grow .8s cubic-bezier(.22,1,.36,1);overflow:clip}
+.panel[data-active=true]{flex-grow:2.2}
+.panel[data-tone=lime]{background:#d7e88a}
+.panel[data-tone=charcoal]{background:#272727;color:#f4eddf}
+.panel[data-tone=pink]{background:#dfb2c0}
+.panel[data-tone=cream]{background:#e8e1d6}
+.photo{height:43svh;min-height:220px;overflow:hidden;flex:none;margin-bottom:clamp(24px,2.1vw,42px)}
+.photo svg{display:block;width:100%;height:100%}
+.panel h2{font:700 clamp(24px,2.15vw,42px)/1.02 var(--font-roobert),sans-serif;text-transform:uppercase;letter-spacing:-.045em;margin:0 0 24px;overflow-wrap:normal;transition:font-size .8s cubic-bezier(.22,1,.36,1);max-width:12ch}
+.panel[data-active=true] h2{font-size:clamp(38px,4.6vw,88px)}
+.panel p{font:400 clamp(14px,1.1vw,20px)/1.45 var(--font-roobert),sans-serif;margin:0 0 36px;max-width:40ch}
+.arrow{display:block;margin-top:auto;padding-top:20px;width:28px;height:44px;flex:none}
+.arrow svg{width:100%;height:100%;stroke:currentColor;stroke-width:1.6}
+.panel[data-active=true] .arrow svg{animation:arrow-hop 1.7s ease-in-out infinite}
+.panel:focus-visible{outline:3px solid currentColor;outline-offset:-8px}
+@keyframes arrow-hop{0%,100%{transform:translateY(0)}50%{transform:translateY(9px)}}
+@media(max-width:900px){.panels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.panel{padding:24px}.photo{height:300px;min-height:0}.panel h2,.panel[data-active=true] h2{font-size:36px}.panel p{font-size:16px}}
+@media(max-width:550px){.panels{grid-template-columns:1fr}.panel{padding:28px 6vw}.photo{height:65vw}.panel h2,.panel[data-active=true] h2{font-size:44px;max-width:14ch}.panel p{margin-bottom:20px}.arrow{height:34px;padding-top:10px}}
+@media(prefers-reduced-motion:reduce){.panel,.panel h2{transition:none}.panel[data-active=true] .arrow svg{animation:none}}

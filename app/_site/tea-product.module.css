@@ -1,0 +1,91 @@
+.page { min-height: 100svh; padding: 0 3.6vw 4vw; color: var(--ink); background: var(--background); font-family: var(--font-roobert), sans-serif; }
+.page > header { margin-inline: -3.6vw; }
+.page button { cursor: pointer; border: 0; background: none; padding: 0; }
+.breadcrumb { display: flex; flex-wrap: wrap; gap: 12px; margin: 24px 0 28px; font: 300 13px/1.5 var(--font-source-code), monospace; }
+.breadcrumb a { opacity: .65; }
+.titleRow { display: flex; align-items: flex-start; justify-content: space-between; gap: 24px; }
+.titleRow h1 { margin: 0; font-size: clamp(72px, 10.5vw, 174px); font-weight: 700; line-height: .95; letter-spacing: -.055em; }
+.titleRow h1.longTitle { font-size: clamp(64px, 8vw, 135px); }
+.titleRow > p { flex-shrink: 0; margin: 12px 0 0; text-transform: uppercase; font: 300 14px/1.5 var(--font-source-code), monospace; }
+.composition { display: grid; grid-template-columns: 26fr 41fr 33fr; align-items: center; gap: 2vw; margin-top: 12px; }
+.story h2 { max-width: 12ch; font-size: clamp(25px, 2.7vw, 44px); line-height: 1.05; letter-spacing: -.035em; margin: 0 0 22px; }
+.story p, .story dl { max-width: 32ch; font-size: clamp(15px, 1.25vw, 20px); line-height: 1.5; margin: 0; }
+.story .facts { margin-top: 24px; }
+.facts > div { display: flex; flex-wrap: wrap; column-gap: .4em; padding-block: 8px; border-top: 1px solid color-mix(in srgb, currentColor 25%, transparent); }
+.facts dt::after { content: ":"; }
+.facts dd { margin: 0; overflow-wrap: anywhere; }
+.story ul { list-style: none; display: flex; flex-wrap: wrap; gap: 20px; padding: 0; margin: 30px 0 0; font-size: 17px; font-weight: 700; }
+.photo { aspect-ratio: 1; width: 100%; overflow: hidden; }
+.photo img { width: 100%; height: 100%; object-fit: cover; transform: scale(2); }
+.purchase h2 { font-size: clamp(22px, 2vw, 32px); letter-spacing: -.03em; line-height: 1.15; margin: 0 0 28px; }
+.price { font-size: clamp(23px, 2.2vw, 36px); font-weight: 700; letter-spacing: -.03em; margin: 0 0 28px; }
+.weights { border: 0; padding: 0; margin: 0 0 28px; display: flex; gap: 12px; }
+.weights legend { font: 300 11px/1.4 var(--font-source-code), monospace; margin-bottom: 10px; }
+.weights label { position: relative; flex: 1; cursor: pointer; }
+.weights input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.weights span { display: block; text-align: center; padding: 12px 8px; background: #cbbfae; font-size: 17px; }
+.weights input:checked + span { background: var(--ink); color: var(--background); }
+.weights input:focus-visible + span { outline: 2px solid var(--ink); outline-offset: 4px; }
+.actions { display: flex; gap: 16px; align-items: stretch; }
+.quantity { display: flex; align-items: center; gap: 10px; }
+.quantity button { width: 30px; min-height: 44px; font-size: 24px; }
+.quantity button:disabled { opacity: .25; cursor: default; }
+.quantity output { min-width: 20px; text-align: center; font-size: 19px; }
+.page .order { display: block; background: var(--ink); color: var(--background); text-align: center; padding: 17px 18px; font-size: 18px; font-weight: 700; flex: 1; }
+.page .delivery { margin-top: 30px; font: 300 13px/1.5 var(--font-source-code), monospace; text-align: left; }
+.information { margin-top: 26px; max-width: 1100px; scroll-margin: 30px; }
+.tabs { display: flex; flex-wrap: wrap; gap: 32px; }
+.tabs button { font-size: clamp(23px, 2.5vw, 38px); font-weight: 700; letter-spacing: -.03em; opacity: .45; }
+.tabs button[aria-selected=true] { opacity: 1; }
+.information > p { margin: 22px 0 0; font: 300 clamp(14px, 1.25vw, 19px)/1.6 var(--font-source-code), monospace; min-height: 4.8em; }
+.dialog { width: min(90vw, 520px); padding: 40px; border: 0; color: var(--ink); background: var(--background); font-family: var(--font-roobert), sans-serif; }
+.dialog::backdrop { background: color-mix(in srgb, var(--ink) 50.2%, transparent); backdrop-filter: blur(5px); }
+.dialog h2 { font-size: 42px; letter-spacing: -.04em; margin: 20px 0; }
+.dialog p { line-height: 1.5; }
+.page .close { position: absolute; top: 10px; right: 20px; font-size: 32px; }
+.kicker { font: 300 12px var(--font-source-code), monospace; }
+.dialog .order { margin-top: 28px; }
+@media (max-width: 1000px) { .composition { grid-template-columns: 1fr 1fr; gap: 24px; } .photo { grid-column: 1; grid-row: 1; } .purchase { grid-column: 2; grid-row: 1; } .story { grid-column: 1 / -1; } .story h2, .story p { max-width: none; } .titleRow > p { font-size: 11px; } }
+@media (max-width: 600px) { .page { padding: 0 5vw 40px; } .header { gap: 16px; flex-wrap: wrap; padding-top: 20px; } .logo { font-size: 29px; } .header nav { order: 3; width: 100%; gap: 22px; font-size: 14px; padding-bottom: 12px; } .back { font-size: 13px; } .breadcrumb { font-size: 10px; gap: 8px; margin: 22px 0; } .titleRow { flex-direction: column-reverse; gap: 12px; } .titleRow h1, .titleRow h1.longTitle { font-size: clamp(50px, 13vw, 78px); overflow-wrap: anywhere; } .titleRow > p { margin: 0; } .composition { display: flex; flex-direction: column; gap: 28px; margin-top: 10px; } .photo { order: 0; max-width: 400px; } .purchase { order: 1; width: 100%; } .story { order: 2; width: 100%; margin-top: 12px; } .purchase h2 { margin-bottom: 16px; } .price { font-size: 28px; margin-bottom: 22px; } .weights { margin-bottom: 20px; } .story ul { margin-top: 20px; } .information { margin-top: 36px; } .tabs { gap: 20px; } .tabs button { font-size: 20px; } }
+
+@media (min-width: 1001px) {
+  .page { height: 100vh; height: 100svh; min-height: 0; padding-bottom: 2svh; display: grid; grid-template-rows: 9svh minmax(0, 1fr); }
+  .header { min-height: 0; }
+  .overview { min-height: 0; display: grid; grid-template-rows: auto auto minmax(0, 1fr) auto; gap: 1.5svh; }
+  .breadcrumb { margin: 0; font-size: min(13px, 1.7svh); }
+  .titleRow h1 { font-size: min(10.5vw, 15svh, 174px); }
+  .titleRow h1.longTitle { font-size: min(8vw, 13svh, 135px); }
+  .titleRow > p { margin-top: 1svh; font-size: min(14px, 1.8svh); }
+  .composition { min-height: 0; margin-top: 0; }
+  .photo { width: min(100%, 45svh); justify-self: center; }
+  .story h2 { font-size: min(2.7vw, 4.5svh, 44px); margin-bottom: 2svh; }
+  .story p, .story dl { font-size: min(1.25vw, 2.1svh, 20px); line-height: 1.4; }
+  .story ul { margin-top: 2.5svh; font-size: min(17px, 2.2svh); }
+  .purchase h2 { font-size: min(2vw, 3.4svh, 32px); margin-bottom: 2.5svh; }
+  .price { font-size: min(2.2vw, 3.8svh, 36px); margin-bottom: 2.5svh; }
+  .weights { margin-bottom: 2.5svh; }
+  .weights legend { margin-bottom: 1svh; }
+  .weights span { padding-block: 1.4svh; font-size: min(17px, 2.2svh); }
+  .purchase .order { padding: 1.8svh 12px; font-size: min(18px, 2.4svh); }
+  .page .delivery { margin-top: 2.5svh; font-size: min(13px, 1.8svh); }
+  .information { margin-top: 0; max-width: 1100px; }
+  .tabs button { font-size: min(2.5vw, 4svh, 38px); }
+  .information > p { margin-top: 1.5svh; font-size: min(1.25vw, 1.9svh, 19px); line-height: 1.5; min-height: 4.5em; }
+}
+/* Real supplier names and descriptions may be considerably longer than demo copy. */
+.titleRow h1 { overflow-wrap: anywhere; min-width: 0; }
+@media (min-width: 1001px) { .page > header { min-height: 0; } }
+@media (max-width: 600px) { .page > header { margin-inline: -5vw; } }
+.photo img { object-fit: contain; }
+@media (min-width: 1001px) {
+ .titleRow h1.longTitle { font-size: min(4.6vw, 7svh, 84px); }
+ .titleRow > p { max-width: 18ch; }
+ .story { max-height: 100%; overflow: auto; }
+ .information > p { height: 6em; min-height: 0; overflow: auto; padding-right: 12px; white-space: pre-line; }
+}
+
+/* Keep the original first screen proportions while allowing content below it. */
+@media (min-width: 1001px) {
+  .page { height: auto; min-height: 100svh; grid-template-rows: 9svh auto; }
+  .overview { height: 89svh; }
+}

@@ -1,0 +1,19 @@
+{
+  "tool": "built-in image_gen",
+  "transparent_background": true,
+  "temporary": true,
+  "images": [
+    {
+      "file": "everyday.png",
+      "prompt": "Product photography asset, single round shallow transparent glass dish containing bright green matcha powder, a small loose mound with fine natural powder texture. EXACT straight overhead orthographic top view, circle not ellipse, no perspective. Complete dish centered, occupying 82 percent of square image, generous equal transparent margins. Photorealistic detailed fine tea powder, clear subtle glass rim, soft neutral studio light, minimal contact shadow. True transparent background. No text, labels, utensils, leaves, extra objects, packaging or backdrop. This is the everyday variant of a matching set of three temporary ecommerce product photos for BUYCHAI. Consistent clear round glass dish and scale, vibrant natural matcha green."
+    },
+    {
+      "file": "ceremonial.png",
+      "prompt": "Product photography asset, single round shallow transparent glass dish containing bright green matcha powder, a neat smooth mound with one gentle curved scoop impression. EXACT straight overhead orthographic top view, circle not ellipse, no perspective. Complete dish centered, occupying 82 percent of square image, generous equal transparent margins. Photorealistic detailed fine tea powder, clear subtle glass rim, soft neutral studio light, minimal contact shadow. True transparent background. No text, labels, utensils, leaves, extra objects, packaging or backdrop. This is the ceremonial variant of a matching set of three temporary ecommerce product photos for BUYCHAI. Consistent clear round glass dish and scale, vibrant natural matcha green."
+    },
+    {
+      "file": "blend.png",
+      "prompt": "Product photography asset, single round shallow transparent glass dish containing bright green matcha powder, a smooth level surface of powder with a faint circular swirl. EXACT straight overhead orthographic top view, circle not ellipse, no perspective. Complete dish centered, occupying 82 percent of square image, generous equal transparent margins. Photorealistic detailed fine tea powder, clear subtle glass rim, soft neutral studio light, minimal contact shadow. True transparent background. No text, labels, utensils, leaves, extra objects, packaging or backdrop. This is the blend variant of a matching set of three temporary ecommerce product photos for BUYCHAI. Consistent clear round glass dish and scale, vibrant natural matcha green."
+    }
+  ]
+}

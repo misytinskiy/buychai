@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import localFont from "next/font/local";
 import { Source_Code_Pro } from "next/font/google";
 import "./globals.css";
+import CartDrawer from "./_site/cart-drawer";
 
 const roobert = localFont({
   src: [
@@ -18,7 +19,7 @@ const raleway = localFont({
   display: "swap",
 });
 const sourceCode = Source_Code_Pro({
-  weight: "300",
+  weight: ["300", "500", "600"],
   subsets: ["latin", "cyrillic"],
   variable: "--font-source-code",
   display: "swap",
@@ -30,5 +31,5 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en" className={`${roobert.variable} ${raleway.variable} ${sourceCode.variable}`}><body>{children}</body></html>;
+  return <html lang="en" className={`${roobert.variable} ${raleway.variable} ${sourceCode.variable}`}><body>{children}<CartDrawer /></body></html>;
 }

@@ -1,0 +1,10 @@
+.card{display:flex;flex-direction:column;min-width:0;scroll-margin-top:32px;color:var(--ink);font-family:var(--font-roobert),sans-serif}
+.photo{display:grid;place-items:center;position:relative;width:100%;aspect-ratio:1.15;overflow:hidden}
+.photo img{display:block;width:78%;height:78%;object-fit:contain;transition:transform .4s ease}
+.presentationPhoto img{position:absolute;width:138%;height:auto;max-width:none}
+.photo>div{width:68%;height:68%;min-height:0}
+.caption{flex:1;padding:16px 0 18px}
+.title{margin:0;font-size:clamp(20px,1.8vw,30px);font-weight:700;line-height:1.15;letter-spacing:-.035em;overflow-wrap:anywhere}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.photo:hover img{transform:scale(1.035)}}
+@media(max-width:600px){.photo{aspect-ratio:1.2}.caption{padding:8px 0 16px}.title{font-size:25px}}
+@media(prefers-reduced-motion:reduce){.photo img{transition:none}}

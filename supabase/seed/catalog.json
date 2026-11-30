@@ -1,0 +1,4407 @@
+{
+  "products": [
+    {
+      "id": "assortment-007",
+      "slug": "makinoshiro",
+      "name": "Makinoshiro",
+      "kind": "Матча",
+      "original_name": "槇の白",
+      "region": "Japan, Kyoto",
+      "harvest": "весна 2026",
+      "description": "Японский матча Makinoshiro. В линейке Yamamasa Koyamaen это чай для усутя с заметной терпкостью; подходит и для кулинарии. Производитель данной партии требует подтверждения.",
+      "description_basis": "type_reference",
+      "brewing": "Отправная точка для усутя: 1,5 г на 70 мл воды около 80 °C; предварительно просейте и взбивайте около 15 секунд.",
+      "brewing_basis": "type_reference",
+      "note": "Матча / усутя",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 7,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-008",
+      "slug": "tsuyu-no-shiro",
+      "name": "Tsuyu No Shiro",
+      "kind": "Матча",
+      "original_name": "露の白",
+      "region": "Japan, Shizuoka",
+      "harvest": "весна 2026",
+      "description": "Матча — тонко измельчённый зелёный чай. Его взбивают с водой, а не настаивают и процеживают.",
+      "description_basis": "type_reference",
+      "brewing": "Базовый способ для матча: просейте 2 г, добавьте 60 мл воды 80 °C и взбивайте венчиком около 15 секунд. Пропорции можно скорректировать по вкусу.",
+      "brewing_basis": "type_reference",
+      "note": "Порошковый зелёный чай",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 8,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-009",
+      "slug": "tokusen",
+      "name": "Tokusen",
+      "kind": "Матча",
+      "original_name": "特選",
+      "region": "Japan, Shizuoka",
+      "harvest": "весна 2026",
+      "description": "Матча — тонко измельчённый зелёный чай. Его взбивают с водой, а не настаивают и процеживают.",
+      "description_basis": "type_reference",
+      "brewing": "Базовый способ для матча: просейте 2 г, добавьте 60 мл воды 80 °C и взбивайте венчиком около 15 секунд. Пропорции можно скорректировать по вкусу.",
+      "brewing_basis": "type_reference",
+      "note": "Порошковый зелёный чай",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 9,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-010",
+      "slug": "premium-grade",
+      "name": "Premium grade",
+      "kind": "Матча",
+      "original_name": null,
+      "region": "Japan, Shizuoka",
+      "harvest": "весна 2026",
+      "description": "Матча — тонко измельчённый зелёный чай. Его взбивают с водой, а не настаивают и процеживают.",
+      "description_basis": "type_reference",
+      "brewing": "Базовый способ для матча: просейте 2 г, добавьте 60 мл воды 80 °C и взбивайте венчиком около 15 секунд. Пропорции можно скорректировать по вкусу.",
+      "brewing_basis": "type_reference",
+      "note": "Порошковый зелёный чай",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 10,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-011",
+      "slug": "china-blend",
+      "name": "China blend",
+      "kind": "Матча",
+      "original_name": null,
+      "region": "China",
+      "harvest": "весна 2026",
+      "description": "Матча — тонко измельчённый зелёный чай. Его взбивают с водой, а не настаивают и процеживают.",
+      "description_basis": "type_reference",
+      "brewing": "Базовый способ для матча: просейте 2 г, добавьте 60 мл воды 80 °C и взбивайте венчиком около 15 секунд. Пропорции можно скорректировать по вкусу.",
+      "brewing_basis": "type_reference",
+      "note": "Порошковый зелёный чай",
+      "flavors": [],
+      "image": null,
+      "retail": false,
+      "published": true,
+      "sort_order": 11,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-012",
+      "slug": "fukami-blend",
+      "name": "Fukami blend",
+      "kind": "Матча",
+      "original_name": null,
+      "region": "Japan, Shizuoka",
+      "harvest": "весна 2026",
+      "description": "Матча — тонко измельчённый зелёный чай. Его взбивают с водой, а не настаивают и процеживают.",
+      "description_basis": "type_reference",
+      "brewing": "Базовый способ для матча: просейте 2 г, добавьте 60 мл воды 80 °C и взбивайте венчиком около 15 секунд. Пропорции можно скорректировать по вкусу.",
+      "brewing_basis": "type_reference",
+      "note": "Порошковый зелёный чай",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 12,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-013",
+      "slug": "standard-grade",
+      "name": "Standard grade",
+      "kind": "Матча",
+      "original_name": null,
+      "region": "Japan, Shizuoka",
+      "harvest": "весна 2026",
+      "description": "Матча — тонко измельчённый зелёный чай. Его взбивают с водой, а не настаивают и процеживают.",
+      "description_basis": "type_reference",
+      "brewing": "Базовый способ для матча: просейте 2 г, добавьте 60 мл воды 80 °C и взбивайте венчиком около 15 секунд. Пропорции можно скорректировать по вкусу.",
+      "brewing_basis": "type_reference",
+      "note": "Порошковый зелёный чай",
+      "flavors": [],
+      "image": null,
+      "retail": false,
+      "published": true,
+      "sort_order": 13,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-014",
+      "slug": "hojicha-dark",
+      "name": "Hojicha Dark",
+      "kind": "Матча",
+      "original_name": null,
+      "region": "Japan, Shizuoka",
+      "harvest": "весна 2026",
+      "description": "Ходзича — обжаренный японский зелёный чай. Порошковую форму используют для латте и десертов; обжарка придаёт ей тёплый, поджаристый характер.",
+      "description_basis": "type_reference",
+      "brewing": null,
+      "brewing_basis": null,
+      "note": "Обжаренный чай",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 14,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-015",
+      "slug": "anchan-poroshok",
+      "name": "Анчан порошок",
+      "kind": "Матча",
+      "original_name": null,
+      "region": null,
+      "harvest": null,
+      "description": "Порошок анчана для ярких синих напитков. Добавление кислого компонента, например лимонного сока, меняет оттенок настоя на фиолетовый.",
+      "description_basis": "type_reference",
+      "brewing": null,
+      "brewing_basis": null,
+      "note": "Синий цвет / напитки",
+      "flavors": [],
+      "image": null,
+      "retail": false,
+      "published": true,
+      "sort_order": 15,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-016",
+      "slug": "ube",
+      "name": "Убе",
+      "kind": "Матча",
+      "original_name": null,
+      "region": null,
+      "harvest": null,
+      "description": "Убе в ассортименте ингредиентов для напитков. Состав, форма продукта и дозировка уточняются у поставщика.",
+      "description_basis": "pending_supplier",
+      "brewing": null,
+      "brewing_basis": null,
+      "note": "Матча",
+      "flavors": [],
+      "image": null,
+      "retail": false,
+      "published": true,
+      "sort_order": 16,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-017",
+      "slug": "fioletovyy-batat",
+      "name": "Фиолетовый батат",
+      "kind": "Матча",
+      "original_name": null,
+      "region": null,
+      "harvest": null,
+      "description": "Фиолетовый батат в ассортименте ингредиентов для напитков. Состав, форма продукта и дозировка уточняются у поставщика.",
+      "description_basis": "pending_supplier",
+      "brewing": null,
+      "brewing_basis": null,
+      "note": "Матча",
+      "flavors": [],
+      "image": null,
+      "retail": false,
+      "published": true,
+      "sort_order": 17,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-019",
+      "slug": "lao-shou-mey",
+      "name": "Лао Шоу Мэй",
+      "kind": "Белый чай",
+      "original_name": "老寿眉白茶",
+      "region": null,
+      "harvest": "лето 2010",
+      "description": "Аромат: луговые травы, мед, баня. Вкус: кисло-сладкий, сухофруктовый, банный.",
+      "description_basis": "supplier",
+      "brewing": "4 грамм на 300 воды, 95-100 градусов, 3-4 минуты",
+      "brewing_basis": "supplier",
+      "note": "Белый чай",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 19,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-020",
+      "slug": "shou-mey-2015",
+      "name": "Шоу Мэй 2015",
+      "kind": "Белый чай",
+      "original_name": "寿眉茶白茶",
+      "region": null,
+      "harvest": "лето 2015",
+      "description": "Аромат: луговые травы, мед, баня. Вкус: кисло-сладкий, сухофруктовый, банный.",
+      "description_basis": "supplier",
+      "brewing": "4 грамм на 300 воды, 95-100 градусов, 3-4 минуты",
+      "brewing_basis": "supplier",
+      "note": "Белый чай",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 20,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-021",
+      "slug": "baylu-shou-mey-2019-limonnyy",
+      "name": "Байлу Шоу Мэй 2019 Лимонный",
+      "kind": "Белый чай",
+      "original_name": "白露寿眉白茶",
+      "region": null,
+      "harvest": null,
+      "description": "Шоу Мэй — листовой белый чай с более насыщенным настоем, чем у почечных белых чаёв. Состав лимонной версии и год урожая уточняются.",
+      "description_basis": "type_reference",
+      "brewing": "4 грамм на 300 воды, 95-100 градусов, 3-4 минуты",
+      "brewing_basis": "supplier",
+      "note": "Белый чай",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 21,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-022",
+      "slug": "bay-mudan",
+      "name": "Бай Мудань",
+      "kind": "Белый чай",
+      "original_name": "白牡丹白茶",
+      "region": null,
+      "harvest": "весна 2026",
+      "description": "Бай Мудань, или «Белый пион», — белый чай из почек и листьев, который проходит завяливание и сушку.",
+      "description_basis": "type_reference",
+      "brewing": "3 грамм на 300 воды, 90 градусов, 3-4 минуты",
+      "brewing_basis": "supplier",
+      "note": "Белый чай",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 22,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-023",
+      "slug": "ya-bao",
+      "name": "Я Бао",
+      "kind": "Белый чай",
+      "original_name": "芽苞白茶",
+      "region": null,
+      "harvest": "весна 2026",
+      "description": "Я Бао — чай из почек. В ассортименте BUYCHAI представлен в разделе белого чая. Точный вид сырья и вкусовой профиль партии уточняются.",
+      "description_basis": "pending_supplier",
+      "brewing": "3 грамм на 300 воды, 90 градусов, 3-4 минуты",
+      "brewing_basis": "supplier",
+      "note": "Белый чай",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 23,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-026",
+      "slug": "chaotsin-lyuy-cha-sencha",
+      "name": "Чаоцин Люй Ча (сенча)",
+      "kind": "Зелёный чай",
+      "original_name": "炒青绿茶",
+      "region": null,
+      "harvest": "весна 2026",
+      "description": "Чаоцин - одна из техник прогрева зеленого чая, при которой чай проходит этап фиксации в воке. Таким образом останавливается окисление чайного листа, а контакт с горячей поверхностью вока дает чаю характерные ноты карамелизации, например ноты каштана, орехов, выпечки и т.д. Но при этом сохраняются привычные зеленому чаю ноты свежей зелени и бобов.",
+      "description_basis": "supplier",
+      "brewing": "3 грамм на 300 воды, 80 градусов, 3-4 минуты",
+      "brewing_basis": "supplier",
+      "note": "Зелёный чай",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 26,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-027",
+      "slug": "moli-khua-cha-tszyuan-pyao-syue",
+      "name": "Моли Хуа Ча («Цзюань Пяо Сюэ»)",
+      "kind": "Зелёный чай",
+      "original_name": "茉莉花茶",
+      "region": null,
+      "harvest": "весна 2026",
+      "description": "Этот зеленый чай был ароматизирован натуральными цветами жасмина в провинции Сычуань по традиционной технологии «Пяо Сюэ», которая зародилась еще в династию Сун(с 960 по 1279). Чай ароматизируется летними цветами жасмина до 6и раз, в результате чего в готовом чае отчетливо чувствуются ноты цветов жасмина, переходящее в долгое послевкусие. Сочетание с базой в виде чая обработанным методом Чаоцин(обжаривание на воке) - дает теплый бисквитно-цветочно-бобовый профиль.",
+      "description_basis": "supplier",
+      "brewing": "75-85 градусов, 3 г на 300 воды, 3-4 минуты. Также можно заваривать методом колд-брю (от 1 до 8 часов).",
+      "brewing_basis": "supplier",
+      "note": "Зелёный чай",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 27,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-028",
+      "slug": "zhichzhao-lyuy-cha-byvsh-e-shen",
+      "name": "Жичжао Люй Ча(бывш Е-шен)",
+      "kind": "Зелёный чай",
+      "original_name": "野生绿茶",
+      "region": null,
+      "harvest": "весна 2026",
+      "description": "Жичжао Люй Ча - один из самых северных зеленых чаев Китая, растущий в провинции Шаньдун. Благодаря более холодному климату, чайные листья созревают дольше и накапливают в себе больше вкуса и полезных веществ. Что дает во вкусе плотную текстуру, отчетлывый вкус умами, в букете орехи, стручковый горох, долгое освежающее послевкусие и возращающаяся сладость.",
+      "description_basis": "supplier",
+      "brewing": "3 грамм на 300 воды, 80 градусов, 3-4 минуты",
+      "brewing_basis": "supplier",
+      "note": "Зелёный чай",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 28,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-029",
+      "slug": "sencha-asamushi",
+      "name": "Сенча Асамуши",
+      "kind": "Зелёный чай",
+      "original_name": null,
+      "region": "Japan, Shizuoka",
+      "harvest": "весна 2026",
+      "description": "Мы нашли этот чай в Японии, преф. Сидзуока. Сидзуока - является лидером по производсву зеленого чая в Японии. Плодородные почвы и горный ландшафт дают возможность выращивать зеленый и черный чай элитного уровня . 浅蒸し煎茶 (asamushi sencha), это чай легкого пропаривания, то есть чай обработан паром около 30 секунд, после чего идет этап сминания. Такая обработка делает готовый чай легким, более свежим, травянистым, с характерным умами и долгим послевкусием.",
+      "description_basis": "supplier",
+      "brewing": "60-70 градусов. 4-5г к 300 воды, 3 минуты",
+      "brewing_basis": "supplier",
+      "note": "Зелёный чай",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 29,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-030",
+      "slug": "lun-tszin",
+      "name": "Лун Цзин",
+      "kind": "Зелёный чай",
+      "original_name": "龙井绿茶",
+      "region": null,
+      "harvest": "зима 2026",
+      "description": "Дун Сяо Я Люй Лунцзин - мелкопочечный зимний Лунцзин. Чай собран и почек и первых листочков и обработан в традиционной технике обжаривания на воке, сам чай был собран зимой и имеет легкий профиль без лишней горечи и освежающим послевкучием.",
+      "description_basis": "supplier",
+      "brewing": "3 грамм на 300 воды, 80 градусов, 3-4 минуты",
+      "brewing_basis": "supplier",
+      "note": "Зелёный чай",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 30,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-033",
+      "slug": "molochnyy-ulun",
+      "name": "Молочный улун",
+      "kind": "Улуны",
+      "original_name": "奶香乌龙",
+      "region": null,
+      "harvest": null,
+      "description": "Молочный улун — чай со сливочным характером. У разных производителей такой профиль получают по-разному; наличие ароматизатора и состав этой партии уточняются.",
+      "description_basis": "pending_supplier",
+      "brewing": "3 грамм на 300 воды, 95-100 градусов, 3-4 минуты",
+      "brewing_basis": "supplier",
+      "note": "Сливочный профиль",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 33,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-034",
+      "slug": "te-guan-in-khua-syan",
+      "name": "Те гуань инь Хуа Сян",
+      "kind": "Улуны",
+      "original_name": "铁观音花香",
+      "region": null,
+      "harvest": "Осень 2026",
+      "description": "Те Гуань Инь Хуа Сян — улун с акцентом на цветочный аромат. Для этого стиля характерны свежесть и светлый настой.",
+      "description_basis": "type_reference",
+      "brewing": "3 грамм на 300 воды, 95-100 градусов, 3-4 минуты",
+      "brewing_basis": "supplier",
+      "note": "Цветочный аромат",
+      "flavors": [
+        "Цветочный"
+      ],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 34,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-035",
+      "slug": "tsinsin-ulun",
+      "name": "Цинсин улун",
+      "kind": "Улуны",
+      "original_name": "清心乌龙",
+      "region": null,
+      "harvest": "Весна 2026",
+      "description": "Цинсин — сорт чайного растения, используемый для тайваньских улунов. Для светлой обработки характерен мягкий цветочный профиль.",
+      "description_basis": "type_reference",
+      "brewing": "3 грамм на 300 воды, 95-100 градусов, 3-4 минуты",
+      "brewing_basis": "supplier",
+      "note": "Цветочный профиль",
+      "flavors": [
+        "Цветочный"
+      ],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 35,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-036",
+      "slug": "dun-din",
+      "name": "Дун Дин",
+      "kind": "Улуны",
+      "original_name": "冻顶乌龙",
+      "region": null,
+      "harvest": "Весна 2026",
+      "description": "Дун Дин — тайваньский улун, традиционно связанный с Лугу. Его характер раскрывается через окисление и прогрев листа.",
+      "description_basis": "type_reference",
+      "brewing": "Для заваривания проливами: 3 г на 150 мл воды 95–100 °C; первый настой около 40 секунд. Дальше подбирайте время по вкусу.",
+      "brewing_basis": "type_reference",
+      "note": "Тайваньский стиль",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 36,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-037",
+      "slug": "gaba-alishan",
+      "name": "Габа Алишань",
+      "kind": "Улуны",
+      "original_name": "阿里山佳葉龍茶",
+      "region": null,
+      "harvest": "Весна 2026",
+      "description": "Габа-улун проходит обработку в среде с ограниченным доступом кислорода. В таком чае могут проявляться фруктовые и хлебные оттенки.",
+      "description_basis": "type_reference",
+      "brewing": "3 грамм на 300 воды, 95-100 градусов, 3-4 минуты",
+      "brewing_basis": "supplier",
+      "note": "Габа-обработка",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 37,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-038",
+      "slug": "da-khun-pao-chzhun-kho",
+      "name": "Да Хун Пао Чжун Хо",
+      "kind": "Улуны",
+      "original_name": "大红袍 中火",
+      "region": null,
+      "harvest": "Осень 2026",
+      "description": "Да Хун Пао Чжун Хо — вариант утёсного улуна со средним прогревом. В этом стиле сочетаются аромат листа и тёплые ноты обжарки.",
+      "description_basis": "type_reference",
+      "brewing": "3 грамм на 300 воды, 95-100 градусов, 3-4 минуты",
+      "brewing_basis": "supplier",
+      "note": "Средний прогрев",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 38,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-039",
+      "slug": "da-khun-pao",
+      "name": "Да Хун Пао",
+      "kind": "Улуны",
+      "original_name": "大红袍",
+      "region": null,
+      "harvest": "Осень 2026",
+      "description": "Да Хун Пао — известный стиль утёсного улуна из Уишань. Прогрев формирует насыщенный аромат; профиль зависит от сырья и купажа.",
+      "description_basis": "type_reference",
+      "brewing": "4 грамм на 300 воды, 95-100 градусов, 3-4 минуты",
+      "brewing_basis": "supplier",
+      "note": "Утёсный улун",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 39,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-040",
+      "slug": "fenkhuan-dantsun",
+      "name": "Фэнхуан Даньцун",
+      "kind": "Улуны",
+      "original_name": "凤凰单丛",
+      "region": null,
+      "harvest": "Весна 2026",
+      "description": "Фэнхуан Даньцун — семейство гуандунских улунов с выразительными цветочными и фруктовыми ароматами.",
+      "description_basis": "type_reference",
+      "brewing": "3 грамм на 300 воды, 90-95 градусов, 3-4 минуты",
+      "brewing_basis": "supplier",
+      "note": "Цветы / фрукты",
+      "flavors": [
+        "Цветочный",
+        "Фруктовый"
+      ],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 40,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-041",
+      "slug": "yashi-syan-dantsun",
+      "name": "Яши Сян Даньцун",
+      "kind": "Улуны",
+      "original_name": "鸭屎香单丛",
+      "region": null,
+      "harvest": "Зима 2025",
+      "description": "Яши Сян — разновидность Фэнхуан Даньцуна с ярким цветочным ароматом и мягким сладковатым послевкусием.",
+      "description_basis": "type_reference",
+      "brewing": "3 грамм на 300 воды, 90-95 градусов, 3-4 минуты",
+      "brewing_basis": "supplier",
+      "note": "Цветочный аромат",
+      "flavors": [
+        "Цветочный"
+      ],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 41,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-043",
+      "slug": "dyan-khun-syue-ya-moroznaya-pochka",
+      "name": "Дянь Хун Сюэ Я Морозная почка",
+      "kind": "Красный чай",
+      "original_name": "滇红雪芽红茶",
+      "region": null,
+      "harvest": null,
+      "description": "Дянь Хун — юньнаньский красный чай с насыщенным мягким настоем. Версия «Морозная почка» представлена в ассортименте как Сюэ Я; детали сырья уточняются.",
+      "description_basis": "type_reference",
+      "brewing": "3 грамм на 300 воды, 95-100 градусов, 3-4 минуты",
+      "brewing_basis": "supplier",
+      "note": "Юньнаньский красный чай",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 43,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-044",
+      "slug": "dyan-khun-mao-fen",
+      "name": "Дянь Хун Мао Фэн",
+      "kind": "Красный чай",
+      "original_name": "滇红毛峰红茶",
+      "region": null,
+      "harvest": null,
+      "description": "Дянь Хун Мао Фэн относится к юньнаньским красным чаям. Для этой группы характерны насыщенность и мягкость настоя.",
+      "description_basis": "type_reference",
+      "brewing": "3 грамм на 300 воды, 95-100 градусов, 3-4 минуты",
+      "brewing_basis": "supplier",
+      "note": "Юньнаньский красный чай",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 44,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-045",
+      "slug": "tszin-tszyun-mey",
+      "name": "Цзинь Цзюнь Мэй",
+      "kind": "Красный чай",
+      "original_name": null,
+      "region": null,
+      "harvest": null,
+      "description": "Цзинь Цзюнь Мэй — почечный красный чай, развившийся из традиции Сяо Чжуна. Для стиля характерны медовые, цветочные и фруктовые оттенки.",
+      "description_basis": "type_reference",
+      "brewing": "3 грамм на 300 воды, 85-90 градусов, 3-4 минуты",
+      "brewing_basis": "supplier",
+      "note": "Мёд / цветы",
+      "flavors": [
+        "Цветочный",
+        "Фруктовый"
+      ],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 45,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-046",
+      "slug": "syao-chzhun",
+      "name": "Сяо Чжун",
+      "kind": "Красный чай",
+      "original_name": null,
+      "region": null,
+      "harvest": null,
+      "description": "Сяо Чжун — традиционный китайский красный чай. Существуют копчёные и некопчёные варианты; обработку этой партии уточняем.",
+      "description_basis": "type_reference",
+      "brewing": null,
+      "brewing_basis": null,
+      "note": "Красный чай",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 46,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-047",
+      "slug": "aylao-shaykhun",
+      "name": "Айлао Шайхун",
+      "kind": "Красный чай",
+      "original_name": null,
+      "region": null,
+      "harvest": null,
+      "description": "Айлао Шайхун — красный чай, название которого указывает на горы Айлао и солнечную сушку. Данные конкретной партии требуют подтверждения.",
+      "description_basis": "type_reference",
+      "brewing": null,
+      "brewing_basis": null,
+      "note": "Красный чай",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 47,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-048",
+      "slug": "tsinsin-khun-cha",
+      "name": "Цинсин Хун Ча",
+      "kind": "Красный чай",
+      "original_name": null,
+      "region": null,
+      "harvest": null,
+      "description": "Цинсин Хун Ча — красный чай из сырья сорта Цинсин. Регион, обработка и вкусовой профиль партии уточняются.",
+      "description_basis": "pending_supplier",
+      "brewing": null,
+      "brewing_basis": null,
+      "note": "Красный чай",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 48,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-050",
+      "slug": "keniya-op",
+      "name": "Кения OP",
+      "kind": "Чёрный чай",
+      "original_name": null,
+      "region": "Африка",
+      "harvest": null,
+      "description": "Классический черный чай с Кенийских плантаций. глубокий, плотный вкус с выраженной терпкостью оттенками мёда, карамели и сухофруктов. Отлично сочетается с молоком.",
+      "description_basis": "supplier",
+      "brewing": "3 грамм на 300 воды, 95-100 градусов, 3-4 минуты",
+      "brewing_basis": "supplier",
+      "note": "Чёрный чай",
+      "flavors": [],
+      "image": null,
+      "retail": false,
+      "published": true,
+      "sort_order": 50,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-051",
+      "slug": "assam",
+      "name": "Ассам",
+      "kind": "Чёрный чай",
+      "original_name": null,
+      "region": null,
+      "harvest": null,
+      "description": "Ассам — индийский чёрный чай. Данные о плантации, сорте листа и партии уточняются.",
+      "description_basis": "pending_supplier",
+      "brewing": "3 грамм на 300 воды, 95-100 градусов, 3-4 минуты",
+      "brewing_basis": "supplier",
+      "note": "Чёрный чай",
+      "flavors": [],
+      "image": null,
+      "retail": false,
+      "published": true,
+      "sort_order": 51,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-052",
+      "slug": "erl-grey",
+      "name": "Эрл Грей",
+      "kind": "Чёрный чай",
+      "original_name": null,
+      "region": null,
+      "harvest": null,
+      "description": "Эрл Грей — чёрный чай с бергамотовым ароматом. Состав ароматизации конкретной партии уточняется.",
+      "description_basis": "pending_supplier",
+      "brewing": "3 грамм на 300 воды, 95-100 градусов, 3-4 минуты",
+      "brewing_basis": "supplier",
+      "note": "Бергамот / цитрус",
+      "flavors": [
+        "Фруктовый"
+      ],
+      "image": null,
+      "retail": false,
+      "published": true,
+      "sort_order": 52,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-054",
+      "slug": "gu-shu-shen-puer",
+      "name": "Гу Шу Шэн Пуэр",
+      "kind": "Пуэр",
+      "original_name": "古树生普洱",
+      "region": null,
+      "harvest": null,
+      "description": "Шэн пуэр — чай, который меняется при хранении. Обозначение «Гу Шу» относится к старым деревьям; возраст сырья этой партии требует подтверждения.",
+      "description_basis": "type_reference",
+      "brewing": "3 грамм на 300 воды, 88-95 градусов, 3-4 минуты",
+      "brewing_basis": "supplier",
+      "note": "Шэн пуэр",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 54,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-055",
+      "slug": "shu-puer-guntin",
+      "name": "Шу Пуэр Гунтин",
+      "kind": "Пуэр",
+      "original_name": "熟普洱宫廷",
+      "region": null,
+      "harvest": null,
+      "description": "Гунтин — мелколистовая градация шу пуэра с высоким содержанием почек. Шу пуэр проходит ускоренную ферментацию и даёт тёмный насыщенный настой.",
+      "description_basis": "type_reference",
+      "brewing": "5 грамм на 300 воды, 95-100 градусов, 3-4 минуты",
+      "brewing_basis": "supplier",
+      "note": "Шу пуэр / почки",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 55,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-056",
+      "slug": "shu-puer-chzhan-syan",
+      "name": "Шу Пуэр Чжан Сян",
+      "kind": "Пуэр",
+      "original_name": "熟普洱樟香",
+      "region": null,
+      "harvest": null,
+      "description": "Шу пуэр — чай, прошедший ускоренную ферментацию. У версии Чжан Сян название указывает на камфорный ароматический профиль.",
+      "description_basis": "type_reference",
+      "brewing": "5 грамм на 300 воды, 95-100 градусов, 3-4 минуты",
+      "brewing_basis": "supplier",
+      "note": "Шу пуэр",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 56,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-059",
+      "slug": "gornyy",
+      "name": "Горный",
+      "kind": "Травы, цветы и сборы",
+      "original_name": null,
+      "region": "Россия",
+      "harvest": null,
+      "description": "Авторский сбор BUYCHAI. Подробный состав и рекомендации по приготовлению уточняются — поможем подобрать напиток под ваш вкус.",
+      "description_basis": "pending_supplier",
+      "brewing": null,
+      "brewing_basis": null,
+      "note": "Травы, цветы и сборы",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 59,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-060",
+      "slug": "taezhnyy",
+      "name": "Таежный",
+      "kind": "Травы, цветы и сборы",
+      "original_name": null,
+      "region": "Россия",
+      "harvest": null,
+      "description": "Авторский сбор BUYCHAI. Подробный состав и рекомендации по приготовлению уточняются — поможем подобрать напиток под ваш вкус.",
+      "description_basis": "pending_supplier",
+      "brewing": null,
+      "brewing_basis": null,
+      "note": "Травы, цветы и сборы",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 60,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-061",
+      "slug": "uspokaivayuschiy",
+      "name": "Успокаивающий",
+      "kind": "Травы, цветы и сборы",
+      "original_name": null,
+      "region": "Россия",
+      "harvest": null,
+      "description": "Авторский сбор BUYCHAI. Подробный состав и рекомендации по приготовлению уточняются — поможем подобрать напиток под ваш вкус.",
+      "description_basis": "pending_supplier",
+      "brewing": null,
+      "brewing_basis": null,
+      "note": "Травы, цветы и сборы",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 61,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-062",
+      "slug": "raushan",
+      "name": "Раушан",
+      "kind": "Травы, цветы и сборы",
+      "original_name": null,
+      "region": "Россия",
+      "harvest": null,
+      "description": "Авторский сбор BUYCHAI. Подробный состав и рекомендации по приготовлению уточняются — поможем подобрать напиток под ваш вкус.",
+      "description_basis": "pending_supplier",
+      "brewing": null,
+      "brewing_basis": null,
+      "note": "Травы, цветы и сборы",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 62,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-063",
+      "slug": "ivan-chay",
+      "name": "Иван- чай",
+      "kind": "Травы, цветы и сборы",
+      "original_name": null,
+      "region": "Россия",
+      "harvest": null,
+      "description": "Иван-чай — напиток из кипрея. Его вкус зависит от обработки листа; степень ферментации данной партии уточняется.",
+      "description_basis": "type_reference",
+      "brewing": null,
+      "brewing_basis": null,
+      "note": "Травяной напиток",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 63,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-064",
+      "slug": "grechishnyy-chay-ku-tsyao",
+      "name": "Гречишный чай Ку Цяо",
+      "kind": "Травы, цветы и сборы",
+      "original_name": null,
+      "region": "Китай",
+      "harvest": null,
+      "description": "Гречиха татарская (Китай, Сычуань). Аромат: свежая выпечка, овсяное печенье, жареные орехи, злаки, ваниль, теплый хлеб. Вкус: мягкий, сладковатый, обволакивающий, хлебно-ореховый, согревающий, без горечи и терпкости (без кофеина).",
+      "description_basis": "supplier",
+      "brewing": "6-9 грамм на 300 воды, 95-100 градусов, 3-4 минуты",
+      "brewing_basis": "supplier",
+      "note": "Травы, цветы и сборы",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 64,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-065",
+      "slug": "roybush",
+      "name": "Ройбуш",
+      "kind": "Травы, цветы и сборы",
+      "original_name": null,
+      "region": "Африка",
+      "harvest": null,
+      "description": "Ройбуш — южноафриканский травяной напиток без кофеина. Для него характерны мягкие древесные и ореховые оттенки.",
+      "description_basis": "type_reference",
+      "brewing": "Базовая рекомендация для ройбуша: вода 100 °C, настаивание около 5 минут. Количество сырья — по инструкции на упаковке.",
+      "brewing_basis": "type_reference",
+      "note": "Мягкий / древесный",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 65,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-066",
+      "slug": "karkade",
+      "name": "Каркаде",
+      "kind": "Травы, цветы и сборы",
+      "original_name": null,
+      "region": "Египет",
+      "harvest": null,
+      "description": "Каркаде — настой гибискуса с выразительной кислинкой и рубиновым цветом. Его можно подавать горячим или со льдом.",
+      "description_basis": "type_reference",
+      "brewing": "Вода 100 °C, настаивание около 5 минут. Для холодной подачи охладите готовый настой.",
+      "brewing_basis": "type_reference",
+      "note": "Кислинка / рубиновый настой",
+      "flavors": [
+        "Фруктовый"
+      ],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 66,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-067",
+      "slug": "sagan-daylya",
+      "name": "Саган-дайля",
+      "kind": "Травы, цветы и сборы",
+      "original_name": null,
+      "region": "Россия",
+      "harvest": null,
+      "description": "Саган-дайля — ароматное растение, которое используют как добавку к чаю. У него интенсивный характер, поэтому способ приготовления лучше уточнить для конкретного сырья.",
+      "description_basis": "type_reference",
+      "brewing": null,
+      "brewing_basis": null,
+      "note": "Ароматная добавка",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 67,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-068",
+      "slug": "list-chernoy-smorodiny",
+      "name": "Лист черной смородины",
+      "kind": "Травы, цветы и сборы",
+      "original_name": null,
+      "region": "Россия",
+      "harvest": null,
+      "description": "Лист чёрной смородины для травяных напитков и чайных сочетаний. Пропорции заваривания уточняются.",
+      "description_basis": "pending_supplier",
+      "brewing": null,
+      "brewing_basis": null,
+      "note": "Травы, цветы и сборы",
+      "flavors": [],
+      "image": null,
+      "retail": false,
+      "published": true,
+      "sort_order": 68,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-069",
+      "slug": "verbena-limonnaya",
+      "name": "Вербена лимонная",
+      "kind": "Травы, цветы и сборы",
+      "original_name": null,
+      "region": "Иран",
+      "harvest": null,
+      "description": "Лимонная вербена — ароматная трава с ярким цитрусовым запахом. Её используют в напитках и кулинарии.",
+      "description_basis": "type_reference",
+      "brewing": null,
+      "brewing_basis": null,
+      "note": "Цитрусовый аромат",
+      "flavors": [
+        "Свежий"
+      ],
+      "image": null,
+      "retail": false,
+      "published": true,
+      "sort_order": 69,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-070",
+      "slug": "khvoya-pikhty-fermentirovannaya",
+      "name": "Хвоя пихты ферментированная",
+      "kind": "Травы, цветы и сборы",
+      "original_name": null,
+      "region": "Россия",
+      "harvest": null,
+      "description": "Ферментированная хвоя пихты из российского сырья. Подробности обработки и приготовления уточняются.",
+      "description_basis": "pending_supplier",
+      "brewing": null,
+      "brewing_basis": null,
+      "note": "Травы, цветы и сборы",
+      "flavors": [],
+      "image": null,
+      "retail": false,
+      "published": true,
+      "sort_order": 70,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-071",
+      "slug": "lavanda",
+      "name": "Лаванда",
+      "kind": "Травы, цветы и сборы",
+      "original_name": null,
+      "region": "Китай",
+      "harvest": null,
+      "description": "Лаванда — цветочная добавка с выразительным ароматом. Подходит для создания собственных чайных сочетаний.",
+      "description_basis": "type_reference",
+      "brewing": null,
+      "brewing_basis": null,
+      "note": "Цветочный аромат",
+      "flavors": [
+        "Цветочный"
+      ],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 71,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-072",
+      "slug": "roza",
+      "name": "Роза",
+      "kind": "Травы, цветы и сборы",
+      "original_name": null,
+      "region": "Китай",
+      "harvest": null,
+      "description": "Роза из коллекции цветочных добавок BUYCHAI. Форму сырья и рекомендации по приготовлению уточняем.",
+      "description_basis": "pending_supplier",
+      "brewing": null,
+      "brewing_basis": null,
+      "note": "Цветочная добавка",
+      "flavors": [
+        "Цветочный"
+      ],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 72,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-073",
+      "slug": "romashka",
+      "name": "Ромашка",
+      "kind": "Травы, цветы и сборы",
+      "original_name": null,
+      "region": "Россия",
+      "harvest": null,
+      "description": "Ромашка — цветочный травяной настой без кофеина. Мягкий аромат подходит для неспешной чашки в любое время дня.",
+      "description_basis": "type_reference",
+      "brewing": null,
+      "brewing_basis": null,
+      "note": "Цветочный настой",
+      "flavors": [
+        "Цветочный"
+      ],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 73,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-074",
+      "slug": "tibetskaya-romashka",
+      "name": "Тибетская ромашка",
+      "kind": "Травы, цветы и сборы",
+      "original_name": null,
+      "region": "Китай",
+      "harvest": null,
+      "description": "«Тибетская ромашка» — торговое название цветочного сырья. Ботанический вид и рекомендации поставщика требуют подтверждения; не приравниваем её к обычной ромашке.",
+      "description_basis": "pending_supplier",
+      "brewing": null,
+      "brewing_basis": null,
+      "note": "Травы, цветы и сборы",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 74,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-075",
+      "slug": "anchan",
+      "name": "Анчан",
+      "kind": "Травы, цветы и сборы",
+      "original_name": null,
+      "region": "Китай",
+      "harvest": null,
+      "description": "Анчан — цветочный напиток синего цвета. С лимонным соком настой меняет оттенок на фиолетовый.",
+      "description_basis": "type_reference",
+      "brewing": null,
+      "brewing_basis": null,
+      "note": "Синий цвет / цветочный настой",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 75,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-076",
+      "slug": "osmantus",
+      "name": "Османтус",
+      "kind": "Травы, цветы и сборы",
+      "original_name": null,
+      "region": "Китай",
+      "harvest": null,
+      "description": "Османтус в коллекции цветочных добавок BUYCHAI. Можно подобрать сочетание с чаем; форму сырья и дозировку уточняем.",
+      "description_basis": "pending_supplier",
+      "brewing": null,
+      "brewing_basis": null,
+      "note": "Цветочная добавка",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 76,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-077",
+      "slug": "zhasmin",
+      "name": "Жасмин",
+      "kind": "Травы, цветы и сборы",
+      "original_name": null,
+      "region": "Китай",
+      "harvest": null,
+      "description": "Жасмин в коллекции цветочных добавок BUYCHAI. Форму сырья и рекомендации по приготовлению уточняем.",
+      "description_basis": "pending_supplier",
+      "brewing": null,
+      "brewing_basis": null,
+      "note": "Цветочная добавка",
+      "flavors": [],
+      "image": null,
+      "retail": false,
+      "published": true,
+      "sort_order": 77,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": [
+        100,
+        200,
+        300,
+        500
+      ]
+    },
+    {
+      "id": "assortment-080",
+      "slug": "filtr-pakety-dlya-chashki",
+      "name": "Фильтр-пакеты для чашки",
+      "kind": "Аксессуары",
+      "original_name": null,
+      "region": null,
+      "harvest": null,
+      "description": "Фильтр-пакеты для заваривания в чашке. Размер, материал и количество в упаковке уточняются.",
+      "description_basis": "pending_supplier",
+      "brewing": null,
+      "brewing_basis": null,
+      "note": "Аксессуары",
+      "flavors": [],
+      "image": null,
+      "retail": false,
+      "published": true,
+      "sort_order": 80,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": []
+    },
+    {
+      "id": "assortment-081",
+      "slug": "filtr-pakety-dlya-chaynika",
+      "name": "Фильтр-пакеты для чайника",
+      "kind": "Аксессуары",
+      "original_name": null,
+      "region": null,
+      "harvest": null,
+      "description": "Фильтр-пакеты для заваривания в чайнике. Размер, материал и количество в упаковке уточняются.",
+      "description_basis": "pending_supplier",
+      "brewing": null,
+      "brewing_basis": null,
+      "note": "Аксессуары",
+      "flavors": [],
+      "image": null,
+      "retail": false,
+      "published": true,
+      "sort_order": 81,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": []
+    },
+    {
+      "id": "assortment-082",
+      "slug": "tyasen",
+      "name": "Тясен",
+      "kind": "Аксессуары",
+      "original_name": null,
+      "region": null,
+      "harvest": null,
+      "description": "Тясен — венчик для взбивания матча с водой. Помогает равномерно распределить порошок и получить пену.",
+      "description_basis": "type_reference",
+      "brewing": null,
+      "brewing_basis": null,
+      "note": "Аксессуары",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 82,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": []
+    },
+    {
+      "id": "assortment-083",
+      "slug": "kusenaoshi",
+      "name": "Кусенаоши",
+      "kind": "Аксессуары",
+      "original_name": null,
+      "region": null,
+      "harvest": null,
+      "description": "Кусенаоши — подставка для венчика тясен. Помогает сохранять его форму между приготовлениями.",
+      "description_basis": "type_reference",
+      "brewing": null,
+      "brewing_basis": null,
+      "note": "Аксессуары",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 83,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": []
+    },
+    {
+      "id": "assortment-084",
+      "slug": "katakuchi",
+      "name": "Катакучи",
+      "kind": "Аксессуары",
+      "original_name": null,
+      "region": null,
+      "harvest": null,
+      "description": "Катакучи — сосуд с носиком для приготовления и переливания напитка. Материал и объём уточняются.",
+      "description_basis": "pending_supplier",
+      "brewing": null,
+      "brewing_basis": null,
+      "note": "Аксессуары",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 84,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": []
+    },
+    {
+      "id": "assortment-085",
+      "slug": "tyasaku",
+      "name": "Тясаку",
+      "kind": "Аксессуары",
+      "original_name": null,
+      "region": null,
+      "harvest": null,
+      "description": "Тясаку — ложка для набора порошка матча. Для точной дозировки используйте весы.",
+      "description_basis": "type_reference",
+      "brewing": null,
+      "brewing_basis": null,
+      "note": "Аксессуары",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 85,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": []
+    },
+    {
+      "id": "assortment-086",
+      "slug": "mernaya-lozhka",
+      "name": "Мерная ложка",
+      "kind": "Аксессуары",
+      "original_name": null,
+      "region": null,
+      "harvest": null,
+      "description": "Мерная ложка для дозирования чая. Объём и материал уточняются.",
+      "description_basis": "pending_supplier",
+      "brewing": null,
+      "brewing_basis": null,
+      "note": "Аксессуары",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 86,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": []
+    },
+    {
+      "id": "assortment-087",
+      "slug": "sito",
+      "name": "Сито",
+      "kind": "Аксессуары",
+      "original_name": null,
+      "region": null,
+      "harvest": null,
+      "description": "Сито для просеивания порошка матча перед взбиванием. Размер и материал уточняются.",
+      "description_basis": "type_reference",
+      "brewing": null,
+      "brewing_basis": null,
+      "note": "Аксессуары",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 87,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": []
+    },
+    {
+      "id": "assortment-088",
+      "slug": "nabor-dlya-prigotovleniya-matcha",
+      "name": "Набор для приготовления матча",
+      "kind": "Аксессуары",
+      "original_name": null,
+      "region": null,
+      "harvest": null,
+      "description": "Набор для приготовления матча. Комплектация и материалы уточняются.",
+      "description_basis": "pending_supplier",
+      "brewing": null,
+      "brewing_basis": null,
+      "note": "Аксессуары",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 88,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": []
+    },
+    {
+      "id": "assortment-089",
+      "slug": "kapuchinator",
+      "name": "Капучинатор",
+      "kind": "Аксессуары",
+      "original_name": null,
+      "region": null,
+      "harvest": null,
+      "description": "Капучинатор для приготовления напитков с пеной. Модель, питание и характеристики уточняются.",
+      "description_basis": "pending_supplier",
+      "brewing": null,
+      "brewing_basis": null,
+      "note": "Аксессуары",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 89,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": []
+    },
+    {
+      "id": "assortment-090",
+      "slug": "buster-dlya-venchika",
+      "name": "Бустер для венчика",
+      "kind": "Аксессуары",
+      "original_name": null,
+      "region": null,
+      "harvest": null,
+      "description": "Бустер для венчика. Совместимость, назначение и технические характеристики уточняются.",
+      "description_basis": "pending_supplier",
+      "brewing": null,
+      "brewing_basis": null,
+      "note": "Аксессуары",
+      "flavors": [],
+      "image": null,
+      "retail": false,
+      "published": true,
+      "sort_order": 90,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": []
+    },
+    {
+      "id": "assortment-091",
+      "slug": "vesy-timemore",
+      "name": "Весы Timemore",
+      "kind": "Аксессуары",
+      "original_name": null,
+      "region": null,
+      "harvest": null,
+      "description": "Весы Timemore для дозирования ингредиентов. Модель, точность и допустимая нагрузка уточняются.",
+      "description_basis": "pending_supplier",
+      "brewing": null,
+      "brewing_basis": null,
+      "note": "Аксессуары",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 91,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": []
+    },
+    {
+      "id": "assortment-092",
+      "slug": "dripper-dlya-chaya-800ml",
+      "name": "Дриппер для чая 800мл",
+      "kind": "Аксессуары",
+      "original_name": null,
+      "region": null,
+      "harvest": null,
+      "description": "Дриппер для приготовления чая, заявленный объём 800 мл. Материал и механизм слива уточняются.",
+      "description_basis": "pending_supplier",
+      "brewing": null,
+      "brewing_basis": null,
+      "note": "Аксессуары",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 92,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": []
+    },
+    {
+      "id": "assortment-093",
+      "slug": "dripper-dlya-chaya-450ml",
+      "name": "Дриппер для чая 450мл",
+      "kind": "Аксессуары",
+      "original_name": null,
+      "region": null,
+      "harvest": null,
+      "description": "Дриппер для приготовления чая, заявленный объём 450 мл. Материал и механизм слива уточняются.",
+      "description_basis": "pending_supplier",
+      "brewing": null,
+      "brewing_basis": null,
+      "note": "Аксессуары",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 93,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": []
+    },
+    {
+      "id": "assortment-094",
+      "slug": "server-dlya-chaya-gundaobey-450ml",
+      "name": "Сервер для чая Гундаобэй 450мл",
+      "kind": "Аксессуары",
+      "original_name": null,
+      "region": null,
+      "harvest": null,
+      "description": "Сервер Гундаобэй для переливания и подачи чайного настоя, заявленный объём 450 мл. Материал уточняется.",
+      "description_basis": "pending_supplier",
+      "brewing": null,
+      "brewing_basis": null,
+      "note": "Аксессуары",
+      "flavors": [],
+      "image": null,
+      "retail": true,
+      "published": true,
+      "sort_order": 94,
+      "price": null,
+      "currency": null,
+      "retail_weights": [],
+      "wholesale_weights": []
+    }
+  ],
+  "audits": [
+    {
+      "product_id": "assortment-007",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 7,
+      "raw": {
+        "A": "Makinoshiro",
+        "B": "槇の白",
+        "C": "Japan, Kyoto",
+        "D": "весна 2026",
+        "E": "",
+        "F": "",
+        "G": "",
+        "H": "",
+        "I": "",
+        "J": "",
+        "K": "",
+        "L": "",
+        "M": "",
+        "N": "",
+        "O": "",
+        "P": "",
+        "Q": "",
+        "R": "",
+        "S": "",
+        "T": "",
+        "U": "",
+        "V": "",
+        "W": "",
+        "X": "",
+        "Y": "",
+        "Z": "",
+        "AA": "",
+        "AB": "",
+        "AC": ""
+      },
+      "sources": [
+        {
+          "url": "https://yamamasa-koyamaen.com/products/matcha-makinoshiro",
+          "scope": "General type reference; not confirmation of this supplier batch",
+          "fields": [
+            "description",
+            "brewing"
+          ],
+          "checked_at": "2026-11-24"
+        }
+      ],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-008",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 8,
+      "raw": {
+        "A": "Tsuyu No Shiro",
+        "B": "露の白",
+        "C": "Japan, Shizuoka",
+        "D": "весна 2026",
+        "E": "",
+        "F": "",
+        "G": "",
+        "H": "",
+        "I": "",
+        "J": "",
+        "K": "",
+        "L": "",
+        "M": "",
+        "N": "",
+        "O": "",
+        "P": "",
+        "Q": "",
+        "R": "",
+        "S": "",
+        "T": "",
+        "U": "",
+        "V": "",
+        "W": "",
+        "X": "",
+        "Y": "",
+        "Z": "",
+        "AA": "",
+        "AB": "",
+        "AC": ""
+      },
+      "sources": [
+        {
+          "url": "https://global.ippodo-tea.co.jp/blogs/tea-recipe/basic-usucha-matcha",
+          "scope": "General type reference; not confirmation of this supplier batch",
+          "fields": [
+            "description",
+            "brewing"
+          ],
+          "checked_at": "2026-11-24"
+        }
+      ],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-009",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 9,
+      "raw": {
+        "A": "Tokusen",
+        "B": "特選",
+        "C": "Japan, Shizuoka",
+        "D": "весна 2026",
+        "E": "",
+        "F": "",
+        "G": "",
+        "H": "",
+        "I": "",
+        "J": "",
+        "K": "",
+        "L": "",
+        "M": "",
+        "N": "",
+        "O": "",
+        "P": "",
+        "Q": "",
+        "R": "",
+        "S": "",
+        "T": "",
+        "U": "",
+        "V": "",
+        "W": "",
+        "X": "",
+        "Y": "",
+        "Z": "",
+        "AA": "",
+        "AB": "",
+        "AC": ""
+      },
+      "sources": [
+        {
+          "url": "https://global.ippodo-tea.co.jp/blogs/tea-recipe/basic-usucha-matcha",
+          "scope": "General type reference; not confirmation of this supplier batch",
+          "fields": [
+            "description",
+            "brewing"
+          ],
+          "checked_at": "2026-11-24"
+        }
+      ],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-010",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 10,
+      "raw": {
+        "A": "Premium grade",
+        "B": "-",
+        "C": "Japan, Shizuoka",
+        "D": "весна 2026",
+        "E": "",
+        "F": "",
+        "G": "",
+        "H": "",
+        "I": "",
+        "J": "",
+        "K": "",
+        "L": "",
+        "M": "",
+        "N": "",
+        "O": "",
+        "P": "",
+        "Q": "",
+        "R": "",
+        "S": "",
+        "T": "",
+        "U": "",
+        "V": "",
+        "W": "",
+        "X": "",
+        "Y": "",
+        "Z": "",
+        "AA": "",
+        "AB": "",
+        "AC": ""
+      },
+      "sources": [
+        {
+          "url": "https://global.ippodo-tea.co.jp/blogs/tea-recipe/basic-usucha-matcha",
+          "scope": "General type reference; not confirmation of this supplier batch",
+          "fields": [
+            "description",
+            "brewing"
+          ],
+          "checked_at": "2026-11-24"
+        }
+      ],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-011",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 11,
+      "raw": {
+        "A": "China blend",
+        "B": "-",
+        "C": "China",
+        "D": "весна 2026",
+        "E": "",
+        "F": "",
+        "G": "",
+        "H": "",
+        "I": "",
+        "J": "",
+        "K": "",
+        "L": "",
+        "M": "",
+        "N": "",
+        "O": "",
+        "P": "",
+        "Q": "",
+        "R": "",
+        "S": "",
+        "T": "",
+        "U": "",
+        "V": "",
+        "W": "",
+        "X": "",
+        "Y": "",
+        "Z": "",
+        "AA": "",
+        "AB": "",
+        "AC": ""
+      },
+      "sources": [
+        {
+          "url": "https://global.ippodo-tea.co.jp/blogs/tea-recipe/basic-usucha-matcha",
+          "scope": "General type reference; not confirmation of this supplier batch",
+          "fields": [
+            "description",
+            "brewing"
+          ],
+          "checked_at": "2026-11-24"
+        }
+      ],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-012",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 12,
+      "raw": {
+        "A": "Fukami blend",
+        "B": "-",
+        "C": "Japan, Shizuoka",
+        "D": "весна 2026",
+        "E": "",
+        "F": "",
+        "G": "",
+        "H": "",
+        "I": "",
+        "J": "",
+        "K": "",
+        "L": "",
+        "M": "",
+        "N": "",
+        "O": "",
+        "P": "",
+        "Q": "",
+        "R": "",
+        "S": "",
+        "T": "",
+        "U": "",
+        "V": "",
+        "W": "",
+        "X": "",
+        "Y": "",
+        "Z": "",
+        "AA": "",
+        "AB": "",
+        "AC": ""
+      },
+      "sources": [
+        {
+          "url": "https://global.ippodo-tea.co.jp/blogs/tea-recipe/basic-usucha-matcha",
+          "scope": "General type reference; not confirmation of this supplier batch",
+          "fields": [
+            "description",
+            "brewing"
+          ],
+          "checked_at": "2026-11-24"
+        }
+      ],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-013",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 13,
+      "raw": {
+        "A": "Standard grade",
+        "B": "-",
+        "C": "Japan, Shizuoka",
+        "D": "весна 2026",
+        "E": "",
+        "F": "",
+        "G": "",
+        "H": "",
+        "I": "",
+        "J": "",
+        "K": "",
+        "L": "",
+        "M": "",
+        "N": "",
+        "O": "",
+        "P": "",
+        "Q": "",
+        "R": "",
+        "S": "",
+        "T": "",
+        "U": "",
+        "V": "",
+        "W": "",
+        "X": "",
+        "Y": "",
+        "Z": "",
+        "AA": "",
+        "AB": "",
+        "AC": ""
+      },
+      "sources": [
+        {
+          "url": "https://global.ippodo-tea.co.jp/blogs/tea-recipe/basic-usucha-matcha",
+          "scope": "General type reference; not confirmation of this supplier batch",
+          "fields": [
+            "description",
+            "brewing"
+          ],
+          "checked_at": "2026-11-24"
+        }
+      ],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-014",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 14,
+      "raw": {
+        "A": "Hojicha Dark",
+        "B": "-",
+        "C": "Japan, Shizuoka",
+        "D": "весна 2026",
+        "E": "",
+        "F": "",
+        "G": "",
+        "H": "",
+        "I": "",
+        "J": "",
+        "K": "",
+        "L": "",
+        "M": "",
+        "N": "",
+        "O": "",
+        "P": "",
+        "Q": "",
+        "R": "",
+        "S": "",
+        "T": "",
+        "U": "",
+        "V": "",
+        "W": "",
+        "X": "",
+        "Y": "",
+        "Z": "",
+        "AA": "",
+        "AB": "",
+        "AC": ""
+      },
+      "sources": [
+        {
+          "url": "https://hojicha.co/collections/ground-hojicha",
+          "scope": "General type reference; not confirmation of this supplier batch",
+          "fields": [
+            "description"
+          ],
+          "checked_at": "2026-11-24"
+        }
+      ],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "brewing_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-015",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 15,
+      "raw": {
+        "A": "Анчан порошок",
+        "B": "",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": "",
+        "G": "",
+        "H": "",
+        "I": "",
+        "J": "",
+        "K": "",
+        "L": "",
+        "M": "",
+        "N": "",
+        "O": "",
+        "P": "",
+        "Q": "",
+        "R": "",
+        "S": "",
+        "T": "",
+        "U": "",
+        "V": "",
+        "W": "",
+        "X": "",
+        "Y": "",
+        "Z": "",
+        "AA": "",
+        "AB": "",
+        "AC": ""
+      },
+      "sources": [
+        {
+          "url": "https://www.tea.ru/article/kak-prigotovit-chay-anchan-i-golubuyu-matchu-master-klass-ot-chempiona-rossii-po-chaynoy-miksologii/",
+          "scope": "General type reference; not confirmation of this supplier batch",
+          "fields": [
+            "description"
+          ],
+          "checked_at": "2026-11-24"
+        }
+      ],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "origin_missing",
+        "harvest_missing",
+        "brewing_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-016",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 16,
+      "raw": {
+        "A": "Убе",
+        "B": "",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": "",
+        "G": "",
+        "H": "",
+        "I": "",
+        "J": "",
+        "K": "",
+        "L": "",
+        "M": "",
+        "N": "",
+        "O": "",
+        "P": "",
+        "Q": "",
+        "R": "",
+        "S": "",
+        "T": "",
+        "U": "",
+        "V": "",
+        "W": "",
+        "X": "",
+        "Y": "",
+        "Z": "",
+        "AA": "",
+        "AB": "",
+        "AC": ""
+      },
+      "sources": [],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "origin_missing",
+        "harvest_missing",
+        "supplier_description_required",
+        "brewing_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-017",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 17,
+      "raw": {
+        "A": "Фиолетовый батат",
+        "B": "",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": "",
+        "G": "",
+        "H": "",
+        "I": "",
+        "J": "",
+        "K": "",
+        "L": "",
+        "M": "",
+        "N": "",
+        "O": "",
+        "P": "",
+        "Q": "",
+        "R": "",
+        "S": "",
+        "T": "",
+        "U": "",
+        "V": "",
+        "W": "",
+        "X": "",
+        "Y": "",
+        "Z": "",
+        "AA": "",
+        "AB": "",
+        "AC": ""
+      },
+      "sources": [],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "origin_missing",
+        "harvest_missing",
+        "supplier_description_required",
+        "brewing_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-019",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 19,
+      "raw": {
+        "A": "Лао Шоу Мэй",
+        "B": "老寿眉白茶",
+        "C": "",
+        "D": "лето 2010",
+        "E": "Аромат: луговые травы, мед, баня. Вкус: кисло-сладкий, сухофруктовый, банный.",
+        "F": "4 грамм на 300 воды, 95-100 градусов, 3-4 минуты"
+      },
+      "sources": [],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "origin_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-020",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 20,
+      "raw": {
+        "A": "Шоу Мэй 2015",
+        "B": "寿眉茶白茶",
+        "C": "",
+        "D": "лето 2015",
+        "E": "Аромат: луговые травы, мед, баня. Вкус: кисло-сладкий, сухофруктовый, банный.",
+        "F": "4 грамм на 300 воды, 95-100 градусов, 3-4 минуты"
+      },
+      "sources": [],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "origin_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-021",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 21,
+      "raw": {
+        "A": "Байлу Шоу Мэй 2019 Лимонный",
+        "B": "白露寿眉白茶",
+        "C": "",
+        "D": "лето 2025",
+        "E": "",
+        "F": "4 грамм на 300 воды, 95-100 градусов, 3-4 минуты"
+      },
+      "sources": [
+        {
+          "url": "https://www.taotealeaf.com/shou-mei-white-tea/",
+          "scope": "General type reference; not confirmation of this supplier batch",
+          "fields": [
+            "description"
+          ],
+          "checked_at": "2026-11-24"
+        }
+      ],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "origin_missing",
+        "harvest_name_conflict",
+        "lemon_blend_composition_unknown"
+      ]
+    },
+    {
+      "product_id": "assortment-022",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 22,
+      "raw": {
+        "A": "Бай Мудань",
+        "B": "白牡丹白茶",
+        "C": "",
+        "D": "весна 2026",
+        "E": "",
+        "F": "3 грамм на 300 воды, 90 градусов, 3-4 минуты"
+      },
+      "sources": [
+        {
+          "url": "https://www.teavivre.com/catalog/product/view/id/1538/s/white-tea-sample-packs/category/15/",
+          "scope": "General type reference; not confirmation of this supplier batch",
+          "fields": [
+            "description"
+          ],
+          "checked_at": "2026-11-24"
+        }
+      ],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "origin_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-023",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 23,
+      "raw": {
+        "A": "Я Бао",
+        "B": "芽苞白茶",
+        "C": "",
+        "D": "весна 2026",
+        "E": "",
+        "F": "3 грамм на 300 воды, 90 градусов, 3-4 минуты"
+      },
+      "sources": [],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "origin_missing",
+        "supplier_description_required"
+      ]
+    },
+    {
+      "product_id": "assortment-026",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 26,
+      "raw": {
+        "A": "Чаоцин Люй Ча (сенча)\n",
+        "B": "炒青绿茶",
+        "C": "",
+        "D": "весна 2026",
+        "E": "Чаоцин - одна из техник прогрева зеленого чая, при которой чай проходит этап фиксации в воке. Таким образом останавливается окисление чайного листа, а контакт с горячей поверхностью вока дает чаю характерные ноты карамелизации, например ноты каштана, орехов, выпечки и т.д. Но при этом сохраняются привычные зеленому чаю ноты свежей зелени и бобов. ",
+        "F": "3 грамм на 300 воды, 80 градусов, 3-4 минуты"
+      },
+      "sources": [],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "origin_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-027",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 27,
+      "raw": {
+        "A": "Моли Хуа Ча («Цзюань Пяо Сюэ»)",
+        "B": "茉莉花茶",
+        "C": "",
+        "D": "весна 2026",
+        "E": "Этот зеленый чай был ароматизирован натуральными цветами жасмина в провинции Сычуань по традиционной технологии «Пяо Сюэ», которая зародилась еще в династию Сун(с 960 по 1279). Чай ароматизируется летними цветами жасмина до 6и раз, в результате чего в готовом чае отчетливо чувствуются ноты цветов жасмина, переходящее в долгое послевкусие. Сочетание с базой в виде чая обработанным методом Чаоцин(обжаривание на воке) - дает теплый бисквитно-цветочно-бобовый профиль. ",
+        "F": "75-85 градусов, 3 г на 300 воды, 3-4 минуты. \nТакже можно заваривать методом колд-брю (от 1 до 8 часов)."
+      },
+      "sources": [],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "origin_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-028",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 28,
+      "raw": {
+        "A": "Жичжао Люй Ча(бывш Е-шен)",
+        "B": "野生绿茶",
+        "C": "",
+        "D": "весна 2026",
+        "E": "Жичжао Люй Ча - один из самых северных зеленых чаев Китая, растущий в провинции Шаньдун. Благодаря более холодному климату, чайные листья созревают дольше и накапливают в себе больше вкуса и полезных веществ. Что дает во вкусе плотную текстуру, отчетлывый вкус умами, в букете орехи, стручковый горох, долгое освежающее послевкусие и возращающаяся сладость. ",
+        "F": "3 грамм на 300 воды, 80 градусов, 3-4 минуты"
+      },
+      "sources": [],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "origin_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-029",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 29,
+      "raw": {
+        "A": "Сенча Асамуши",
+        "B": "",
+        "C": "Japan, Shizuoka",
+        "D": "весна 2026",
+        "E": "Мы нашли этот чай в Японии, преф. Сидзуока. Сидзуока - является лидером по производсву зеленого чая в Японии. Плодородные почвы и горный ландшафт дают возможность выращивать зеленый и черный чай элитного уровня . 浅蒸し煎茶 (asamushi sencha), это чай легкого пропаривания, то есть чай обработан паром около 30 секунд, после чего идет этап сминания. Такая обработка делает готовый чай легким, более свежим, травянистым, с характерным умами и долгим послевкусием. ",
+        "F": "60-70 градусов. 4-5г к 300 воды, 3 минуты"
+      },
+      "sources": [],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-030",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 30,
+      "raw": {
+        "A": "Лун Цзин",
+        "B": "龙井绿茶",
+        "C": "",
+        "D": "зима 2026",
+        "E": "Дун Сяо Я Люй Лунцзин - мелкопочечный зимний Лунцзин. Чай собран и почек и первых листочков и обработан в традиционной технике обжаривания на воке, сам чай был собран зимой и имеет легкий профиль без лишней горечи и освежающим послевкучием. ",
+        "F": "3 грамм на 300 воды, 80 градусов, 3-4 минуты"
+      },
+      "sources": [],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "origin_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-033",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 33,
+      "raw": {
+        "A": "Молочный улун",
+        "B": "奶香乌龙",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": "3 грамм на 300 воды, 95-100 градусов, 3-4 минуты"
+      },
+      "sources": [],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "origin_missing",
+        "harvest_missing",
+        "supplier_description_required"
+      ]
+    },
+    {
+      "product_id": "assortment-034",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 34,
+      "raw": {
+        "A": "Те гуань инь Хуа Сян",
+        "B": "铁观音花香",
+        "C": "",
+        "D": "Осень 2026",
+        "E": "",
+        "F": "3 грамм на 300 воды, 95-100 градусов, 3-4 минуты"
+      },
+      "sources": [
+        {
+          "url": "https://www.teavivre.com/tea/tie-guan-yin-oolong-tea.html",
+          "scope": "General type reference; not confirmation of this supplier batch",
+          "fields": [
+            "description"
+          ],
+          "checked_at": "2026-11-24"
+        }
+      ],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "origin_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-035",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 35,
+      "raw": {
+        "A": "Цинсин улун",
+        "B": "清心乌龙",
+        "C": "",
+        "D": "Весна 2026",
+        "E": "",
+        "F": "3 грамм на 300 воды, 95-100 градусов, 3-4 минуты"
+      },
+      "sources": [
+        {
+          "url": "https://www.taiwanteacrafts.com/product/alishan-high-mountain-qing-xin-oolong-tea/",
+          "scope": "General type reference; not confirmation of this supplier batch",
+          "fields": [
+            "description"
+          ],
+          "checked_at": "2026-11-24"
+        }
+      ],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "origin_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-036",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 36,
+      "raw": {
+        "A": "Дун Дин",
+        "B": "冻顶乌龙",
+        "C": "",
+        "D": "Весна 2026",
+        "E": "",
+        "F": ""
+      },
+      "sources": [
+        {
+          "url": "https://taiwanteamap.org/en/tea/t21/",
+          "scope": "General type reference; not confirmation of this supplier batch",
+          "fields": [
+            "description",
+            "brewing"
+          ],
+          "checked_at": "2026-11-24"
+        }
+      ],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "origin_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-037",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 37,
+      "raw": {
+        "A": "Габа Алишань",
+        "B": "阿里山佳葉龍茶",
+        "C": "",
+        "D": "Весна 2026",
+        "E": "",
+        "F": "3 грамм на 300 воды, 95-100 градусов, 3-4 минуты"
+      },
+      "sources": [
+        {
+          "url": "https://www.taiwanteacrafts.com/product/mid-level-baked-organic-gaba-oolong-tea/",
+          "scope": "General type reference; not confirmation of this supplier batch",
+          "fields": [
+            "description"
+          ],
+          "checked_at": "2026-11-24"
+        }
+      ],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "origin_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-038",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 38,
+      "raw": {
+        "A": "Да Хун Пао Чжун Хо ",
+        "B": "大红袍 中火",
+        "C": "",
+        "D": "Осень 2026",
+        "E": "",
+        "F": "3 грамм на 300 воды, 95-100 градусов, 3-4 минуты"
+      },
+      "sources": [
+        {
+          "url": "https://www.teavivre.com/info/authentic-da-hong-pao.html",
+          "scope": "General type reference; not confirmation of this supplier batch",
+          "fields": [
+            "description"
+          ],
+          "checked_at": "2026-11-24"
+        }
+      ],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "origin_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-039",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 39,
+      "raw": {
+        "A": "Да Хун Пао",
+        "B": "大红袍",
+        "C": "",
+        "D": "Осень 2026",
+        "E": "",
+        "F": "4 грамм на 300 воды, 95-100 градусов, 3-4 минуты"
+      },
+      "sources": [
+        {
+          "url": "https://www.teavivre.com/info/authentic-da-hong-pao.html",
+          "scope": "General type reference; not confirmation of this supplier batch",
+          "fields": [
+            "description"
+          ],
+          "checked_at": "2026-11-24"
+        }
+      ],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "origin_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-040",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 40,
+      "raw": {
+        "A": "Фэнхуан Даньцун",
+        "B": "凤凰单丛",
+        "C": "",
+        "D": "Весна 2026",
+        "E": "",
+        "F": "3 грамм на 300 воды, 90-95 градусов, 3-4 минуты"
+      },
+      "sources": [
+        {
+          "url": "https://www.teavivre.com/info/phoenix-dan-cong-oolong-tea.html",
+          "scope": "General type reference; not confirmation of this supplier batch",
+          "fields": [
+            "description"
+          ],
+          "checked_at": "2026-11-24"
+        }
+      ],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "origin_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-041",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 41,
+      "raw": {
+        "A": "Яши Сян Даньцун",
+        "B": "鸭屎香单丛",
+        "C": "",
+        "D": "Зима 2025",
+        "E": "",
+        "F": "3 грамм на 300 воды, 90-95 градусов, 3-4 минуты"
+      },
+      "sources": [
+        {
+          "url": "https://www.teavivre.com/info/phoenix-dan-cong-oolong-tea.html",
+          "scope": "General type reference; not confirmation of this supplier batch",
+          "fields": [
+            "description"
+          ],
+          "checked_at": "2026-11-24"
+        }
+      ],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "origin_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-043",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 43,
+      "raw": {
+        "A": "Дянь Хун Сюэ Я Морозная почка",
+        "B": "滇红雪芽红茶",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": "3 грамм на 300 воды, 95-100 градусов, 3-4 минуты"
+      },
+      "sources": [
+        {
+          "url": "https://www.teavivre.com/organic-yunnan-black-tea.html",
+          "scope": "General type reference; not confirmation of this supplier batch",
+          "fields": [
+            "description"
+          ],
+          "checked_at": "2026-11-24"
+        }
+      ],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "origin_missing",
+        "harvest_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-044",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 44,
+      "raw": {
+        "A": "Дянь Хун Мао Фэн",
+        "B": "滇红毛峰红茶",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": "3 грамм на 300 воды, 95-100 градусов, 3-4 минуты"
+      },
+      "sources": [
+        {
+          "url": "https://www.teavivre.com/organic-yunnan-black-tea.html",
+          "scope": "General type reference; not confirmation of this supplier batch",
+          "fields": [
+            "description"
+          ],
+          "checked_at": "2026-11-24"
+        }
+      ],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "origin_missing",
+        "harvest_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-045",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 45,
+      "raw": {
+        "A": "Цзинь Цзюнь Мэй",
+        "B": "小种红茶",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": "3 грамм на 300 воды, 85-90 градусов, 3-4 минуты"
+      },
+      "sources": [
+        {
+          "url": "https://www.teavivre.com/info/?p=31535",
+          "scope": "General type reference; not confirmation of this supplier batch",
+          "fields": [
+            "description"
+          ],
+          "checked_at": "2026-11-24"
+        }
+      ],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "origin_missing",
+        "harvest_missing",
+        "original_name_mismatch"
+      ]
+    },
+    {
+      "product_id": "assortment-046",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 46,
+      "raw": {
+        "A": "Сяо Чжун",
+        "B": "哀牢晒红茶",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      },
+      "sources": [
+        {
+          "url": "https://www.teavivre.com/info/chinese-black-tea-production-areas.html",
+          "scope": "General type reference; not confirmation of this supplier batch",
+          "fields": [
+            "description"
+          ],
+          "checked_at": "2026-11-24"
+        }
+      ],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "origin_missing",
+        "harvest_missing",
+        "original_name_mismatch",
+        "brewing_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-047",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 47,
+      "raw": {
+        "A": "Айлао Шайхун",
+        "B": "清心红茶",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      },
+      "sources": [
+        {
+          "url": "https://yunnansourcing.com/en-th/collections/black-tea/products/high-mountain-red-ai-lao-mountain-black-tea",
+          "scope": "General type reference; not confirmation of this supplier batch",
+          "fields": [
+            "description"
+          ],
+          "checked_at": "2026-11-24"
+        }
+      ],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "origin_missing",
+        "harvest_missing",
+        "original_name_mismatch",
+        "brewing_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-048",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 48,
+      "raw": {
+        "A": "Цинсин Хун Ча",
+        "B": "红茶",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      },
+      "sources": [],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "origin_missing",
+        "harvest_missing",
+        "original_name_mismatch",
+        "supplier_description_required",
+        "brewing_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-050",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 50,
+      "raw": {
+        "A": "Кения OP",
+        "B": "",
+        "C": "Африка",
+        "D": "",
+        "E": "Классический черный чай с Кенийских плантаций. глубокий, плотный вкус с выраженной терпкостью оттенками мёда, карамели и сухофруктов. Отлично сочетается с молоком.\n",
+        "F": "3 грамм на 300 воды, 95-100 градусов, 3-4 минуты"
+      },
+      "sources": [],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "harvest_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-051",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 51,
+      "raw": {
+        "A": "Ассам",
+        "B": "",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": "3 грамм на 300 воды, 95-100 градусов, 3-4 минуты"
+      },
+      "sources": [],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "origin_missing",
+        "harvest_missing",
+        "supplier_description_required"
+      ]
+    },
+    {
+      "product_id": "assortment-052",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 52,
+      "raw": {
+        "A": "Эрл Грей",
+        "B": "",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": "3 грамм на 300 воды, 95-100 градусов, 3-4 минуты"
+      },
+      "sources": [],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "origin_missing",
+        "harvest_missing",
+        "supplier_description_required"
+      ]
+    },
+    {
+      "product_id": "assortment-054",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 54,
+      "raw": {
+        "A": "Гу Шу Шэн Пуэр",
+        "B": "古树生普洱",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": "3 грамм на 300 воды, 88-95 градусов, 3-4 минуты"
+      },
+      "sources": [
+        {
+          "url": "https://archive.globalteahut.org/docs/issues/2020-02.pdf",
+          "scope": "General type reference; not confirmation of this supplier batch",
+          "fields": [
+            "description"
+          ],
+          "checked_at": "2026-11-24"
+        }
+      ],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "origin_missing",
+        "harvest_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-055",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 55,
+      "raw": {
+        "A": "Шу Пуэр Гунтин",
+        "B": "熟普洱宫廷",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": "5 грамм на 300 воды, 95-100 градусов, 3-4 минуты"
+      },
+      "sources": [
+        {
+          "url": "https://yunnansourcing.us/collections/certified-organic-ripe-pu-erh-tea-1/products/certified-organic-gong-ting-grade-loose-leaf-ripe-pu-erh-tea",
+          "scope": "General type reference; not confirmation of this supplier batch",
+          "fields": [
+            "description"
+          ],
+          "checked_at": "2026-11-24"
+        }
+      ],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "origin_missing",
+        "harvest_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-056",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 56,
+      "raw": {
+        "A": "Шу Пуэр Чжан Сян",
+        "B": "熟普洱樟香",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": "5 грамм на 300 воды, 95-100 градусов, 3-4 минуты"
+      },
+      "sources": [
+        {
+          "url": "https://archive.globalteahut.org/docs/issues/2020-02.pdf",
+          "scope": "General type reference; not confirmation of this supplier batch",
+          "fields": [
+            "description"
+          ],
+          "checked_at": "2026-11-24"
+        }
+      ],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "origin_missing",
+        "harvest_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-059",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 59,
+      "raw": {
+        "A": "Горный",
+        "B": "",
+        "C": "Россия",
+        "D": "-",
+        "E": "",
+        "F": ""
+      },
+      "sources": [],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "harvest_missing",
+        "supplier_description_required",
+        "brewing_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-060",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 60,
+      "raw": {
+        "A": "Таежный",
+        "B": "",
+        "C": "Россия",
+        "D": "-",
+        "E": "",
+        "F": ""
+      },
+      "sources": [],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "harvest_missing",
+        "supplier_description_required",
+        "brewing_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-061",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 61,
+      "raw": {
+        "A": "Успокаивающий",
+        "B": "",
+        "C": "Россия",
+        "D": "-",
+        "E": "",
+        "F": ""
+      },
+      "sources": [],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "harvest_missing",
+        "supplier_description_required",
+        "brewing_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-062",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 62,
+      "raw": {
+        "A": "Раушан",
+        "B": "",
+        "C": "Россия",
+        "D": "-",
+        "E": "",
+        "F": ""
+      },
+      "sources": [],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "harvest_missing",
+        "supplier_description_required",
+        "brewing_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-063",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 63,
+      "raw": {
+        "A": "Иван- чай",
+        "B": "",
+        "C": "Россия",
+        "D": "-",
+        "E": "",
+        "F": ""
+      },
+      "sources": [
+        {
+          "url": "https://ru.wikipedia.org/wiki/Копорский_чай",
+          "scope": "General type reference; not confirmation of this supplier batch",
+          "fields": [
+            "description"
+          ],
+          "checked_at": "2026-11-24"
+        }
+      ],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "harvest_missing",
+        "brewing_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-064",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 64,
+      "raw": {
+        "A": "Гречишный чай Ку Цяо",
+        "B": "",
+        "C": "Китай",
+        "D": "-",
+        "E": "Гречиха татарская (Китай, Сычуань). Аромат: свежая выпечка, овсяное печенье, жареные орехи, злаки, ваниль, теплый хлеб. Вкус: мягкий, сладковатый, обволакивающий, хлебно-ореховый, согревающий, без горечи и терпкости (без кофеина).",
+        "F": "6-9 грамм на 300 воды, 95-100 градусов, 3-4 минуты"
+      },
+      "sources": [],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "harvest_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-065",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 65,
+      "raw": {
+        "A": "Ройбуш",
+        "B": "",
+        "C": "Африка",
+        "D": "-",
+        "E": "",
+        "F": ""
+      },
+      "sources": [
+        {
+          "url": "https://www.harney.com/products/organic-rooibos",
+          "scope": "General type reference; not confirmation of this supplier batch",
+          "fields": [
+            "description",
+            "brewing"
+          ],
+          "checked_at": "2026-11-24"
+        }
+      ],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "harvest_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-066",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 66,
+      "raw": {
+        "A": "Каркаде",
+        "B": "",
+        "C": "Египет",
+        "D": "-",
+        "E": "",
+        "F": ""
+      },
+      "sources": [
+        {
+          "url": "https://www.harney.com/products/hibiscus",
+          "scope": "General type reference; not confirmation of this supplier batch",
+          "fields": [
+            "description",
+            "brewing"
+          ],
+          "checked_at": "2026-11-24"
+        }
+      ],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "harvest_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-067",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 67,
+      "raw": {
+        "A": "Саган-дайля",
+        "B": "",
+        "C": "Россия",
+        "D": "-",
+        "E": "",
+        "F": ""
+      },
+      "sources": [
+        {
+          "url": "https://www.teastar.ru/blogs/blog/sagan-daylya-svoystva-kak-zavarivat",
+          "scope": "General type reference; not confirmation of this supplier batch",
+          "fields": [
+            "description"
+          ],
+          "checked_at": "2026-11-24"
+        }
+      ],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "harvest_missing",
+        "brewing_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-068",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 68,
+      "raw": {
+        "A": "Лист черной смородины",
+        "B": "",
+        "C": "Россия",
+        "D": "-",
+        "E": "",
+        "F": ""
+      },
+      "sources": [],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "harvest_missing",
+        "supplier_description_required",
+        "brewing_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-069",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 69,
+      "raw": {
+        "A": "Вербена лимонная",
+        "B": "",
+        "C": "Иран",
+        "D": "-",
+        "E": "",
+        "F": ""
+      },
+      "sources": [
+        {
+          "url": "https://mountainroseherbs.com/lemon-verbena",
+          "scope": "General type reference; not confirmation of this supplier batch",
+          "fields": [
+            "description"
+          ],
+          "checked_at": "2026-11-24"
+        }
+      ],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "harvest_missing",
+        "brewing_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-070",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 70,
+      "raw": {
+        "A": "Хвоя пихты ферментированная",
+        "B": "",
+        "C": "Россия",
+        "D": "-",
+        "E": "",
+        "F": ""
+      },
+      "sources": [],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "harvest_missing",
+        "supplier_description_required",
+        "brewing_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-071",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 71,
+      "raw": {
+        "A": "Лаванда",
+        "B": "",
+        "C": "Китай",
+        "D": "-",
+        "E": "",
+        "F": ""
+      },
+      "sources": [
+        {
+          "url": "https://mountainroseherbs.com/catalog/herbs-spices/bulk?page=6",
+          "scope": "General type reference; not confirmation of this supplier batch",
+          "fields": [
+            "description"
+          ],
+          "checked_at": "2026-11-24"
+        }
+      ],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "harvest_missing",
+        "brewing_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-072",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 72,
+      "raw": {
+        "A": "Роза ",
+        "B": "",
+        "C": "Китай",
+        "D": "-",
+        "E": "",
+        "F": ""
+      },
+      "sources": [],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "harvest_missing",
+        "supplier_description_required",
+        "brewing_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-073",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 73,
+      "raw": {
+        "A": "Ромашка",
+        "B": "",
+        "C": "Россия",
+        "D": "-",
+        "E": "",
+        "F": ""
+      },
+      "sources": [
+        {
+          "url": "https://www.harney.com/products/chamomile",
+          "scope": "General type reference; not confirmation of this supplier batch",
+          "fields": [
+            "description"
+          ],
+          "checked_at": "2026-11-24"
+        }
+      ],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "harvest_missing",
+        "brewing_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-074",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 74,
+      "raw": {
+        "A": "Тибетская ромашка",
+        "B": "",
+        "C": "Китай",
+        "D": "-",
+        "E": "",
+        "F": ""
+      },
+      "sources": [],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "harvest_missing",
+        "supplier_description_required",
+        "brewing_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-075",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 75,
+      "raw": {
+        "A": "Анчан",
+        "B": "",
+        "C": "Китай",
+        "D": "-",
+        "E": "",
+        "F": ""
+      },
+      "sources": [
+        {
+          "url": "https://www.tea.ru/article/kak-prigotovit-chay-anchan-i-golubuyu-matchu-master-klass-ot-chempiona-rossii-po-chaynoy-miksologii/",
+          "scope": "General type reference; not confirmation of this supplier batch",
+          "fields": [
+            "description"
+          ],
+          "checked_at": "2026-11-24"
+        }
+      ],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "harvest_missing",
+        "brewing_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-076",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 76,
+      "raw": {
+        "A": "Османтус",
+        "B": "",
+        "C": "Китай",
+        "D": "-",
+        "E": "",
+        "F": ""
+      },
+      "sources": [],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "harvest_missing",
+        "supplier_description_required",
+        "brewing_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-077",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 77,
+      "raw": {
+        "A": "Жасмин ",
+        "B": "",
+        "C": "Китай",
+        "D": "-",
+        "E": "",
+        "F": ""
+      },
+      "sources": [],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "retail_packaging_missing",
+        "harvest_missing",
+        "supplier_description_required",
+        "brewing_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-080",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 80,
+      "raw": {
+        "A": "Фильтр-пакеты для чашки",
+        "B": "",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      },
+      "sources": [],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "origin_missing",
+        "supplier_description_required"
+      ]
+    },
+    {
+      "product_id": "assortment-081",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 81,
+      "raw": {
+        "A": "Фильтр-пакеты для чайника",
+        "B": "",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      },
+      "sources": [],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "origin_missing",
+        "supplier_description_required"
+      ]
+    },
+    {
+      "product_id": "assortment-082",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 82,
+      "raw": {
+        "A": "Тясен",
+        "B": "",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      },
+      "sources": [
+        {
+          "url": "https://ippodotea.com/collections/matcha-tools",
+          "scope": "General type reference; not confirmation of this supplier batch",
+          "fields": [
+            "description"
+          ],
+          "checked_at": "2026-11-24"
+        }
+      ],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "origin_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-083",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 83,
+      "raw": {
+        "A": "Кусенаоши",
+        "B": "",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      },
+      "sources": [
+        {
+          "url": "https://ippodotea.com/collections/matcha-tools",
+          "scope": "General type reference; not confirmation of this supplier batch",
+          "fields": [
+            "description"
+          ],
+          "checked_at": "2026-11-24"
+        }
+      ],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "origin_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-084",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 84,
+      "raw": {
+        "A": "Катакучи",
+        "B": "",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      },
+      "sources": [],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "origin_missing",
+        "supplier_description_required"
+      ]
+    },
+    {
+      "product_id": "assortment-085",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 85,
+      "raw": {
+        "A": "Тясаку",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      },
+      "sources": [
+        {
+          "url": "https://ippodotea.com/collections/matcha-tools",
+          "scope": "General type reference; not confirmation of this supplier batch",
+          "fields": [
+            "description"
+          ],
+          "checked_at": "2026-11-24"
+        }
+      ],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "origin_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-086",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 86,
+      "raw": {
+        "A": "Мерная ложка",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      },
+      "sources": [],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "origin_missing",
+        "supplier_description_required"
+      ]
+    },
+    {
+      "product_id": "assortment-087",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 87,
+      "raw": {
+        "A": "Сито",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      },
+      "sources": [
+        {
+          "url": "https://ippodotea.com/collections/matcha-tools",
+          "scope": "General type reference; not confirmation of this supplier batch",
+          "fields": [
+            "description"
+          ],
+          "checked_at": "2026-11-24"
+        }
+      ],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "origin_missing"
+      ]
+    },
+    {
+      "product_id": "assortment-088",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 88,
+      "raw": {
+        "A": "Набор для приготовления матча",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      },
+      "sources": [],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "origin_missing",
+        "supplier_description_required"
+      ]
+    },
+    {
+      "product_id": "assortment-089",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 89,
+      "raw": {
+        "A": "Капучинатор",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      },
+      "sources": [],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "origin_missing",
+        "supplier_description_required"
+      ]
+    },
+    {
+      "product_id": "assortment-090",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 90,
+      "raw": {
+        "A": "Бустер для венчика",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      },
+      "sources": [],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "origin_missing",
+        "supplier_description_required"
+      ]
+    },
+    {
+      "product_id": "assortment-091",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 91,
+      "raw": {
+        "A": "Весы Timemore",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      },
+      "sources": [],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "origin_missing",
+        "supplier_description_required"
+      ]
+    },
+    {
+      "product_id": "assortment-092",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 92,
+      "raw": {
+        "A": "Дриппер для чая 800мл",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      },
+      "sources": [],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "origin_missing",
+        "supplier_description_required"
+      ]
+    },
+    {
+      "product_id": "assortment-093",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 93,
+      "raw": {
+        "A": "Дриппер для чая 450мл",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      },
+      "sources": [],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "origin_missing",
+        "supplier_description_required"
+      ]
+    },
+    {
+      "product_id": "assortment-094",
+      "source_file": "Ассортимент.xlsx",
+      "source_sha256": "b76b4aac946a4b46f30d47e25127d4bdcf900e35a19334b3a8d1b0ef6cdd634f",
+      "source_sheet": "Опт",
+      "source_row": 94,
+      "raw": {
+        "A": "Сервер для чая Гундаобэй 450мл",
+        "C": "",
+        "D": "",
+        "E": "",
+        "F": ""
+      },
+      "sources": [],
+      "review_flags": [
+        "price_missing",
+        "photo_missing",
+        "origin_missing",
+        "supplier_description_required"
+      ]
+    }
+  ]
+}

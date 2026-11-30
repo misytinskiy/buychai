@@ -1,0 +1,6 @@
+import {Suspense} from 'react';
+import {redirect} from 'next/navigation';
+import {getAccount,getShoppingTeas} from '../data';
+import Products from './products';
+async function Content(){const {profile}=await getAccount();if(profile?.account_type!=='b2b')redirect('/account');return <Products products={await getShoppingTeas()}/>;}
+export default function Page(){return <Suspense fallback={<p>Загружаем ассортимент…</p>}><Content/></Suspense>;}

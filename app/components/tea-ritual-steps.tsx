@@ -19,6 +19,7 @@ const steps = [
 
 export default function TeaRitualSteps() {
   const section = useRef<HTMLElement>(null);
+
   useGSAP(() => {
     const media = gsap.matchMedia();
     media.add("(min-width: 701px) and (min-height: 550px) and (prefers-reduced-motion: no-preference)", () => {
@@ -26,18 +27,21 @@ export default function TeaRitualSteps() {
       if (cards.length < 2) return;
       const last = cards[cards.length - 1];
       const offset = () => Math.min(72, Math.max(44, window.innerWidth * .035));
+
       cards.slice(0, -1).forEach((card, index) => {
-        const setY = gsap.quickSetter(card, "y", "px");
-        ScrollTrigger.create({
-          trigger: card,
-          start: () => `top top+=${24 + index * offset()}`,
-          endTrigger: last,
-          end: () => `top top+=${24 + (cards.length - 1) * offset()}`,
-          invalidateOnRefresh: true,
-          onUpdate: self => setY(self.progress * (self.end - self.start)),
+        gsap.to(card, {
+          y: () => Math.max(0, last.offsetTop - card.offsetTop - (cards.length - 1 - index) * offset()),
+          ease: "none",
+          scrollTrigger: {
+            trigger: card,
+            start: () => `top top+=${24 + index * offset()}`,
+            endTrigger: last,
+            end: () => `top top+=${24 + (cards.length - 1) * offset()}`,
+            scrub: true,
+            invalidateOnRefresh: true,
+          },
         });
       });
-      return () => { cards.forEach(card => gsap.set(card, { clearProps: "transform" })); };
     });
     return () => media.revert();
   }, { scope: section });
