@@ -15,6 +15,11 @@ export async function accountAction(mode:string,form:FormData):Promise<Result>{
  if(mode==='login'){
   const {error}=await db.auth.signInWithPassword({email,password});
   if(error)return {error:'Не удалось войти. Проверьте email, пароль и подтверждение почты.'};
+  const {data:{user}}=await db.auth.getUser();
+  if(user){
+   const {data:staff}=await db.from('staff_members').select('user_id').eq('user_id',user.id).maybeSingle();
+   if(staff)redirect('/staff');
+  }
  }else if(mode==='register'){
   const type=value('account_type');
   if(!['b2c','b2b'].includes(type)||value('full_name').length<2)return {error:'Укажите имя и тип кабинета.'};

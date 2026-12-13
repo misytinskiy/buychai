@@ -33,3 +33,13 @@
 @media(max-width:600px){.grid{clip-path:inset(0 2px)}}
 
 @media(prefers-reduced-motion:reduce){.explore::after{transition:none}}
+
+.photo[data-brew] > img { transition: opacity .45s ease, transform .5s ease; }
+.photo img.brewed { width: 78%; height: 78%; object-fit: contain; opacity: 0; pointer-events: none; transform: scale(.97); }
+@media (hover:hover) and (pointer:fine) {
+ .photo[data-brew]:hover > img:not(.brewed) { opacity: 0; }
+ .photo[data-brew]:hover img.brewed { opacity: 1; transform: scale(1); }
+}
+.photo[data-brew]:focus-visible > img:not(.brewed) { opacity: 0; }
+.photo[data-brew]:focus-visible img.brewed { opacity: 1; transform: scale(1); }
+@media (prefers-reduced-motion:reduce) { .photo[data-brew] > img { transition: none; } }

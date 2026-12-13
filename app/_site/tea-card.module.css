@@ -8,3 +8,14 @@
 @media(hover:hover) and (prefers-reduced-motion:no-preference){.photo:hover img{transform:scale(1.035)}}
 @media(max-width:600px){.photo{aspect-ratio:1.2}.caption{padding:8px 0 16px}.title{font-size:25px}}
 @media(prefers-reduced-motion:reduce){.photo img{transition:none}}
+
+/* Demo: dry leaf dissolves into the brewed drink without moving the card. */
+.photo[data-brew] > img { transition: opacity .45s ease, transform .5s ease; }
+.photo img.brewed { position: absolute; width: 78%; height: 78%; object-fit: contain; opacity: 0; pointer-events: none; transform: scale(.97); }
+@media (hover:hover) and (pointer:fine) {
+ .photo[data-brew]:hover > img:not(.brewed) { opacity: 0; }
+ .photo[data-brew]:hover img.brewed { opacity: 1; transform: scale(1); }
+}
+.photo[data-brew]:focus-visible > img:not(.brewed) { opacity: 0; }
+.photo[data-brew]:focus-visible img.brewed { opacity: 1; transform: scale(1); }
+@media (prefers-reduced-motion:reduce) { .photo[data-brew] > img { transition: none; } }

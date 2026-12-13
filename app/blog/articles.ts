@@ -1,3 +1,4 @@
+import { documentText } from './document';
 import puer from '../../public/blog/puer.jpg';
 import matcha from '../../public/blog/matcha.jpg';
 import guests from '../../public/design4/teaStoriesModule/3.jpg';
@@ -52,5 +53,5 @@ export const articles = [
  ],closing:'A familiar tea can inspire a different kind of pause.'},
 
 ];
-export type Article = (typeof articles)[number];
-export function readingTime(article: Article){const words=[article.intro,...article.sections.map(s=>s.text),article.closing].join(' ').split(/\s+/).length;return `${Math.max(1,Math.ceil(words/160))} мин` ;}
+export type Article = (typeof articles)[number] & { blocks?: import('./article-content').ArticleBlock[]; tags?: string[]; published_at?: string };
+export function readingTime(article: Article){const words=[article.intro,...(article.blocks ? article.blocks.flatMap(b => b.type === 'document' ? [documentText(b.document)] : 'text' in b ? [b.text] : []) : article.sections.map(s=>s.text)),article.closing].join(' ').split(/\s+/).length;return `${Math.max(1,Math.ceil(words/160))} мин` ;}

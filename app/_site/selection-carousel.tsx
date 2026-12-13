@@ -1,9 +1,13 @@
 "use client";
+import {useTranslation} from "@/lib/i18n/client";
+
 
 import { Children, useRef, useState, type ReactNode } from "react";
 import s from "./shop-selection.module.css";
 
 export default function SelectionCarousel({ children, label }: { children: ReactNode; label: string }) {
+ const {t:translate}=useTranslation();
+
   const track = useRef<HTMLDivElement>(null);
   const [position, setPosition] = useState(0);
   const slides = Children.toArray(children);
@@ -25,11 +29,11 @@ export default function SelectionCarousel({ children, label }: { children: React
     if (element?.clientWidth) setPosition(Math.round(element.scrollLeft / element.clientWidth));
   }
 
-  return <div className={s.carousel} aria-label={label}>
+  return <div className={s.carousel} aria-label={translate(label)}>
     <div ref={track} className={s.grid} onScroll={syncPosition}>{slides}</div>
     {count > 1 && <div className={s.carouselControls}>
-      <button type="button" onPointerDown={() => go(-1)} onClick={(event) => { if (event.detail === 0) go(-1); }} disabled={position === 0} aria-label={`Предыдущий товар: ${label}`}>←</button>
-      <button type="button" onPointerDown={() => go(1)} onClick={(event) => { if (event.detail === 0) go(1); }} disabled={position >= count - 1} aria-label={`Следующий товар: ${label}`}>→</button>
+      <button type="button" onPointerDown={() => go(-1)} onClick={(event) => { if (event.detail === 0) go(-1); }} disabled={position === 0} aria-label={translate(`Предыдущий товар: ${label}`)}>←</button>
+      <button type="button" onPointerDown={() => go(1)} onClick={(event) => { if (event.detail === 0) go(1); }} disabled={position >= count - 1} aria-label={translate(`Следующий товар: ${label}`)}>→</button>
     </div>}
   </div>;
 }

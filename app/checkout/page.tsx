@@ -1,6 +1,10 @@
+
+import {getTranslation} from "@/lib/i18n/server";
 import {Suspense} from 'react';
 import {getShoppingTeas,getAccount} from '../account/data';
 import Checkout from './view';
-export const metadata={title:'Оформление — BUYCHAI',robots:{index:false,follow:false}};
+export async function generateMetadata(){const {t}=await getTranslation();return {title: t("Оформление — BUYCHAI"),robots:{index:false,follow:false}};}
 async function Content(){const {user,profile}=await getAccount();return <Checkout products={await getShoppingTeas()} customer={profile?{...profile,email:user?.email??''}:undefined}/>;}
-export default function Page(){return <Suspense fallback={<p>Загрузка…</p>}><Content/></Suspense>;}
+export default async function Page(){
+ const {t:translate}=await getTranslation();
+return <Suspense fallback={<p>{translate("Загрузка…")}</p>}><Content/></Suspense>;}

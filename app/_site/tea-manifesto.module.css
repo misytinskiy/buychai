@@ -10,7 +10,7 @@
 .text {
   width: 100%;
   margin: 0;
-  font: 700 7.2vw / 1.06 var(--font-roobert), sans-serif;
+  font: 700 6.4vw / 1.06 var(--font-roobert), Arial, sans-serif;
   letter-spacing: -.045em;
 }
 .line {
@@ -18,37 +18,20 @@
   margin-inline: auto;
   display: flex;
   align-items: center;
-  --spread: 1;
   justify-content: flex-start;
-  gap: calc(.08em + (var(--rest-gap, .2em) - .08em) * var(--spread));
-  min-height: 1.12em;
+  gap: .18em;
+  min-height: 1.16em;
   white-space: nowrap;
 }
 .line > span { flex-shrink: 0; }
-.line [data-fit-word] {
-  --word-tracking: calc(var(--base-tracking, -.045em) + var(--tracking-extra, 0px) * var(--spread));
-  letter-spacing: var(--word-tracking);
-  /* CSS includes tracking after the last glyph; remove it at the edge. */
-  margin-inline-end: calc(-1 * var(--word-tracking));
-}
-.today { --base-tracking: .005em; }
-.line [data-end-stop] { margin-inline-end: 0; }
-.endStop { letter-spacing: 0; }
-.oolong { --base-tracking: .035em; }
-.tomorrow { --base-tracking: -.1em; }
-.puer { --base-tracking: -.04em; }
-.then { --base-tracking: -.015em; }
-.jasmine { --base-tracking: -.076em; }
-.line img {
-  display: block;
-  flex-shrink: 0;
-  object-fit: contain;
-}
-.leaves { width: 2.5em; height: 1.05em; transform: rotate(-8deg); }
-.cup { width: 1.8em; height: 1.05em; }
-.teapot { width: 1.9em; height: 1.12em; }
-.petals { width: 1.2em; height: 1.05em; transform: rotate(12deg); }
-.blend { width: 1.15em; height: 1.05em; }
+.words { margin-inline-end: .045em; }
+.line img { display: block; flex-shrink: 0; object-fit: contain; }
+/* Uneven positions and silhouettes, while measured widths keep the text square. */
+.leaves { width: 1.85em; height: 1.08em; transform: translateY(-.06em) rotate(-12deg); }
+.cup { width: 1.5em; height: 1.08em; transform: translateY(.045em) rotate(9deg); }
+.petals { width: 1.55em; height: 1.08em; transform: translateY(-.04em) rotate(19deg); }
+.teapot { width: 1.85em; height: 1.08em; transform: translateY(.045em) rotate(-10deg); }
+.blend { width: 1.35em; height: 1.08em; transform: translateY(-.06em) rotate(-17deg); }
 
 
 @media (max-width: 700px) {

@@ -1,4 +1,6 @@
 "use client";
+import {useTranslation} from "@/lib/i18n/client";
+
 
 import { useState } from "react";
 import Link from "next/link";
@@ -12,8 +14,10 @@ const stories = [
 ];
 
 export default function TeaJournalPanels() {
+ const {t:translate,locale}=useTranslation();
+
   const [active, setActive] = useState(0);
-  return <section className={s.section} aria-label="Истории к чаю" lang="en">
+  return <section className={s.section} aria-label={translate("Истории к чаю")} lang={locale}>
     <div className={s.panels} onMouseLeave={() => setActive(0)}>
       {stories.map((story, index) => <Link key={story.slug} href={`/blog/${story.slug}`} className={s.panel}
         data-tone={story.tone} data-active={active === index}
@@ -24,8 +28,8 @@ export default function TeaJournalPanels() {
             <image href="/matcha/10499442-5820-4875-9077-F0793A829406.PNG" width="1672" height="941" />
           </svg>
         </div>
-        <h2>{story.title}</h2>
-        <p>{story.description}</p>
+        <h2>{translate(story.title)}</h2>
+        <p>{translate(story.description)}</p>
         <span className={s.arrow} aria-hidden="true"><svg viewBox="0 0 32 48" fill="none"><path d="M16 3v39M4 30l12 13 12-13" /></svg></span>
       </Link>)}
     </div>

@@ -1,1 +1,1 @@
-export { default, metadata } from "./_site/home";
+export { default, generateMetadata } from "./_site/home";

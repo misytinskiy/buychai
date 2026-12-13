@@ -1,5 +1,6 @@
 "use client";
 
+
 import { useRef, type ReactNode } from "react";
 import { gsap } from "gsap";
 import { useGSAP } from "@gsap/react";
@@ -9,6 +10,7 @@ import { ScrollSmoother } from "gsap/ScrollSmoother";
 gsap.registerPlugin(useGSAP, ScrollTrigger, ScrollSmoother);
 
 export default function SmoothScroll({ children }: { children: ReactNode }) {
+
   const wrapper = useRef<HTMLDivElement>(null);
   const content = useRef<HTMLDivElement>(null);
 

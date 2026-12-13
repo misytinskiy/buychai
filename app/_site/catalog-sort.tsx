@@ -1,4 +1,6 @@
 "use client";
+import {useTranslation} from "@/lib/i18n/client";
+
 
 import { useEffect, useId, useRef, useState } from "react";
 import s from "./catalog-sort.module.css";
@@ -10,6 +12,8 @@ const options = [
 ];
 
 export default function CatalogSort({ value, onChange }: { value: string; onChange: (value: string) => void }) {
+ const {t:translate}=useTranslation();
+
   const [open, setOpen] = useState(false);
   const root = useRef<HTMLDivElement>(null);
   const trigger = useRef<HTMLButtonElement>(null);
@@ -35,14 +39,14 @@ export default function CatalogSort({ value, onChange }: { value: string; onChan
   return <div ref={root} className={s.sort} onBlur={event => {
     if (!event.currentTarget.contains(event.relatedTarget as Node | null)) setOpen(false);
   }}>
-    <button ref={trigger} type="button" className={s.trigger} aria-label={`Сортировка товаров: ${options[selected].label}`} aria-haspopup="menu" aria-expanded={open} aria-controls={id}
+    <button ref={trigger} type="button" className={s.trigger} aria-label={translate(`Сортировка товаров: ${options[selected].label}`)} aria-haspopup="menu" aria-expanded={open} aria-controls={id}
       onClick={() => setOpen(!open)} onKeyDown={event => {
         if (event.key === "ArrowDown" || event.key === "ArrowUp") { event.preventDefault(); setOpen(true); }
       }}>
-      <span>{options[selected].label}</span>
+      <span>{translate(options[selected].label)}</span>
       <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3 6 5 5 5-5"/></svg>
     </button>
-    <div id={id} className={s.menu} data-open={open} role="menu" aria-label="Сортировка товаров" inert={!open} aria-hidden={!open}>
+    <div id={id} className={s.menu} data-open={open} role="menu" aria-label={translate("Сортировка товаров")} inert={!open} aria-hidden={!open}>
       {options.map((option, index) => <button key={option.value} ref={node => { items.current[index] = node; }}
         type="button" role="menuitemradio" aria-checked={value === option.value} tabIndex={open ? 0 : -1}
         onClick={() => { onChange(option.value); close(); }} onKeyDown={event => {
@@ -56,7 +60,7 @@ export default function CatalogSort({ value, onChange }: { value: string; onChan
           event.preventDefault();
           items.current[next]?.focus({ preventScroll: true });
         }}>
-        <span>{option.label}</span><span className={s.mark} aria-hidden="true">{value === option.value ? "✓" : ""}</span>
+        <span>{translate(option.label)}</span><span className={s.mark} aria-hidden="true">{translate(value === option.value ? "✓" : "")}</span>
       </button>)}
     </div>
   </div>;

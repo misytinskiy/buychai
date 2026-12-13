@@ -39,11 +39,6 @@ export async function getTeas(): Promise<Tea[]> {
     if (page.length < 500) break;
   }
 
-  const byId = new Map(products.map((product) => [product.id, product]));
-  const featured = presentationProducts.flatMap(({ id, image }) => {
-    const product = byId.get(id);
-    return product ? [{ ...product, image }] : [];
-  });
-  const featuredIds = new Set<string>(presentationProducts.map(({ id }) => id));
-  return [...featured, ...products.filter((product) => !featuredIds.has(product.id))];
+  const fallbackImages = new Map<string, string>(presentationProducts.map(({ id, image }) => [id, image]));
+  return products.map(product => ({ ...product, image: product.image || fallbackImages.get(product.id) || null }));
 }

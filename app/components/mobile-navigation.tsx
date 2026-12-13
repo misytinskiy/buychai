@@ -1,4 +1,6 @@
 "use client";
+import {useTranslation} from "@/lib/i18n/client";
+
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
@@ -8,6 +10,8 @@ import { useCart } from "../_site/cart-store";
 import s from "./mobile-navigation.module.css";
 
 export default function MobileNavigation({ labels = ["Shop", "B2B", "Blog", "Contact"], languages }: { labels?: string[]; languages?: ReactNode }) {
+ const {t:translate}=useTranslation();
+
   const dialog = useRef<HTMLDialogElement>(null);
   const animation = useRef<Animation | null>(null);
   const closing = useRef(false);
@@ -69,16 +73,16 @@ export default function MobileNavigation({ labels = ["Shop", "B2B", "Blog", "Con
     else window.location.assign(href);
   }
   return <div className={s.mobile}>
-    <Link className={s.icon} href="/catalog?search=1" onClick={() => window.dispatchEvent(new Event("buychai-search"))} aria-label="Поиск по каталогу"><svg viewBox="0 0 28 28"><circle cx="12" cy="12" r="8"/><path d="m18 18 7 7"/></svg></Link>
-    <CartTrigger className={s.icon} aria-label={`Корзина, товаров: ${count}`}><svg viewBox="0 0 28 28"><path d="M3 5h3l2.1 12.5h13.4L24 9H7"/><circle cx="10" cy="22" r="1.2"/><circle cx="20" cy="22" r="1.2"/></svg>{count > 0 && <span className={s.count}>{count}</span>}</CartTrigger>
-    <button className={s.icon} type="button" aria-label="Открыть меню" aria-expanded={open} aria-controls={id} onClick={show}><svg viewBox="0 0 28 28"><path d="M3 5h22M3 14h22M3 23h22"/></svg></button>
-    <dialog ref={dialog} id={id} className={s.dialog} aria-label="Меню сайта" onCancel={event => { event.preventDefault(); void close(); }} onClose={() => { animation.current?.cancel(); closing.current = false; setOpen(false); }}>
-      <div className={s.top}><Link href="/" onClick={navigate} className={s.logo}>buychai</Link><button type="button" className={s.icon} aria-label="Закрыть меню" onClick={close} autoFocus><svg viewBox="0 0 28 28"><path d="m5 5 18 18M5 23 23 5"/></svg></button></div>
-      <nav className={s.links} aria-label="Мобильная навигация">
-        {["/catalog", "/account/wholesale", "/blog", "https://www.instagram.com/buychai_/"].map((href, index) => <Link href={href} key={href} onClick={navigate}>{labels[index]}<span aria-hidden="true">↗</span></Link>)}
+    <Link className={s.icon} href="/catalog?search=1" onClick={() => window.dispatchEvent(new Event("buychai-search"))} aria-label={translate("Поиск по каталогу")}><svg viewBox="0 0 28 28"><circle cx="12" cy="12" r="8"/><path d="m18 18 7 7"/></svg></Link>
+    <CartTrigger className={s.icon} aria-label={translate(`Корзина, товаров: ${count}`)}><svg viewBox="0 0 28 28"><path d="M3 5h3l2.1 12.5h13.4L24 9H7"/><circle cx="10" cy="22" r="1.2"/><circle cx="20" cy="22" r="1.2"/></svg>{count > 0 && <span className={s.count}>{count}</span>}</CartTrigger>
+    <button className={s.icon} type="button" aria-label={translate("Открыть меню")} aria-expanded={open} aria-controls={id} onClick={show}><svg viewBox="0 0 28 28"><path d="M3 5h22M3 14h22M3 23h22"/></svg></button>
+    <dialog ref={dialog} id={id} className={s.dialog} aria-label={translate("Меню сайта")} onCancel={event => { event.preventDefault(); void close(); }} onClose={() => { animation.current?.cancel(); closing.current = false; setOpen(false); }}>
+      <div className={s.top}><Link href="/" onClick={navigate} className={s.logo}>{translate("buychai")}</Link><button type="button" className={s.icon} aria-label={translate("Закрыть меню")} onClick={close} autoFocus><svg viewBox="0 0 28 28"><path d="m5 5 18 18M5 23 23 5"/></svg></button></div>
+      <nav className={s.links} aria-label={translate("Мобильная навигация")}>
+        {["/catalog", "/account/wholesale", "/blog", "/contacts"].map((href, index) => <Link href={href} key={href} onClick={navigate}>{translate(labels[index])}<span aria-hidden="true">↗</span></Link>)}
       </nav>
-      <div className={s.bottom}><Link href="/account" onClick={navigate}>My account ↗</Link>{languages}</div>
-      <p className={s.caption}>GOOD DAY. GOOD TEA.</p>
+      <div className={s.bottom}><Link href="/account" onClick={navigate}>{translate("My account ↗")}</Link>{translate(languages)}</div>
+      <p className={s.caption}>{translate("GOOD DAY. GOOD TEA.")}</p>
     </dialog>
   </div>;
 }

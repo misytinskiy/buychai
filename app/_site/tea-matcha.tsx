@@ -1,4 +1,6 @@
 "use client";
+import {useTranslation} from "@/lib/i18n/client";
+
 
 import { useRef } from "react";
 import Image from "next/image";
@@ -18,6 +20,8 @@ const lines = [
 ];
 
 export default function TeaMatcha() {
+ const {t:translate,locale}=useTranslation();
+
   const section = useRef<HTMLElement>(null);
   const composition = useRef<HTMLDivElement>(null);
   const object = useRef<HTMLDivElement>(null);
@@ -79,17 +83,17 @@ export default function TeaMatcha() {
     return () => media.revert();
   }, { scope: section });
 
-  return <section ref={section} className={s.section} lang="en" aria-labelledby="matcha-title">
+  return <section ref={section} className={s.section} lang={locale} aria-labelledby="matcha-title">
     <div ref={composition} className={s.composition}>
       <h2 id="matcha-title" className={s.heading}>
         {lines.map(([left, right]) => <span key={left} className={s.line} data-matcha-line>
-          <span>{left}</span>{" "}<span>{right}</span>
+          <span>{translate(left)}</span>{translate(" ")}<span>{translate(right)}</span>
         </span>)}
       </h2>
       <div ref={object} className={s.object} aria-hidden="true">
         <Image src={cup} alt="" sizes="(max-width: 600px) 20vw, 16vw" />
       </div>
     </div>
-    <p className={s.caption}>Whisk. Breathe. Be here.</p>
+    <p className={s.caption}>{translate("Whisk. Breathe. Be here.")}</p>
   </section>;
 }

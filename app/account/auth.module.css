@@ -1,0 +1,32 @@
+.shell { min-height: calc(100svh - 156px); display: flex; flex-direction: column; }
+.main { flex: 1; position: relative; display: grid; place-items: center; padding: 30px 0 70px; }
+.panel { width: min(100%, 440px); position: relative; z-index: 1; }
+.panel .eyebrow { margin: 0 0 22px; font: 300 12px/1.5 var(--font-source-code), monospace; text-transform: uppercase; }
+.panel h1 { margin: 0 0 20px; font-size: clamp(36px, 3.5vw, 54px); letter-spacing: -.045em; line-height: 1.04; }
+.intro { font-size: 18px; line-height: 1.5; margin: 0 0 38px; }
+.form { gap: 28px; width: 100%; }
+.form > label, .passwordField > label { font: 300 12px/1.5 var(--font-source-code), monospace; text-transform: uppercase; }
+.form input:not([type=radio]) { padding: 10px 0 13px; border: 0; border-bottom: 1px solid currentColor; background: transparent; color: var(--ink); border-radius: 0; font: 400 18px/1.4 var(--font-roobert), sans-serif; min-height: 48px; }
+.form input::placeholder { color: currentColor; opacity: .45; }
+.form input:not([type=radio]):focus-visible { outline: none; border-bottom-width: 2px; padding-bottom: 12px; }
+.passwordField { display: flex; flex-direction: column; gap: 9px; }
+.passwordInput { position: relative; }
+.passwordInput input { padding-right: 48px !important; }
+.reveal { position: absolute; right: 0; top: 0; display: grid; place-items: center; width: 44px; height: 44px; background: none; border: 0; cursor: pointer; padding: 10px; }
+.reveal svg { width: 24px; height: 24px; stroke: currentColor; stroke-width: 1.3; stroke-linecap: round; stroke-linejoin: round; }
+.form .forgot { align-self: flex-end; margin-top: 2px; font: 400 14px/1.5 var(--font-roobert), sans-serif; }
+.form > button { width: 100%; text-align: center; padding: 15px 24px; margin-top: 8px; font-size: 18px; font-weight: 700; transition: opacity .2s; }
+.form > button:hover:not(:disabled) { opacity: .85; }
+.form .signup { margin: 2px 0 0; font-size: 14px; line-height: 1.8; text-align: center; }
+.signup a, .forgot { position: relative; display: inline-block; }
+.signup a::after, .forgot::after { content: ''; position: absolute; left: 0; right: 0; bottom: 1px; height: .5px; background: currentColor; }
+.signup a:hover::after, .forgot:hover::after { animation: underline .55s ease; }
+.form > p[role] { margin: 0; font-size: 14px; line-height: 1.5; }
+.leaf { position: absolute; width: clamp(130px, 18vw, 270px); height: auto; right: 0; bottom: 0; stroke: var(--ink); stroke-width: 1.2; opacity: .12; pointer-events: none; }
+.footer { display: flex; align-items: center; gap: 36px; padding-top: 20px; }
+.logo { font-size: 28px; font-weight: 700; letter-spacing: -.035em; }
+.footer nav { display: flex; flex-wrap: wrap; gap: 26px; font: 300 11px/1.5 var(--font-source-code), monospace; text-transform: uppercase; }
+.footer nav a:hover { text-decoration: underline; text-underline-offset: 4px; }
+@keyframes underline { from { transform: scaleX(0); transform-origin: left; } to { transform: scaleX(1); transform-origin: left; } }
+@media(max-width:760px) { .shell { min-height: calc(100svh - 144px); } .main { padding: 24px 0 64px; } .leaf { display: none; } .panel { max-width: 440px; } .panel h1 { font-size: clamp(32px, 7.9vw, 48px); } .intro { margin-bottom: 32px; } .footer { gap: 20px; flex-wrap: wrap; } .footer nav { gap: 18px; font-size: 10px; } }
+@media(prefers-reduced-motion:reduce) { .form > button { transition: none; } .signup a:hover::after, .forgot:hover::after { animation: none; } }

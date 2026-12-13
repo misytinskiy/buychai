@@ -1,4 +1,6 @@
 'use client';
+import {useTranslation} from "@/lib/i18n/client";
+
 
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
@@ -12,6 +14,8 @@ import { matchaDemoProducts, isDemoMatcha } from './matcha-demo-products';
 type Product = Pick<Tea, 'id' | 'name' | 'slug' | 'kind' | 'image' | 'retail' | 'retail_weights'>;
 
 export default function CartDrawer() {
+ const {t:translate}=useTranslation();
+
   const dialog = useRef<HTMLDialogElement>(null);
   const closing = useRef<ReturnType<typeof setTimeout> | null>(null);
   const panel = useRef<HTMLElement>(null);
@@ -106,39 +110,39 @@ export default function CartDrawer() {
     onCancel={event => { event.preventDefault(); close(); }}
     onClick={event => { if (event.target === event.currentTarget) close(); }}>
     <section ref={panel} className={s.panel}>
-      <header className={s.header}><h2 id="cart-title">Корзина<span aria-live="polite">({count})</span></h2>
-        <button className={s.close} onClick={close} aria-label="Закрыть корзину" autoFocus><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+      <header className={s.header}><h2 id="cart-title">{translate("Корзина")}<span aria-live="polite">({count})</span></h2>
+        <button className={s.close} onClick={close} aria-label={translate("Закрыть корзину")} autoFocus><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
       </header>
       <div className={s.content}>
-        {!items.length ? <div className={s.empty}><p>Здесь будет<br/>ваш любимый чай.</p><Link href="/catalog" onClick={close}>Выбрать чай ↗</Link></div>
-          : loading ? <p role="status">Загружаем ваш выбор…</p>
-          : error ? <div role="alert"><p>Не удалось загрузить товары. Попробуйте ещё раз.</p><button className={s.retry} onClick={() => { setLoading(true); setError(false); setAttempt(value => value + 1); }}>Повторить ↗</button></div>
+        {!items.length ? <div className={s.empty}><p>{translate("Здесь будет")}<br/>{translate("ваш любимый чай.")}</p><Link href="/catalog" onClick={close}>{translate("Выбрать чай ↗")}</Link></div>
+          : loading ? <p role="status">{translate("Загружаем ваш выбор…")}</p>
+          : error ? <div role="alert"><p>{translate("Не удалось загрузить товары. Попробуйте ещё раз.")}</p><button className={s.retry} onClick={() => { setLoading(true); setError(false); setAttempt(value => value + 1); }}>{translate("Повторить ↗")}</button></div>
           : items.map(item => {
             const tea = products.find(product => product.id === item.id);
             return <article className={s.item} key={`${item.id}-${item.weight}`}>
               <div className={s.photo}><ProductImage src={tea?.image ?? null} name={tea?.name ?? 'Товар'} sizes="(max-width: 600px) 80px, 110px"/></div>
               <div className={s.details}>
-                <h3>{tea && isDemoMatcha(item.id) ? `${tea.name} · Demo` : tea ? <Link href={tea.retail === false ? '/account/wholesale' : `/catalog/${tea.slug}`} onClick={close}>{tea.name}</Link> : 'Товар недоступен'}</h3>
-                <span className={s.price}>По запросу</span>
-                {tea && tea.retail_weights.length > 0 ? <select aria-label={`Фасовка: ${tea.name}`} value={item.weight ?? ''} onChange={event => setCartWeight(item, Number(event.target.value))}>
-                  {(item.weight === null || !tea.retail_weights.includes(item.weight)) && <option value={item.weight ?? ''} disabled>Выберите фасовку</option>}
-                  {tea.retail_weights.map(weight => <option key={weight} value={weight}>{weight} г</option>)}
-                </select> : <p className={s.kind}>{item.weight ? `${item.weight} г` : 'Фасовку уточним'}</p>}
+                <h3>{translate(tea && isDemoMatcha(item.id) ? `${translate(tea.name)} · ${translate("Demo")}` : tea ? <Link href={tea.retail === false ? '/account/wholesale' : `/catalog/${tea.slug}`} onClick={close}>{translate(tea.name)}</Link> : 'Товар недоступен')}</h3>
+                <span className={s.price}>{translate("По запросу")}</span>
+                {tea && tea.retail_weights.length > 0 ? <select aria-label={translate(`Фасовка: ${tea.name}`)} value={item.weight ?? ''} onChange={event => setCartWeight(item, Number(event.target.value))}>
+                  {(item.weight === null || !tea.retail_weights.includes(item.weight)) && <option value={item.weight ?? ''} disabled>{translate("Выберите фасовку")}</option>}
+                  {tea.retail_weights.map(weight => <option key={weight} value={weight}>{weight} {translate("г")}</option>)}
+                </select> : <p className={s.kind}>{translate(item.weight ? `${item.weight} г` : 'Фасовку уточним')}</p>}
                 <div className={s.controls}><div className={s.quantity}>
-                  <button disabled={item.quantity <= 1} aria-label={`Уменьшить количество: ${tea?.name ?? 'товар'}`} onClick={() => setCartQuantity(item, item.quantity - 1)}>−</button>
+                  <button disabled={item.quantity <= 1} aria-label={translate(`Уменьшить количество: ${tea?.name ?? 'товар'}`)} onClick={() => setCartQuantity(item, item.quantity - 1)}>−</button>
                   <output aria-live="polite">{item.quantity}</output>
-                  <button disabled={item.quantity >= 99} aria-label={`Увеличить количество: ${tea?.name ?? 'товар'}`} onClick={() => setCartQuantity(item, item.quantity + 1)}>+</button>
-                </div><button className={s.remove} onClick={() => setCartQuantity(item, 0)} aria-label={`Удалить: ${tea?.name ?? 'товар'}`}><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+                  <button disabled={item.quantity >= 99} aria-label={translate(`Увеличить количество: ${tea?.name ?? 'товар'}`)} onClick={() => setCartQuantity(item, item.quantity + 1)}>+</button>
+                </div><button className={s.remove} onClick={() => setCartQuantity(item, 0)} aria-label={translate(`Удалить: ${tea?.name ?? 'товар'}`)}><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
               </div>
             </article>;
           })}
       </div>
       {!!items.length && <footer className={s.footer}>
-        <div className={s.total}><span>Итого</span><span>По запросу</span></div>
-        <p>Подтвердим наличие, стоимость и доставку после оформления заявки.</p>
-        {!loading && !error && unavailable && <p role="alert">{items.some(item => isDemoMatcha(item.id)) ? 'Матча представлена для демонстрации. Удалите демо-товары перед оформлением заявки.' : 'Удалите недоступные товары или выберите актуальную фасовку.'}</p>}
-        {!loading && !error && !unavailable ? <Link className={s.checkout} href="/checkout" onClick={close}>Оформить заявку <span>↗</span></Link> : <button className={s.checkout} disabled>Оформить заявку ↗</button>}
-        <button className={s.continue} onClick={close}>Продолжить покупки</button>
+        <div className={s.total}><span>{translate("Итого")}</span><span>{translate("По запросу")}</span></div>
+        <p>{translate("Подтвердим наличие, стоимость и доставку после оформления заявки.")}</p>
+        {!loading && !error && unavailable && <p role="alert">{translate(items.some(item => isDemoMatcha(item.id)) ? 'Матча представлена для демонстрации. Удалите демо-товары перед оформлением заявки.' : 'Удалите недоступные товары или выберите актуальную фасовку.')}</p>}
+        {!loading && !error && !unavailable ? <Link className={s.checkout} href="/checkout" onClick={close}>{translate("Оформить заявку")}<span>↗</span></Link> : <button className={s.checkout} disabled>{translate("Оформить заявку ↗")}</button>}
+        <button className={s.continue} onClick={close}>{translate("Продолжить покупки")}</button>
       </footer>}
     </section>
   </dialog>;

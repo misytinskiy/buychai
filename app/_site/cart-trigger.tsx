@@ -1,4 +1,5 @@
 'use client';
+
 import { useEffect, useRef, type ComponentProps } from 'react';
 
 export function openCart() {
@@ -10,6 +11,7 @@ export function animateCartIcon() {
 }
 
 export default function CartTrigger({ children, onClick, ...props }: Omit<ComponentProps<'a'>, 'href' | 'ref'>) {
+
   const link = useRef<HTMLAnchorElement>(null);
   useEffect(() => {
     let animation: Animation | undefined;

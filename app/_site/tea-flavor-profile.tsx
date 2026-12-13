@@ -1,4 +1,6 @@
 "use client";
+import {useTranslation} from "@/lib/i18n/client";
+
 
 import { useEffect, useRef } from "react";
 import { teaCharacters, characterStrength } from "./tea-character";
@@ -7,6 +9,8 @@ import s from "./tea-flavor-profile.module.css";
 
 // Animate SVG points directly so pointer movement never triggers React renders.
 function FlavorGlyph({ label }: { label: string }) {
+ const {t:translate,locale}=useTranslation();
+
 
   const svgRef = useRef<SVGSVGElement>(null);
 
@@ -101,18 +105,20 @@ function FlavorGlyph({ label }: { label: string }) {
 }
 
 export default function TeaFlavorProfile({ tea }: { tea: Tea }) {
+ const {t:translate,locale}=useTranslation();
+
   const flavors = teaCharacters(tea);
   if (tea.kind === "Аксессуары" || !flavors.length) return null;
   return <section className={s.section} aria-labelledby="tea-flavor-title">
-    <div className={s.eyebrow}><span>BUYCHAI / ХАРАКТЕР ЧАЯ</span><span>01—{String(flavors.length).padStart(2, "0")}</span></div>
-    <h2 id="tea-flavor-title">Характер чая</h2>
+    <div className={s.eyebrow}><span>{translate("BUYCHAI / ХАРАКТЕР ЧАЯ")}</span><span>01—{translate(String(flavors.length).padStart(2, "0"))}</span></div>
+    <h2 id="tea-flavor-title">{translate("Характер чая")}</h2>
     <ul className={s.notes}>
       {flavors.map((flavor, index) => <li key={flavor}>
-        <span className={s.number}>{String(index + 1).padStart(2, "0")}</span>
+        <span className={s.number}>{translate(String(index + 1).padStart(2, "0"))}</span>
         <FlavorGlyph label={flavor} />
-        <h3>{flavor}</h3>
+        <h3>{translate(flavor)}</h3>
       </li>)}
     </ul>
-    <div className={s.footer}><span>ДЕТАЛИ ЧАЯ</span><span>У каждого чая — свой характер.</span></div>
+    <div className={s.footer}><span>{translate("ДЕТАЛИ ЧАЯ")}</span><span>{translate("У каждого чая — свой характер.")}</span></div>
   </section>;
 }

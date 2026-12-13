@@ -1,3 +1,5 @@
+
+import {getTranslation} from "@/lib/i18n/server";
 import type { Metadata } from "next";
 
 import SiteHeader from "../components/site-header";
@@ -14,15 +16,17 @@ import TeaDiptych from "./tea-diptych";
 import TeaMatcha from "./tea-matcha";
 import TeaMatchaPoster from "./tea-matcha-poster";
 import TeaJournalPanels from "./tea-journal-panels";
-import TeaJournalAccordion from "./tea-journal-accordion";
+import TeaJournalAccordion from "./tea-journal-accordion-data";
 import styles from "./page.module.css";
 
-export const metadata: Metadata = {
-  title: "BUYCHAI — modern tea culture",
+export async function generateMetadata(){const {t}=await getTranslation();return {
+  title: t("BUYCHAI — современная культура чая"),
   robots: { index: false, follow: false },
-};
+};}
 
-export default function HomePage() {
+export default async function HomePage() {
+ const {t:translate}=await getTranslation();
+
   return (
     <SmoothScroll>
       <main>
@@ -31,9 +35,9 @@ export default function HomePage() {
           <SiteHeader />
           <h1 className={styles.wordmark}>buychai</h1>
         </section> */}
-        <section id="design-two-top" className={`${styles.hero} ${styles.heroPhoto}`} aria-label="BUYCHAI">
+        <section id="design-two-top" className={`${styles.hero} ${styles.heroPhoto}`} aria-label={translate("BUYCHAI")}>
           <SiteHeader />
-          <h1 className={styles.wordmark}>buychai</h1>
+          <h1 className={styles.wordmark}>{translate("buychai")}</h1>
         </section>
        
         <TeaManifesto />

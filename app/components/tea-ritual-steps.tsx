@@ -1,4 +1,6 @@
 "use client";
+import {useTranslation} from "@/lib/i18n/client";
+
 
 import { useRef } from "react";
 import Image from "next/image";
@@ -18,6 +20,8 @@ const steps = [
 ];
 
 export default function TeaRitualSteps() {
+ const {t:translate}=useTranslation();
+
   const section = useRef<HTMLElement>(null);
 
   useGSAP(() => {
@@ -48,16 +52,16 @@ export default function TeaRitualSteps() {
 
   return <section ref={section} id="tea-ritual" className="tea-steps" aria-labelledby="tea-steps-title">
     <div className="tea-steps-intro">
-      <h2 id="tea-steps-title">[ A RITUAL OF YOUR OWN ]</h2>
-      <p>Good tea doesn’t need to be complicated. A few thoughtful steps, a little curiosity, and a moment that’s yours. Here’s where it begins.</p>
-      <Image className="tea-steps-intro-image" src={ritualPhoto} alt="Loose tea on a leaf-shaped wooden tray" sizes="(max-width: 700px) 100vw, 48vw" />
+      <h2 id="tea-steps-title">{translate("[ A RITUAL OF YOUR OWN ]")}</h2>
+      <p>{translate("Good tea doesn’t need to be complicated. A few thoughtful steps, a little curiosity, and a moment that’s yours. Here’s where it begins.")}</p>
+      <Image className="tea-steps-intro-image" src={ritualPhoto} alt={translate("Loose tea on a leaf-shaped wooden tray")} sizes="(max-width: 700px) 100vw, 48vw" />
     </div>
     <ol className="tea-steps-list">
       {steps.map((step, index) => <li className="tea-step" key={step.title} style={{ zIndex: index + 1 }}>
         <span className="tea-step-number" aria-hidden="true">0{index + 1}</span>
-        <h3>{step.title}</h3>
-        <p className="tea-step-description">{step.description}</p>
-        <div className="tea-step-details"><p>{step.caption}</p><ul>{step.items.map(item => <li key={item}>{item}</li>)}</ul></div>
+        <h3>{translate(step.title)}</h3>
+        <p className="tea-step-description">{translate(step.description)}</p>
+        <div className="tea-step-details"><p>{translate(step.caption)}</p><ul>{step.items.map(item => <li key={item}>{translate(item)}</li>)}</ul></div>
       </li>)}
     </ol>
   </section>;

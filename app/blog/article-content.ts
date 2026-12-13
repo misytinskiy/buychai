@@ -2,12 +2,14 @@ import type { Article } from './articles';
 
 // Serializable blocks: a future editor can save these directly as JSON.
 export type ArticleBlock =
+ | { type: 'document'; version: 1; document: import('./document').StoryDocument }
  | { type: 'paragraph'; text: string }
  | { type: 'heading'; text: string; level: 2 | 3 }
  | { type: 'quote'; text: string; attribution?: string }
  | { type: 'gallery'; format?: 'landscape' | 'portrait' | 'square'; images: { src: string; alt: string; caption?: string }[] };
 
 export function articleContent(article: Article): ArticleBlock[] {
+ if (article.blocks) return article.blocks;
  const section = (index: number, level: 2 | 3 = 2): ArticleBlock[] => {
   const item = article.sections[index];
   return item ? [{ type: 'heading', text: item.heading, level }, { type: 'paragraph', text: item.text }] : [];
@@ -33,7 +35,7 @@ export function articleContent(article: Article): ArticleBlock[] {
    return article.sections.flatMap((_, index) => section(index));
  }
 }
-export function articleTags(article: Article) { return [article.category, 'Чайный ритуал', ...(article.slug === 'first-matcha' ? ['Матча'] : ['Листовой чай'])]; }
+export function articleTags(article: Article) { return article.tags ?? [article.category, 'Чайный ритуал', ...(article.slug === 'first-matcha' ? ['Матча'] : ['Листовой чай'])]; }
 
 // Publication date belongs to article data, not to the page layout.
 export const articlePublicationDates: Record<string, string> = {

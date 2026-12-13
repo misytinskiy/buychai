@@ -9,6 +9,7 @@ const nextConfig: NextConfig = {
       { source: "/design-2/catalog", destination: "/catalog", permanent: true },
     ];
   },
+  experimental: { serverActions: { bodySizeLimit: "6mb" } },
   cacheComponents: true,
   partialPrefetching: true,
 };

@@ -1,5 +1,3 @@
 import TeaJournalFeature from './tea-journal-feature';
-
-export default function TeaJournal({ full = false }: { full?: boolean }) {
- return <TeaJournalFeature full={full} />;
-}
+import {getArticles} from '../blog/data';
+export default async function TeaJournal({full=false}:{full?:boolean}) {return <TeaJournalFeature full={full} articles={await getArticles()}/>;}

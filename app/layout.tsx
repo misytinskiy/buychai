@@ -1,3 +1,6 @@
+import {getTranslation} from "@/lib/i18n/server";
+import { Suspense } from "react";
+import { LocalizedApp } from "@/lib/i18n/server";
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 import { Source_Code_Pro } from "next/font/google";
@@ -20,16 +23,16 @@ const raleway = localFont({
 });
 const sourceCode = Source_Code_Pro({
   weight: ["300", "500", "600"],
-  subsets: ["latin", "cyrillic"],
+  subsets: ["latin", "cyrillic", "cyrillic-ext"],
   variable: "--font-source-code",
   display: "swap",
 });
 
-export const metadata: Metadata = {
-  title: "BUYCHAI — современная культура чая",
-  description: "Чай, посуда и маленькие ежедневные ритуалы. BUYCHAI — современная культура чая.",
-};
+export async function generateMetadata(){const {t}=await getTranslation();return {
+  title: t("BUYCHAI — современная культура чая"),
+  description: t("Чай, посуда и маленькие ежедневные ритуалы. BUYCHAI — современная культура чая."),
+};}
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en" className={`${roobert.variable} ${raleway.variable} ${sourceCode.variable}`}><body>{children}<CartDrawer /></body></html>;
+  return <html lang="ru" suppressHydrationWarning className={`${roobert.variable} ${raleway.variable} ${sourceCode.variable}`}><body><Suspense><LocalizedApp>{children}<CartDrawer /></LocalizedApp></Suspense></body></html>;
 }

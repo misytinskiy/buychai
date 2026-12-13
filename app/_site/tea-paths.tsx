@@ -1,4 +1,6 @@
 "use client";
+import {useTranslation} from "@/lib/i18n/client";
+
 
 import { useRef } from "react";
 import Link from "next/link";
@@ -16,6 +18,8 @@ const paths = [
 ];
 
 export default function TeaPaths() {
+ const {t:translate}=useTranslation();
+
   const section = useRef<HTMLElement>(null);
   useGSAP(() => {
     const media = gsap.matchMedia();
@@ -34,14 +38,14 @@ export default function TeaPaths() {
     return () => media.revert();
   }, { scope: section });
 
-  return <section ref={section} className={s.section} aria-label="Чай для себя, для гостей и для паузы">
+  return <section ref={section} className={s.section} aria-label={translate("Чай для себя, для гостей и для паузы")}>
     <ol className={s.grid}>
       {paths.map((path, index) => <li key={path.href} className={s.column}>
         <span className={s.number} aria-hidden="true">{index + 1}</span>
-        <h2 className={s.title}>{path.title[0]}<br />{path.title[1]}</h2>
+        <h2 className={s.title}>{translate(path.title[0])}<br />{translate(path.title[1])}</h2>
         <div className={s.bottom}>
-          <p>{path.text}</p>
-          <Link className={s.link} href={path.href}>{path.link}<span aria-hidden="true">↗</span></Link>
+          <p>{translate(path.text)}</p>
+          <Link className={s.link} href={path.href}>{translate(path.link)}<span aria-hidden="true">↗</span></Link>
         </div>
       </li>)}
     </ol>

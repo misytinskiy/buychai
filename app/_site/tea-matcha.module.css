@@ -10,3 +10,5 @@
 .caption{position:relative;z-index:2;text-align:center;font:300 11px/1.5 var(--font-source-code),monospace;margin:20svh 0 0}
 @media(max-width:600px){.section{padding:14svh 0 14svh}.heading{font-size:9vw;line-height:1.3}.line{height:1.3em}.object{width:20vw}.caption{font-size:10px;margin-top:14svh}}
 @media(prefers-reduced-motion:reduce){.line{display:flex;justify-content:center;gap:.22em}.line>span{position:static;transform:none;will-change:auto}.object{position:relative;left:auto;translate:none;margin:24px auto 0;width:16vw;will-change:auto}.caption{margin-top:30px}}
+
+.section:lang(ru) .heading, .section:lang(kk) .heading { font-size:7vw; }

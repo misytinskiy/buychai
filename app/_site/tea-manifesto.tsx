@@ -1,9 +1,10 @@
 "use client";
+import {useTranslation} from "@/lib/i18n/client";
+
 
 import { useRef } from "react";
 import { gsap } from "gsap";
 import { useGSAP } from "@gsap/react";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
 import TeaObject from "./tea-object";
 import teapot from "../../public/design-2/section2/1.png";
 import leaves from "../../public/design-2/section2/2.png";
@@ -12,97 +13,85 @@ import petals from "../../public/design-2/section2/4.png";
 import blend from "../../public/design-2/section2/5.png";
 import styles from "./tea-manifesto.module.css";
 
-gsap.registerPlugin(useGSAP, ScrollTrigger);
+gsap.registerPlugin(useGSAP);
 
-const spreadAnimationEnabled = false;
+// Editorial adaptations: each language has five complete, similarly sized lines.
+// The split marks the position of the interactive tea object, not a translation key.
+const manifesto = {
+  ru: [
+    ['Сегодня', '— нежный улун'],
+    ['Завтра — любимый', 'пуэр'],
+    ['Потом', '— чай с жасмином'],
+    ['Каждый день —', 'свой чай'],
+    ['Найдите время для', 'себя'],
+  ],
+  kk: [
+    ['Бүгін', '— хош иісті шай'],
+    ['Ертең — бір кесе', 'пуэр'],
+    ['Жасминнің', 'жұпар иісі'],
+    ['Әр күннің өз', 'дәмі бар'],
+    ['Өзіңізге уақыт', 'бөліңіз'],
+  ],
+  en: [
+    ['Today', 'is made for oolong'],
+    ['Tomorrow, a little', 'pu-erh'],
+    ['Then,', 'a touch of jasmine'],
+    ['A different tea', 'each day'],
+    ['A little more time for', 'you'],
+  ],
+} as const;
+
+const objects = [
+  { src: leaves, label: 'Move the oolong tea leaves', rotation: -5, className: styles.leaves },
+  { src: cup, label: 'Rock the tea bowl', rotation: 8, className: styles.cup },
+  { src: petals, label: 'Turn the flower petals', rotation: 16, className: styles.petals },
+  { src: teapot, label: 'Tilt the teapot', rotation: -14, className: styles.teapot, steam: true },
+  { src: blend, label: 'Turn the tea blend', rotation: -18, className: styles.blend },
+];
 
 export default function TeaManifesto() {
+  const { locale } = useTranslation();
   const section = useRef<HTMLElement>(null);
+
   useGSAP(() => {
     const heading = section.current?.querySelector<HTMLElement>(`.${styles.text}`);
     if (!heading) return;
-
-    // Fill the shared measure with tracking inside words, not oversized gaps.
+    // Measure actual rendered glyphs, including Kazakh fallback glyphs. Keep
+    // tracking fixed and fit each balanced line by its font size instead.
     const fitLines = () => {
       heading.querySelectorAll<HTMLElement>(`.${styles.line}`).forEach(line => {
-        const spread = line.style.getPropertyValue("--spread");
-        line.style.setProperty("--spread", "1");
-        line.style.setProperty("--tracking-extra", "0px");
-        const words = Array.from(line.querySelectorAll<HTMLElement>("[data-fit-word]"));
+        line.style.fontSize = '100px';
         const children = Array.from(line.children) as HTMLElement[];
-        const occupied = children.reduce((width, child) => {
+        const occupied = children.reduce((sum, child) => {
           const style = getComputedStyle(child);
-          return width + child.getBoundingClientRect().width + parseFloat(style.marginLeft) + parseFloat(style.marginRight);
+          return sum + parseFloat(style.width) + parseFloat(style.marginLeft) + parseFloat(style.marginRight);
         }, 0);
-        const fontSize = parseFloat(getComputedStyle(line).fontSize);
-        const gap = fontSize * (words.length ? .2 : .12);
-        const gaps = gap * (children.length - 1);
-        const intervals = words.reduce((count, word) => count + Math.max(0,
-          (word.textContent?.length ?? 0) - (word.hasAttribute("data-end-stop") ? 2 : 1)), 0);
-        if (intervals) {
-          line.style.setProperty("--tracking-extra", `${Math.max(0, line.clientWidth - occupied - gaps) / intervals}px`);
-        }
-        line.style.setProperty("--rest-gap", `${intervals ? gap : Math.max(gap, (line.clientWidth - occupied) / (children.length - 1))}px`);
-        if (spread) line.style.setProperty("--spread", spread);
-        else line.style.removeProperty("--spread");
+        const gap = parseFloat(getComputedStyle(line).columnGap);
+        const naturalWidth = occupied + gap * (children.length - 1);
+        if (naturalWidth > 0) line.style.fontSize = `${100 * line.clientWidth / naturalWidth}px`;
       });
     };
+    let previousWidth = 0;
     fitLines();
-    const observer = new ResizeObserver(fitLines);
+    const observer = new ResizeObserver(entries => {
+      const width = entries[0]?.contentRect.width ?? 0;
+      if (Math.abs(width - previousWidth) < .5) return;
+      previousWidth = width;
+      fitLines();
+    });
     observer.observe(heading);
     let disposed = false;
     void document.fonts.ready.then(() => { if (!disposed) fitLines(); });
-    const media = gsap.matchMedia();
-    if (spreadAnimationEnabled) media.add("(prefers-reduced-motion: no-preference)", () => {
-      section.current?.querySelectorAll<HTMLElement>(`.${styles.line}`).forEach(line => {
-        gsap.fromTo(line, { "--spread": 0 }, {
-          "--spread": 1,
-          ease: "none",
-          scrollTrigger: {
-            trigger: line,
-            start: "top 95%",
-            end: "top 65%",
-            scrub: .65,
-            invalidateOnRefresh: true,
-          },
-        });
-      });
-    });
-    return () => { disposed = true; observer.disconnect(); media.revert(); };
-  }, { scope: section });
-  return (
-    <section ref={section} className={styles.section} lang="en" aria-labelledby="tea-manifesto-title">
-      <h2 id="tea-manifesto-title" className={styles.text}>
-        <span className={styles.line}>
-          <span data-fit-word className={styles.today}>Today</span>{" "}
-          <TeaObject label="Move the oolong tea leaves" rotation={-5} className={styles.leaves} src={leaves} sizes="18vw" />{" "}
-          <span>—</span>{" "}
-          <span data-fit-word data-end-stop className={styles.oolong}>oolon<span className={styles.endStop}>g.</span></span>
-        </span>{" "}
-        <span className={styles.line}>
-          <span data-fit-word className={styles.tomorrow}>Tomorrow</span>{" "}
-          <span>—</span>{" "}
-          <TeaObject label="Rock the tea bowl" rotation={8} className={styles.cup} src={cup} sizes="13vw" />{" "}
-          <span data-fit-word data-end-stop className={styles.puer}>pu-er<span className={styles.endStop}>h.</span></span>
-        </span>{" "}
-        <span className={styles.line}>
-          <span data-fit-word className={styles.then}>Then</span>{" "}
-          <TeaObject label="Turn the flower petals" rotation={16} className={styles.petals} src={petals} sizes="9vw" />{" "}
-          <span data-fit-word>something</span>
-        </span>{" "}
-        <span className={styles.line}>
-          <span>with</span>{" "}
-          <TeaObject label="Tilt the teapot" rotation={-14} steam className={styles.teapot} src={teapot} sizes="14vw" />{" "}
-          <span data-fit-word data-end-stop className={styles.jasmine}>jasmin<span className={styles.endStop}>e.</span></span>
-        </span>{" "}
-        <span className={styles.line}>
-          <span>So many</span>{" "}
-          <TeaObject label="Turn the tea blend" rotation={-18} className={styles.blend} src={blend} sizes="9vw" />{" "}
-          <span>days</span>{" "}
-          <span>to</span>{" "}
-          <span>enjoy.</span>
-        </span>
-      </h2>
-    </section>
-  );
+    return () => { disposed = true; observer.disconnect(); };
+  }, { scope: section, dependencies: [locale], revertOnUpdate: true });
+
+  return <section ref={section} className={styles.section} lang={locale} aria-labelledby="tea-manifesto-title">
+    <h2 id="tea-manifesto-title" className={styles.text}>
+      {manifesto[locale].map(([before, after], index) => <span className={styles.line} key={`${locale}-${index}`}>
+        <span className={styles.words}>{before}</span>{' '}
+        <TeaObject {...objects[index]} sizes="18vw" />{' '}
+        <span className={styles.words}>{after}</span>
+      </span>)}
+    </h2>
+  </section>;
 }
