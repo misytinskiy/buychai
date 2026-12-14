@@ -1,0 +1,70 @@
+.section { padding: 65px 3.6vw 100px; color: #302a21; background: var(--background); }
+.top { display: flex; align-items: center; gap: 35px; margin-bottom: 35px; font: 600 clamp(11px, 1.1vw, 18px)/1.4 var(--font-source-code), monospace; text-transform: uppercase; }
+.top > span { flex-shrink: 0; }
+.top i { height: 1px; background: currentColor; flex: 1; }
+.top a { color: inherit; text-decoration: underline; text-underline-offset: 7px; text-decoration-thickness: 1px; white-space: nowrap; }
+.top a span { display: inline-block; margin-left: 5px; transition: transform .3s; }
+.layout { display: grid; grid-template-columns: .95fr 2.05fr; gap: 2.2vw; }
+.intro { display: flex; flex-direction: column; min-width: 0; padding-top: 3px; }
+.intro h2 { font: 700 clamp(66px, 7.4vw, 148px)/.9 var(--font-roobert), Arial, sans-serif; letter-spacing: -.075em; margin: 0; }
+.intro h2 span { display: block; width: max-content; transform: scaleX(.82); transform-origin: left center; }
+.intro > p { max-width: 27ch; margin: 35px 0 45px; font: 400 clamp(13px, 1.25vw, 20px)/1.5 var(--font-source-code), monospace; text-transform: uppercase; }
+.signature { margin-top: auto; display: flex; align-items: center; gap: 24px; padding-bottom: 10px; }
+.signature > span { white-space: pre-line; font: 400 clamp(9px, .9vw, 14px)/1.4 var(--font-source-code), monospace; }
+.barcode { width: 36%; height: clamp(34px, 3.5vw, 58px); background: repeating-linear-gradient(90deg, currentColor 0 2px, transparent 2px 4px, currentColor 4px 5px, transparent 5px 8px, currentColor 8px 12px, transparent 12px 14px, currentColor 14px 16px, transparent 16px 20px, currentColor 20px 21px, transparent 21px 24px); }
+.offers { display: grid; grid-template-columns: 1.04fr 1fr; grid-template-rows: repeat(10, minmax(0, 1fr)); gap: 14px; height: clamp(660px, 49vw, 940px); }
+.card { position: relative; isolation: isolate; overflow: hidden; border-radius: 20px; text-decoration: none; color: inherit; }
+.matcha { grid-area: 1 / 1 / 8 / 2; background: #cebae3; --stamp: #e4fa55; }
+.tea { grid-area: 8 / 1 / 11 / 2; background: #bfc76a; --stamp: #f5eac9; }
+.cup { grid-area: 1 / 2 / 5 / 3; background: #f4eacb; --stamp: #cdb7e1; }
+.tools { grid-area: 5 / 2 / 11 / 3; background: #ecc3d3; --stamp: #f5eac9; }
+.cardHeading { position: relative; z-index: 2; padding: clamp(18px, 1.8vw, 34px); pointer-events: none; }
+.card h3 { margin: 0 32px 10px 0; font: 700 clamp(25px, 2.45vw, 46px)/1 var(--font-roobert), Arial, sans-serif; letter-spacing: -.045em; text-transform: uppercase; }
+.card p { margin: 0; max-width: 23ch; white-space: pre-line; font: 400 clamp(10px, .95vw, 16px)/1.4 var(--font-source-code), monospace; text-transform: uppercase; }
+.arrow { position: absolute; right: clamp(18px, 1.8vw, 34px); top: clamp(16px, 1.6vw, 30px); font: 400 clamp(30px, 3vw, 48px)/1 var(--font-roobert), sans-serif; transition: transform .45s cubic-bezier(.22, 1, .36, 1); }
+.product { position: absolute; display: block; object-fit: contain; height: auto; max-width: none; pointer-events: none; transition: transform .7s cubic-bezier(.22, 1, .36, 1); }
+.matcha .product { width: 100%; left: 2%; bottom: -5%; transform: rotate(-12deg); }
+.cup .product { width: 66%; right: -2%; bottom: -11%; transform: rotate(-8deg); }
+.tools .product { width: 118%; left: -6%; bottom: -18%; transform: rotate(36deg); }
+.tea .product { width: 88%; right: -15%; top: -36%; transform: rotate(-12deg); }
+.stamp { width: clamp(82px, 8vw, 140px); aspect-ratio: 1; position: absolute; z-index: 3; transform: rotate(-14deg); pointer-events: none; }
+.stamp svg { position: absolute; inset: 0; width: 100%; height: 100%; fill: var(--stamp); }
+.stamp > div { position: absolute; inset: 15%; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 5px; text-align: center; }
+.stamp strong { font: 600 clamp(23px, 2.3vw, 39px)/1 var(--font-source-code), monospace; letter-spacing: -.06em; }
+.stamp span { font: 500 clamp(6px, .55vw, 9px)/1.2 var(--font-source-code), monospace; }
+.matcha .stamp { right: 5%; top: 31%; }
+.cup .stamp { left: 6%; bottom: 9%; }
+.tools .stamp { right: 5%; bottom: 6%; transform: rotate(12deg); }
+.tea .stamp { right: 4%; bottom: 7%; width: clamp(78px, 6.8vw, 120px); }
+
+.card:focus-visible, .top a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
+@media(hover: hover) { .card:hover .arrow, .top a:hover span { transform: translate(3px, -3px); } .matcha:hover .product { transform: rotate(-8deg) scale(1.04); } .cup:hover .product { transform: rotate(-4deg) scale(1.04); } .tools:hover .product { transform: rotate(29deg) scale(1.04); } .tea:hover .product { transform: rotate(-7deg) scale(1.04); } }
+@media(min-width: 1900px) { .intro h2 { font-size: 8vw; } .offers { height: 52vw; } }
+@media(max-width: 1000px) { .section { padding: 45px 4vw 70px; } .layout { grid-template-columns: 1fr; gap: 30px; } .intro { display: grid; grid-template-columns: 1.2fr 1fr; column-gap: 25px; } .intro h2 { font-size: 9.5vw; grid-row: span 2; } .intro > p { align-self: center; margin: 20px 0; } .signature { margin: auto 0 0; } .offers { height: 88vw; min-height: 620px; } .card h3 { font-size: 4vw; } .card p { font-size: 13px; } .stamp { width: 13vw; } .stamp strong { font-size: 3.7vw; } .stamp span { font-size: 9px; } .tea .stamp { width: 12vw; } .top { gap: 20px; } }
+@media(max-width: 600px) { .section { padding: 35px 5vw 55px; } .top { gap: 14px; font-size: 9px; margin-bottom: 30px; } .top > span { max-width: 16ch; white-space: normal; } .intro { grid-template-columns: 1fr; } .intro h2 { font-size: 18vw; } .intro > p { margin: 25px 0; font-size: 12px; max-width: 33ch; } .signature { display: none; } .offers { display: flex; flex-direction: column; height: auto; min-height: 0; gap: 12px; } .card { border-radius: 15px; } .matcha { aspect-ratio: 1; } .tea { aspect-ratio: 1.6; } .cup { aspect-ratio: 1.35; } .tools { aspect-ratio: 1; } .cardHeading { padding: 23px; } .card h3 { font-size: 8vw; } .card p { font-size: 11px; } .arrow { top: 20px; right: 22px; font-size: 36px; } .stamp, .tea .stamp { width: 25vw; } .stamp strong { font-size: 7vw; } .stamp span { font-size: 7px; } .tea .product { width: 98%; right: -23%; top: -30%; } .matcha .product { width: 86%; left: 7%; bottom: -10%; } .cup .product { width: 72%; }  }
+@media(prefers-reduced-motion: reduce) { .product, .arrow, .top a span { transition: none; } }
+
+/* Fit the desktop composition to one screen, including its heading and spacing. */
+@media (min-width: 1001px) {
+ .section { box-sizing: border-box; height: 100vh; display: flex; flex-direction: column; padding-block: clamp(20px, 4vh, 48px); }
+ .top { flex-shrink: 0; margin-bottom: clamp(14px, 3vh, 30px); }
+ .layout { flex: 1; min-height: 0; }
+ .intro { min-height: 0; }
+ .intro h2 { font-size: min(7.4vw, 13vh); }
+ .intro > p { margin-block: 3vh; font-size: min(1.25vw, 2.2vh); }
+ .signature { padding-bottom: 0; }
+ .barcode { height: min(3.5vw, 6vh); }
+ .offers { height: 100%; min-height: 0; gap: min(14px, 1.6vh); }
+ .cardHeading { padding: min(1.8vw, 3vh); }
+ .card h3 { font-size: min(2.45vw, 4.2vh); }
+ .card p { font-size: min(.95vw, 1.8vh); }
+ .arrow { top: min(1.6vw, 2.7vh); right: min(1.8vw, 3vh); font-size: min(3vw, 5vh); }
+ .matcha .product { width: min(100%, 65vh); left: auto; right: 0; }
+ .cup .product { width: min(66%, 35vh); }
+ .tools .product { width: min(118%, 75vh); left: auto; right: -8%; }
+ .tea .product { width: min(88%, 48vh); right: -5%; top: 50%; translate: 0 -50%; }
+ .stamp { width: min(8vw, 13vh); }
+ .tea .stamp { width: min(6.8vw, 12vh); }
+ .stamp strong { font-size: min(2.3vw, 3.9vh); }
+ .stamp span { font-size: min(.55vw, 1vh); }
+}

@@ -10,7 +10,7 @@ const testSlug = `editor-check-${crypto.randomUUID()}`;
 const userEmail = `${testSlug}@example.invalid`, password = `Aa9!${crypto.randomUUID()}`;
 let userId, draftId, browser;
 const uploaded = [];
-let testPage;
+let testPage, livePage;
 try {
  const created = await admin.auth.admin.createUser({ email: userEmail, password, email_confirm: true });
  assert.equal(created.error, null); userId = created.data.user.id;
@@ -32,8 +32,9 @@ try {
  await content.waitFor(); await content.click(); await page.keyboard.type('Первый абзац новой статьи.');
  await page.getByRole('button', { name: 'Настройки', exact: true }).click();
  await page.getByLabel('Адрес /blog/…').fill(testSlug);
- await page.getByLabel('Или ссылка на изображение').fill('/blog/matcha.jpg');
- await page.getByLabel('Описание обложки').fill('Чаша матча');
+ await page.getByText('Обложка по ссылке', { exact: true }).click();
+ await page.getByLabel('Ссылка на изображение', { exact: true }).fill('/blog/matcha.jpg');
+ await page.locator('#story-alt').fill('Чаша матча');
  await page.getByRole('button', { name: 'Закрыть настройки' }).click();
  await page.waitForURL(/\/staff\/blog\/[0-9a-f-]{36}/);
  draftId = new URL(page.url()).pathname.split('/').pop();
@@ -53,17 +54,25 @@ try {
  await page.getByRole('button', { name: /Фото \/ галерея/ }).click();
  await content.locator('.story-gallery-toolbar input[type=file]').setInputFiles(['public/blog/matcha.jpg', 'public/blog/puer.jpg']);
  await page.waitForFunction(() => document.querySelectorAll('.story-gallery-grid img').length === 2);
- await content.locator('.story-gallery-toolbar select').first().selectOption('2');
+ await content.getByRole('button', { name: '2 фото в ряд', exact: true }).click();
  for (let i = 0; i < 2; i++) { const figure = content.locator('.story-gallery-grid figure').nth(i); await figure.locator('summary').click(); await figure.getByLabel('Описание для доступности').fill(`Тестовое фото ${i + 1}`); }
  await page.waitForFunction(() => document.body.textContent.includes('Черновик сохранён'));
  await page.screenshot({ path: '/tmp/buychai-editor-desktop.png', fullPage: true });
  const record = await admin.from('blog_drafts').select('data').eq('id', draftId).single();
  const visit = n => { if (n.type === 'gallery') uploaded.push(...n.attrs.images.map(im => im.src.split('/blog-images/')[1])); n.content?.forEach(visit); }; visit(record.data.data.document);
+ // Keyboard-accessible block actions and undo share the document history.
+ await content.locator('p').filter({ hasText: 'Первый абзац новой статьи.' }).first().click();
+ await page.keyboard.press('Alt+Enter');
+ await page.getByRole('button', { name: 'Дублировать', exact: true }).click();
+ assert.equal(await content.locator('p').filter({ hasText: 'Первый абзац новой статьи.' }).count(), 2);
+ await page.getByRole('button', { name: 'Отменить действие', exact: true }).click();
+ assert.equal(await content.locator('p').filter({ hasText: 'Первый абзац новой статьи.' }).count(), 1);
  await page.getByRole('button', { name: 'Предпросмотр', exact: true }).click();
- assert.ok(await page.getByText('Текст в первой колонке', { exact: true }).isVisible());
+ await page.frameLocator('iframe').getByText('Текст в первой колонке', { exact: true }).waitFor();
  await page.getByRole('button', { name: 'Опубликовать ↗', exact: true }).click();
+ await page.getByRole('button', { name: 'Опубликовать статью', exact: true }).click();
  await page.waitForFunction(() => document.body.textContent.includes('Обновить публикацию'));
- const live = await context.newPage(); await live.goto(`${base}/blog/${testSlug}`); assert.ok(await live.getByRole('heading', { name: 'Проверка гибкой статьи' }).isVisible());
+ const live = await context.newPage(); livePage = live; await live.goto(`${base}/blog/${testSlug}`); await live.getByRole('heading', { name: 'Проверка гибкой статьи' }).waitFor();
  await live.setViewportSize({ width: 390, height: 844 }); await live.screenshot({ path: '/tmp/buychai-article-mobile.png', fullPage: true });
  assert.ok(await live.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth));
  // Editing a published story must not change its public title.
@@ -72,9 +81,22 @@ try {
  await page.waitForFunction(() => document.body.textContent.includes('Черновик сохранён'));
  assert.equal((await admin.from('blog_posts').select('title').eq('id', draftId).single()).data.title, 'Проверка гибкой статьи');
  await page.reload(); assert.equal(await page.getByLabel('Заголовок статьи').inputValue(), 'Рабочая версия заголовка');
+ // Restore a newer local working copy without silently replacing the server draft.
+ const latestDraft = (await admin.from('blog_drafts').select('*').eq('id', draftId).single()).data;
+ await page.evaluate(({ userId, draftId, latestDraft }) => localStorage.setItem(`buychai:story:${userId}:${draftId}`, JSON.stringify({ id: draftId, data: { ...latestDraft.data, title: 'Восстановленная версия' }, revision: latestDraft.revision, updated: Date.now() + 1000 })), { userId, draftId, latestDraft });
+ await page.reload(); await page.getByRole('button', { name: 'Восстановить', exact: true }).click();
+ assert.equal(await page.getByLabel('Заголовок статьи').inputValue(), 'Восстановленная версия');
+ await page.waitForFunction(() => document.body.textContent.includes('Черновик сохранён'));
+ const second = await context.newPage(); await second.goto(page.url());
+ await second.getByLabel('Заголовок статьи').waitFor();
+ await page.getByLabel('Заголовок статьи').fill('Самая свежая версия');
+ await page.waitForFunction(() => document.body.textContent.includes('Черновик сохранён'));
+ await second.getByLabel('Заголовок статьи').fill('Устаревшая вкладка');
+ await second.getByText('Черновик изменён в другой вкладке.', { exact: false }).waitFor();
+ assert.equal((await admin.from('blog_drafts').select('data').eq('id', draftId).single()).data.data.title, 'Самая свежая версия');
  assert.equal(errors.length, 0, errors.join('\n'));
  console.log('Browser: editing, slash menu, columns, multi-upload, autosave, preview, publish, mobile, draft isolation, reload — passed');
-} catch (error) { await testPage?.screenshot({ path: '/tmp/buychai-editor-failure.png', fullPage: true }); console.error(await testPage?.locator('body').innerText()); throw error; } finally {
+} catch (error) { await testPage?.screenshot({ path: '/tmp/buychai-editor-failure.png', fullPage: true }); console.error(await testPage?.locator('body').innerText()); if (livePage) console.error('PUBLIC:', await livePage.locator('body').innerText()); throw error; } finally {
  await browser?.close();
  if (draftId) { await admin.from('blog_drafts').delete().eq('id', draftId); await admin.from('blog_posts').delete().eq('id', draftId); }
  if (userId) { const files = await admin.storage.from('blog-images').list(userId); if (files.data?.length) await admin.storage.from('blog-images').remove(files.data.map(f => `${userId}/${f.name}`)); }

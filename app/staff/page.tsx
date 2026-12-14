@@ -10,13 +10,13 @@ export default async function StaffOverview({searchParams}:{searchParams:Promise
  if(params.q||params.status||params.page){const query=new URLSearchParams();for(const key of ['q','status','page'] as const)if(params[key])query.set(key,params[key]);redirect(`/staff/products?${query}`);}
  const [products, articles, productDrafts, articleDrafts]=await Promise.all([
   db.from('products').select('id,name,kind,image,published',{count:'exact'}).order('sort_order').order('id').limit(3),
-  db.from('blog_posts').select('id',{count:'exact',head:true}),
+  db.from('staff_blog_overview').select('id',{count:'exact',head:true}),
   db.from('products').select('id,name',{count:'exact'}).eq('published',false).order('id').limit(3),
-  db.from('blog_posts').select('id,title',{count:'exact'}).eq('published',false).order('id').limit(3),
+  db.from('staff_blog_overview').select('id,title',{count:'exact'}).eq('published',false).order('id').limit(3),
  ]);
  if([products,articles,productDrafts,articleDrafts].some(result=>result.error))throw new Error('Не удалось загрузить обзор панели. Попробуйте ещё раз.');
  const draftCount=(productDrafts.count??0)+(articleDrafts.count??0);
- const drafts=[...(articleDrafts.data??[]).map(p=>({id:`article-${p.id}`,name:p.title,type:'Статья',href:`/staff/blog/${p.id}`})),...(productDrafts.data??[]).map(p=>({id:`product-${p.id}`,name:p.name,type:'Товар',href:`/staff/products/${p.id}`}))];
+ const drafts=[...(articleDrafts.data??[]).map(p=>({id:`article-${p.id}`,name:p.title||'Без названия',type:'Статья',href:`/staff/blog/${p.id}`})),...(productDrafts.data??[]).map(p=>({id:`product-${p.id}`,name:p.name,type:'Товар',href:`/staff/products/${p.id}`}))];
  return <>
   <header className={s.overviewHeading}><div><h1>Рабочий стол.</h1><p>Каталог / Публикации</p></div><div className={s.quickActions}><Link className={s.primary} href="/staff/products/new">Добавить товар +</Link><Link className={s.underlink} href="/staff/blog/new">Написать статью ↗</Link></div></header>
   <div className={s.metrics}><Link href="/staff/products"><strong>{products.count??0}</strong><span>Товары</span></Link><Link href="/staff/blog"><strong>{articles.count??0}</strong><span>Статьи</span></Link><a href="#drafts"><strong>{draftCount}</strong><span>Черновики</span></a></div>

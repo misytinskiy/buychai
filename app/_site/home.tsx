@@ -7,6 +7,7 @@ import SmoothScroll from "../components/smooth-scroll";
 import TeaPaths from "./tea-paths";
 // import Background from "./background";
 import TeaManifesto from "./tea-manifesto";
+import TeaPromotions from "./tea-promotions";
 import TeaJournal from "./tea-journal";
 import TeaFooter from "./tea-footer";
 // import TeaShowcase from "./tea-showcase";
@@ -41,6 +42,7 @@ export default async function HomePage() {
         </section>
        
         <TeaManifesto />
+        <TeaPromotions />
         {/* <TeaShowcase /> */}
         <TeaSelectionGallery />
        

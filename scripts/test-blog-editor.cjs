@@ -28,3 +28,14 @@ assert.doesNotThrow(() => validateDraft(d, true));
 assert.throws(() => validateDraft({ ...d, published_at: '2026-02-31' }));
 assert.throws(() => validateDraft({ ...d, image: 'javascript:alert(1)' }));
 console.log('Blog document: conversion, nesting, links, galleries, validation — passed');
+
+const { suggestSlug, publicationIssues } = require('../app/staff/blog/editor/draft-ux.ts');
+assert.equal(suggestSlug('Чай без спешки!'), 'chay-bez-speshki');
+assert.equal(suggestSlug('Шай мәдениеті'), 'shay-madenieti');
+assert.equal(suggestSlug('Tea & rituals'), 'tea-rituals');
+assert.deepEqual(publicationIssues(d), {});
+assert.ok(publicationIssues({ ...d, image: '', alt: '' }).image);
+assert.ok(publicationIssues({ ...d, image: 'javascript:alert(1)' }).image);
+assert.ok(publicationIssues({ ...d, published_at: '2026-02-31' }).published_at);
+assert.ok(publicationIssues({ ...d, document: gallery }).document);
+console.log('Blog UX: slug suggestions and field-specific publication errors — passed');
