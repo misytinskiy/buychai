@@ -1,0 +1,17 @@
+/* Keep the same typography inside the shared tea-step-details layout. */
+main a.action {
+  display: inline-block;
+  width: fit-content;
+  color: var(--ink);
+  font: 500 clamp(14px, 1.2vw, 38px)/1.35 var(--font-source-code), monospace;
+  letter-spacing: normal;
+  border-bottom: 1px solid;
+}
+.action span { display: inline-block; }
+@media (max-width: 560px) {
+  main a.action { font-size: 16px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .action span { transition: transform .25s ease; }
+  .action:hover span { transform: translate(12%, -12%); }
+}

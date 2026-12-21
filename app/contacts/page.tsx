@@ -1,8 +1,8 @@
+import TeaFooter from '../_site/tea-footer';
 
 import {getTranslation} from "@/lib/i18n/server";
 import type { Metadata } from "next";
 import Image from "next/image";
-import Link from "next/link";
 import InnerHeader from "../components/inner-header";
 import SmoothScroll from "../components/smooth-scroll";
 import teaSet from "../../public/contacts/tea-set.png";
@@ -43,14 +43,7 @@ export default async function ContactsPage() {
         <Image src={teaSet} alt={translate("Зелёный керамический чайник с плетёной ручкой и чашка чая")} sizes="(max-width: 760px) 90vw, 50vw" preload />
       </div>
     </main>
-    <footer className={s.footer}>
-      <span className={s.caption}>{translate("Чай для людей и бизнеса")}</span>
-      <nav aria-label={translate("Навигация в подвале")}>
-        <Link href="/catalog">{translate("Каталог")}</Link>
-        <Link href="/account/wholesale">{translate("B2B")}</Link>
-        <Link href="/blog">{translate("Блог")}</Link>
-      </nav>
-      <Link className={s.wordmark} href="/" aria-label={translate("BUYCHAI — главная")}>{translate("buychai")}</Link>
-    </footer>
+    <section className={s.company} aria-label={translate("Реквизиты и связь")}><h2>{translate("Реквизиты и связь")}</h2><div><p>{translate("ТОО «BuyChai» · БИН 230640008579")}</p><p>{translate("Юридический адрес: Алматы, ул. Кунаева, 32.")}</p><p>{translate("Самовывоз: Алматы, ул. Казыбек би, 22, офис 114.")}</p><p>{translate("Поддержка: пн–пт, 09:00–19:00. Самовывоз: пн–пт, 10:00–16:00. Время Алматы.")}</p><p><a href="tel:+77758677096">+7 775 867 70 96</a> · <a href="mailto:buychai@yandex.kz">buychai@yandex.kz</a></p></div></section>
+    <TeaFooter />
   </div></SmoothScroll>;
 }

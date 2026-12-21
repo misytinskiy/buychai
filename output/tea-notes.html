@@ -1,0 +1,47 @@
+<div id="buy-notes" class="viz-carousel viz-dotted-background" aria-label="Характер чая" data-previous-label="Назад" data-next-label="Дальше">
+ <section data-variant="Крупный набор" aria-label="Крупный набор"></section>
+ <section data-variant="Ботанические знаки" aria-label="Ботанические знаки" hidden></section>
+ <section data-variant="Дегустационная запись" aria-label="Дегустационная запись" hidden></section>
+</div>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@500;800&family=Source+Code+Pro:wght@500&display=swap');
+#buy-notes .paper{container-type:inline-size;background:#e3f2af;color:#3c3c31;padding:5% 4%;font:800 16px/1 Manrope,Arial,sans-serif}
+#buy-notes .cap{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid;padding-top:12px;gap:10px}
+#buy-notes small{font:500 clamp(10px,1.55cqw,14px)/1.3 'Source Code Pro',monospace}
+#buy-notes .cap strong{font-size:clamp(23px,4.8cqw,52px);letter-spacing:-.065em}
+#buy-notes .body{height:max(175px,33cqw);display:flex;align-items:center;justify-content:space-between}
+#buy-notes .word{font-size:calc(9.2cqw * var(--size));letter-spacing:-.08em}
+#buy-notes .slash{font:500 8cqw/1 Manrope,Arial}
+#buy-notes .item{flex:1;text-align:center}
+#buy-notes svg{color:inherit;display:block;width:17cqw;margin:0 auto 2cqw;transition:transform .45s}
+#buy-notes .item:hover svg{transform:rotate(-9deg) scale(1.08)}
+#buy-notes .item b{font-size:calc(4.9cqw * var(--size));letter-spacing:-.06em}
+#buy-notes .list{width:61%}
+#buy-notes .row{display:flex;align-items:center;gap:5cqw;padding:1.3cqw 0}
+#buy-notes .row+.row{border-top:1px solid}
+#buy-notes .row b{font-size:calc(6.3cqw * var(--size));letter-spacing:-.07em}
+#buy-notes .intro{font-size:8cqw;letter-spacing:-.075em;line-height:.93}
+#buy-notes .end small:last-child{text-align:right}
+@container(max-width:420px){#buy-notes svg{width:24cqw}#buy-notes .row{padding:2.6cqw 0}#buy-notes .row b{font-size:8cqw}#buy-notes .item b{font-size:6cqw}}
+</style>
+<script>
+(()=>{
+const root=document.getElementById('buy-notes');
+const words=['Floral','Herbal','Smooth'];
+const repeat=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('');
+const icons=[
+repeat(9,i=>'<ellipse cx="60" cy="33" rx="12" ry="25" transform="rotate('+i*40+' 60 60)"/>')+'<circle cx="60" cy="60" r="9" fill="currentColor"/>',
+'<path d="M23 108 Q58 76 92 13 M40 90 Q12 39 95 10 Q110 78 40 90Z" fill="#d3e95c"/><path d="M22 109 Q66 73 95 10"/>'+repeat(5,i=>'<path d="M'+(40+i*10)+' '+(91-i*12)+' q-4 -13 '+(i*2+3)+' -29 m-'+(i*2+3)+' 29 q18 -4 28 -14"/>'),
+repeat(7,i=>'<ellipse cx="60" cy="'+(34+i*9)+'" rx="'+(51-Math.abs(i-3)*5)+'" ry="21" '+(i===0?'fill="#d3e95c"':'')+'/>')];
+const designs=[words.map(w=>'<span class="word">'+w+'</span>').join('<span class="slash">/</span>'),
+words.map((w,i)=>'<div class="item"><svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.45" aria-hidden="true">'+icons[i]+'</svg><b>'+w+'</b></div>').join(''),
+'<div class="intro">Tea<br>character.</div><div class="list">'+words.map((w,i)=>'<div class="row"><small>0'+(i+1)+'</small><b>'+w+'</b></div>').join('')+'</div>'];
+root.querySelectorAll('[data-variant]').forEach((section,i)=>{
+section.innerHTML='<div class="paper" aria-label="Характер чая"><div class="cap">'+(i===2?'<small>BUYCHAI / TEA DETAILS</small>':'<strong>Tea character.</strong>')+'<small>[ 01—03 ]</small></div><div class="body">'+designs[i]+'</div><div class="cap end"><small>BUYCHAI</small><small>Every tea has its own character.</small></div></div>';
+const paper=section.firstElementChild,state={size:100};
+const render=()=>paper.style.setProperty('--size',state.size/100);
+render();
+if(globalThis.Tweak)new Tweak({container:paper,onChange:render}).addSlider(state,'size',{label:'Размер подписей',min:85,max:103,unit:'%'});
+});
+})();
+</script>

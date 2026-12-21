@@ -22,7 +22,7 @@
   display: flex;
   justify-content: space-between;
   gap: 24px;
-  padding: 32px 4vw 0;
+  padding: 32px var(--page-padding) 0;
   font: 400 clamp(10px, .9vw, 15px)/1.4 var(--font-source-code), monospace;
   text-transform: uppercase;
 }
@@ -32,7 +32,7 @@
   align-items: flex-end;
   justify-content: space-between;
   gap: 24px;
-  padding: 0 4vw 3vw;
+  padding: 0 var(--page-padding) 3vw;
   font: 400 16px var(--font-source-code), monospace;
 }
 .intro p { margin: 0; }
@@ -66,9 +66,9 @@
 }
 @media (max-width: 600px) {
   .section { min-height: 85svh; }
-  .topline { padding: 24px 5vw 0; gap: 16px; font-size: 9px; }
+  .topline { padding: 24px var(--page-padding) 0; gap: 16px; font-size: 9px; }
   .topline span:last-child { text-align: right; }
-  .intro { flex-direction: column; align-items: flex-start; gap: 20px; padding: 0 5vw 10vw; }
+  .intro { flex-direction: column; align-items: flex-start; gap: 20px; padding: 0 var(--page-padding) 10vw; }
 }
 @media (prefers-reduced-motion: reduce) {
   .link::after { transition: none; }

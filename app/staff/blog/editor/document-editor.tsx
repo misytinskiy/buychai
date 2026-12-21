@@ -1,4 +1,5 @@
 'use client';
+import Spinner from '../../../components/spinner';
 import { type ComponentProps, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { EditorContent, useEditor, type Editor, type JSONContent } from '@tiptap/react';
 import { BubbleMenu } from '@tiptap/react/menus';
@@ -136,7 +137,7 @@ export default function DocumentEditor({ initial, onChange, onBusy }: { initial:
   if (event.key === 'Enter' && filtered[active]) { insert(filtered[active].type); return true; }
   return false;
  }; });
- if (!editor) return <p className="story-editor-loading">Загружаем редактор…</p>;
+ if (!editor) return <Spinner label="Загружаем редактор…"/>;
  function changeBlock(action: 'up' | 'down' | 'duplicate' | 'delete') {
   const blockPos = actionPos.current;
   closeMenus();

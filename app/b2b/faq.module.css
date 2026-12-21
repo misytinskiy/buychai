@@ -1,0 +1,80 @@
+.section {
+  margin: clamp(64px, 8vw, 180px) var(--page-padding) 0;
+  color: var(--ink);
+  font-family: var(--font-roobert), sans-serif;
+}
+.section h2 {
+  margin: 0 0 .55em;
+  font-size: 4.3cqw;
+  line-height: 1;
+  letter-spacing: -.045em;
+  text-wrap: balance;
+}
+.section details { border-top: 1.5px solid; }
+.section details:last-child { border-bottom: 1.5px solid; }
+.section summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1em;
+  list-style: none;
+  cursor: pointer;
+  padding: 1em 0;
+  font-size: clamp(21px, 2.25vw, 64px);
+  line-height: 1.1;
+  font-weight: 500;
+  letter-spacing: -.025em;
+}
+.section summary::-webkit-details-marker { display: none; }
+.icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 .72em;
+  aspect-ratio: 1;
+}
+.icon::before, .icon::after {
+  content: "";
+  grid-area: 1 / 1;
+  width: 100%;
+  height: max(1.5px, .06em);
+  background: currentColor;
+}
+.icon::after { transform: rotate(90deg); }
+.section details[open] .icon { transform: rotate(180deg); }
+.section details[open] .icon::after { transform: rotate(0); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .section details { --ease: cubic-bezier(.22, .8, .25, 1); }
+  .icon, .icon::after { transition: transform 420ms var(--ease); }
+
+  @supports selector(details::details-content) and (transition-behavior: allow-discrete) {
+    .section details::details-content {
+      display: grid;
+      grid-template-rows: 0fr;
+      opacity: 0;
+      transition: grid-template-rows 420ms var(--ease),
+        opacity 200ms ease, content-visibility 420ms allow-discrete;
+    }
+    .section details[open]::details-content {
+      grid-template-rows: 1fr;
+      opacity: 1;
+    }
+    .answer { overflow: hidden; }
+    .answer p {
+      transform: translateY(-.45em);
+      transition: transform 420ms var(--ease);
+    }
+    .section details[open] p { transform: translateY(0); }
+  }
+}
+.section p {
+  max-width: min(65ch, 92%);
+  margin: 0;
+  padding-bottom: 1.5em;
+  font: 400 clamp(15px, 1.4vw, 30px)/1.45 var(--font-source-code), monospace;
+  text-wrap: pretty;
+}
+@media (max-width: 740px) {
+  .section h2 { font-size: 11vw; }
+  .section p { max-width: none; }
+}

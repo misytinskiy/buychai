@@ -1,3 +1,4 @@
+import TeaFooter from '../_site/tea-footer';
 import {getTranslation} from "@/lib/i18n/server";
 import { getTeas } from "../_site/catalog-data";
 import type { Metadata } from "next";
@@ -11,5 +12,5 @@ export async function generateMetadata(){const {t}=await getTranslation();return
 
 export default async function CatalogPage() {
   const teas = await getTeas();
-  return <SmoothScroll><TeaSelection teas={teas} /></SmoothScroll>;
+  return <SmoothScroll><TeaSelection teas={teas} /><TeaFooter /></SmoothScroll>;
 }

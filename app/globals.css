@@ -1,4 +1,5 @@
-:root { --background: #e3f2af; --ink: #3c3c31; }
+:root { --background: #e3f2af; --ink: #3c3c31; --page-padding: 4vw; }
+@media (max-width: 760px) { :root { --page-padding: 5vw; } }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--background); color: var(--ink); font-family: var(--font-raleway), sans-serif; -webkit-font-smoothing: antialiased; }
 button, a { -webkit-tap-highlight-color: transparent; }
@@ -16,3 +17,12 @@ button:focus-visible, a:focus-visible { outline: 1px solid currentColor; outline
 .language-switcher button:hover { opacity:1; }
 @media(max-width:760px) { header:has(> nav[aria-label]) > .language-switcher { display:none; } }
 html:lang(kk) h1,html:lang(kk) h2,html:lang(kk) h3 { overflow-wrap:anywhere; }
+
+/* A quiet focus cue for editable fields, shared by the storefront and staff UI. */
+input:where(:not([type="range"])):focus, textarea:focus, select:focus, [contenteditable="true"]:focus {
+ outline: none !important;
+ box-shadow: inset 0 -2px 0 #7c925a !important;
+}
+input:is([type="checkbox"],[type="radio"]):focus-visible {
+ box-shadow: 0 0 0 3px #7c925a55 !important;
+}

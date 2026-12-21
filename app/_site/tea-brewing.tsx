@@ -40,7 +40,6 @@ function BrewingControls({ tea, isMatcha }: { tea: Tea; isMatcha: boolean }) {
  const grams = isMatcha ? volume * (latte ? 3 / 100 : 2 / 60) : volume * (gongfu ? 4 / 100 : profile.grams / 200);
  const min = isMatcha ? (latte ? 50 : 40) : gongfu ? 80 : 200;
  const max = isMatcha ? (latte ? 150 : 120) : gongfu ? 250 : 1000;
- const step = isMatcha || gongfu ? 10 : 50;
  const clock = remaining ?? seconds;
  const formattedTime = `${Math.floor(clock / 60).toString().padStart(2, '0')}:${(clock % 60).toString().padStart(2, '0')}`;
  const reset = () => { setDeadline(null); setRemaining(null); };
@@ -77,7 +76,10 @@ function BrewingControls({ tea, isMatcha }: { tea: Tea; isMatcha: boolean }) {
     <div className={s.methods} role="group" aria-label={t('Способ приготовления')}>{methods.map((name, index) => <button key={name} type="button" aria-pressed={method === index} onClick={() => { setMethod(index); setVolume(isMatcha ? (index === 0 ? 60 : 100) : index === 2 ? 100 : index === 1 ? 500 : 300); reset(); }}>{t(name)}</button>)}</div>
     <div className={s.volume}>
      <label htmlFor="brewing-volume">{t('Объём воды')}<output htmlFor="brewing-volume">{volume} {t('мл')}</output></label>
-     <input id="brewing-volume" type="range" min={min} max={max} step={step} value={volume} aria-valuetext={`${volume} ${t('мл')}`} onChange={event => { setVolume(Number(event.target.value)); reset(); }} />
+     <div className={s.slider}>
+      <input id="brewing-volume" type="range" min={min} max={max} step={1} value={volume} aria-valuetext={`${volume} ${t('мл')}`} onChange={event => { setVolume(Number(event.target.value)); reset(); }} />
+      <span className={s.thumb} aria-hidden="true" style={{ left: `${(volume - min) / (max - min) * 100}%` }} />
+     </div>
      <div className={s.bounds} aria-hidden="true"><span>{min}</span><span>{max}</span></div>
     </div>
     <dl className={s.metrics}>

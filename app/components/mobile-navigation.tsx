@@ -79,7 +79,7 @@ export default function MobileNavigation({ labels = ["Shop", "B2B", "Blog", "Con
     <dialog ref={dialog} id={id} className={s.dialog} aria-label={translate("Меню сайта")} onCancel={event => { event.preventDefault(); void close(); }} onClose={() => { animation.current?.cancel(); closing.current = false; setOpen(false); }}>
       <div className={s.top}><Link href="/" onClick={navigate} className={s.logo}>{translate("buychai")}</Link><button type="button" className={s.icon} aria-label={translate("Закрыть меню")} onClick={close} autoFocus><svg viewBox="0 0 28 28"><path d="m5 5 18 18M5 23 23 5"/></svg></button></div>
       <nav className={s.links} aria-label={translate("Мобильная навигация")}>
-        {["/catalog", "/account/wholesale", "/blog", "/contacts"].map((href, index) => <Link href={href} key={href} onClick={navigate}>{translate(labels[index])}<span aria-hidden="true">↗</span></Link>)}
+        {["/catalog", "/b2b", "/blog", "/contacts"].map((href, index) => <Link href={href} key={href} onClick={navigate}>{translate(labels[index])}<span aria-hidden="true">↗</span></Link>)}
       </nav>
       <div className={s.bottom}><Link href="/account" onClick={navigate}>{translate("My account ↗")}</Link>{translate(languages)}</div>
       <p className={s.caption}>{translate("GOOD DAY. GOOD TEA.")}</p>

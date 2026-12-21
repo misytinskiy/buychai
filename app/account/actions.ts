@@ -1,4 +1,5 @@
 'use server';
+import {legalReceipt} from '@/lib/legal/version';
 import {supabase} from '../../lib/supabase/server';
 import {headers} from 'next/headers';
 import {redirect} from 'next/navigation';
@@ -15,16 +16,12 @@ export async function accountAction(mode:string,form:FormData):Promise<Result>{
  if(mode==='login'){
   const {error}=await db.auth.signInWithPassword({email,password});
   if(error)return {error:'Не удалось войти. Проверьте email, пароль и подтверждение почты.'};
-  const {data:{user}}=await db.auth.getUser();
-  if(user){
-   const {data:staff}=await db.from('staff_members').select('user_id').eq('user_id',user.id).maybeSingle();
-   if(staff)redirect('/staff');
-  }
  }else if(mode==='register'){
+  const receipt=legalReceipt(form);if(!receipt)return {error:'Подтвердите согласие на обработку данных. Если документ обновился, обновите страницу.'};
   const type=value('account_type');
   if(!['b2c','b2b'].includes(type)||value('full_name').length<2)return {error:'Укажите имя и тип кабинета.'};
   if(type==='b2b'&&(!value('company_name')||!value('tax_id')))return {error:'Укажите компанию и её регистрационный номер.'};
-  const {data,error}=await db.auth.signUp({email,password,options:{emailRedirectTo:`${origin}/auth/callback`,data:{full_name:value('full_name'),account_type:type,company_name:value('company_name'),tax_id:value('tax_id')}}});
+  const {data,error}=await db.auth.signUp({email,password,options:{emailRedirectTo:`${origin}/auth/callback`,data:{legal_receipt:receipt,full_name:value('full_name'),account_type:type,company_name:value('company_name'),tax_id:value('tax_id')}}});
   if(error)return {error:'Регистрация не выполнена. Попробуйте позже или войдите в существующий аккаунт.'};
   if(data.session)redirect('/account');
   return {message:'Если адрес доступен для регистрации, на него придёт письмо. Подтвердите почту и войдите в кабинет.'};
@@ -52,5 +49,5 @@ export async function repeatOrder(id:string){
  if(error||!order)return {error:'Заказ не найден.',items:[]};
  const {getShoppingTeas}=await import('./data');const products=await getShoppingTeas();
  const items=(order.items as {product_id:string;weight:number|null;quantity:number}[]).filter(x=>products.some(p=>p.id===x.product_id&&(p.retail_weights.length?x.weight!==null&&p.retail_weights.includes(x.weight):x.weight===null))).map(x=>({id:x.product_id,weight:x.weight,quantity:x.quantity}));
- return {items,error:items.length<order.items.length?'Некоторые товары или фасовки больше недоступны. Доступные позиции добавлены в корзину.':undefined};
+ return {items,error:items.length===0?'Товары из этого заказа сейчас недоступны. Выберите другой чай в каталоге.':items.length<order.items.length?'Некоторые товары или фасовки больше недоступны. Доступные позиции добавлены в корзину.':undefined};
 }

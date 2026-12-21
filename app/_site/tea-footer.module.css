@@ -1,5 +1,5 @@
 .footer {
-  padding: 0 3.6vw 24px;
+  padding: 0 var(--page-padding) 24px;
   background: var(--background);
   color: var(--ink);
   font-family: var(--font-roobert), sans-serif;
@@ -25,10 +25,12 @@
   .navigation a:hover span { transform: translateY(-3px); }
 }
 @media (max-width: 600px) {
-  .footer { padding: 0 5vw 20px; }
+  .footer { padding: 0 var(--page-padding) 20px; }
   .top { flex-direction: column; gap: 32px; padding-top: 50px;  border-top: none;}
   .message p { margin-top: 18px; }
   .navigation { width: 100%; min-width: 0; }
   .wordmark { margin-block: 48px 24px; }
   .bottom { font-size: 9px; gap: 12px; }
 }
+
+.legal{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:12px 24px}.legal a{text-decoration:underline;text-underline-offset:4px}@media(max-width:760px){.bottom{flex-direction:column}.legal{justify-content:flex-start;gap:12px 18px;font-size:11px}}

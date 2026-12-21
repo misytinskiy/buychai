@@ -1,0 +1,86 @@
+.section {
+  position: relative;
+  background: var(--background);
+  color: var(--ink);
+  font-family: var(--font-roobert), sans-serif;
+  margin: clamp(40px, 5vw, 112px) 0;
+}
+.section h2 {
+  position: absolute;
+  left: var(--page-padding);
+  top: 4%;
+  font-size: 5.65vw;
+  line-height: 1;
+  margin: 0;
+  letter-spacing: -.032em;
+  -webkit-text-stroke: .015em;
+}
+.panorama {
+  display: grid;
+  grid-template-columns: 762fr 910fr;
+}
+.block { position: relative; }
+.street { display: block; width: 100%; height: auto; }
+.block ul { list-style: none; margin: 0; padding: 0; }
+.block li {
+  position: absolute;
+  width: max(1px, .1vw);
+  background: currentColor;
+  font-size: 2.4vw;
+  line-height: 1;
+  letter-spacing: -.025em;
+  font-weight: 700;
+  white-space: nowrap;
+  text-transform: lowercase;
+}
+.block li::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: currentColor;
+  width: .22em;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  box-shadow: 0 0 0 .035em var(--background);
+}
+.block span {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.above::before { top: 100%; }
+.below::before { top: 0; }
+.above span { bottom: 100%; padding-bottom: .24em; }
+.below span { top: 100%; padding-top: .12em; }
+.block:last-child li:last-child span { transform: translateX(-62%); }
+.section:lang(kk) li { font-size: 2.38vw; }
+.section a {
+  position: absolute;
+  right: var(--page-padding);
+  bottom: 4.5%;
+}
+.light { opacity: 0; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .light, .canopy { transition: transform .35s ease, opacity .3s; }
+  .building:hover .light { opacity: .65; }
+  .canopy { transform-box: fill-box; transform-origin: top center; }
+  .building:hover .canopy { transform: scaleY(1.13); }
+}
+@media (max-width: 760px) {
+  .section { overflow: hidden; }
+  .section h2 { position: static; margin: 0 var(--page-padding); font-size: 8.8vw; }
+  .section:lang(kk) h2 { font-size: 7.2vw; }
+  .panorama { display: block; }
+  .block:first-child { margin: -25vw 0 -10vw; }
+  .block:last-child { margin: -12vw 0 -6vw; }
+  .block li { font-size: 5.6vw; }
+  .block:last-child li { font-size: 4.8vw; }
+  .section:lang(kk) .block li { font-size: 4.5vw; }
+  .section:lang(kk) .block:last-child li { font-size: 4vw; }
+  .section > a:last-child {
+    position: relative;
+    display: block;
+    margin-left: auto;
+  }
+}

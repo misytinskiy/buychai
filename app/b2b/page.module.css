@@ -1,0 +1,83 @@
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: var(--background);
+  color: var(--ink);
+  display: flex;
+  flex-direction: column;
+  padding-block: max(90px, 6vw) 3svh;
+  min-height: min(100svh, 77vw);
+}
+
+.hero :global(.site-nav) > a[aria-current]::after { transform: scaleX(1); }
+.hero :global(.language-switcher) button { opacity: 1; }
+
+.title {
+  --upper: 16.4vw;
+  --lower: 19vw;
+  margin: 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  font-family: var(--font-roobert), sans-serif;
+  font-weight: 700;
+  text-align: center;
+  line-height: .94;
+}
+.title:lang(kk) { --upper: 18.4vw; --lower: 15.3vw; }
+.title:lang(en) { --upper: 17.5vw; --lower: 18.4vw; }
+.first, .last {
+  letter-spacing: -.045em;
+  white-space: nowrap;
+}
+.first { font-size: var(--upper); }
+.last { font-size: var(--lower); }
+.shelf {
+  position: relative;
+  width: 100%;
+  height: auto;
+  mask: url("/b2b/tea-shelf-mask.svg") center / 100% 100% no-repeat;
+  margin: -2.4% 0 .4%;
+  pointer-events: none;
+
+}
+.details {
+  margin: 1.8vw var(--page-padding) 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font: 500 clamp(14px, 1.2vw, 38px)/1.35 var(--font-source-code), monospace;
+}
+.details p { margin: 0; }
+@media (min-width: 1025px) and (orientation: landscape) {
+  .hero { padding-block: max(76px, 5.6vw) 2.4svh; }
+  .title:lang(ru) { --upper: 18.3vw; --lower: 19.7vw; }
+  .title:lang(kk) { --upper: 19.1vw; --lower: 16vw; }
+  .title:lang(en) { --upper: 18.1vw; --lower: 17.3vw; }
+  .first, .last { -webkit-text-stroke: .018em; }
+  .last { margin-top: -1.6vw; }
+  .title:lang(ru) .last { margin-top: -5.25vw; transform: scaleX(1.11); }
+  .title:lang(kk) .last { transform: translateY(.45vw) scaleY(.94); }
+  .title:lang(en) .last { transform: scale(1.11, .89); }
+  .shelf { margin-top: -3.4%; margin-bottom: -.6%; }
+  .details { margin-top: 2.25vw; }
+}
+@media (max-width: 1024px), (orientation: portrait) {
+  .hero { min-height: 100svh; padding-block: 90px 4svh; }
+  .first, .last { letter-spacing: -.03em; }
+  .shelf { width: 142%; margin: 1% 0; left: 1%; }
+  .details { margin-top: 3vw; gap: 18px; }
+}
+@media (max-width: 560px) {
+  .title { align-items: flex-start; text-align: left; }
+  .first, .last { margin-inline: var(--page-padding); }
+  .title:lang(kk) { --lower: 14.6vw; }
+  .title:lang(en) { --lower: 17.6vw; }
+  .title .first { white-space: normal; font-size: 22vw; line-height: .98; }
+  .shelf { width: 209%; margin: 0; left: -42.7%; }
+  .details { flex-direction: column; font-size: 16px; }
+  .details p { max-width: 26ch; }
+}

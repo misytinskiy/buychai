@@ -39,3 +39,5 @@
   .wordmark { margin: 10px 0 0; font-size: 23vw; }
 }
 @media (prefers-reduced-motion: reduce) { .link::after { transition: none; } .social:hover::after { animation: none; } }
+
+.company{margin:0 4vw 50px;padding-top:30px;border-top:1px solid currentColor;display:grid;grid-template-columns:1fr 1.5fr;gap:30px}.company h2{font-size:clamp(24px,3vw,40px);margin:0}.company p{font-size:16px;line-height:1.6;margin:0 0 14px}.company a{text-decoration:underline;text-underline-offset:4px}@media(max-width:760px){.company{margin-inline:5vw;grid-template-columns:1fr}}

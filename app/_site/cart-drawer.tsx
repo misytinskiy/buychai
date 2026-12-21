@@ -1,4 +1,5 @@
 'use client';
+import Spinner from '../components/spinner';
 import {useTranslation} from "@/lib/i18n/client";
 
 
@@ -115,7 +116,7 @@ export default function CartDrawer() {
       </header>
       <div className={s.content}>
         {!items.length ? <div className={s.empty}><p>{translate("Здесь будет")}<br/>{translate("ваш любимый чай.")}</p><Link href="/catalog" onClick={close}>{translate("Выбрать чай ↗")}</Link></div>
-          : loading ? <p role="status">{translate("Загружаем ваш выбор…")}</p>
+          : loading ? <Spinner label={translate("Загружаем ваш выбор…")}/>
           : error ? <div role="alert"><p>{translate("Не удалось загрузить товары. Попробуйте ещё раз.")}</p><button className={s.retry} onClick={() => { setLoading(true); setError(false); setAttempt(value => value + 1); }}>{translate("Повторить ↗")}</button></div>
           : items.map(item => {
             const tea = products.find(product => product.id === item.id);

@@ -1,0 +1,14 @@
+.page { min-height: 100svh; background: var(--background); color: var(--ink); padding: 32px 4vw 60px; font-family: var(--font-roobert),sans-serif; }
+.logo { display: flex; align-items: center; gap: 14px; width: fit-content; font-size: 35px; font-weight: 700; text-decoration: none; }
+.logo span, .eyebrow { font: 400 12px/1.5 var(--font-source-code),monospace; letter-spacing: .1em; text-transform: uppercase; }
+.panel { width: min(100%, 440px); margin: 10vh auto 0; }
+.panel h1 { font-size: clamp(36px,4vw,54px); line-height: 1.05; letter-spacing: -.04em; margin: 20px 0; }
+.panel p { line-height: 1.6; }
+.form { display: grid; gap: 24px; margin-top: 32px; }
+.form label { display: grid; gap: 10px; font-size: 14px; }
+.form input { width: 100%; padding: 12px 0; background: transparent; color: inherit; border: 0; border-bottom: 1px solid currentColor; font: inherit; border-radius: 0; }
+.form button { background: var(--ink); color: var(--background); padding: 16px; border: 0; font: inherit; cursor: pointer; }
+.form button:disabled { opacity: .6; cursor: wait; }
+.links { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 24px; font-size: 13px; }
+.page [role=alert] { color: #943b30; }
+.page :focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }

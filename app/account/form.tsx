@@ -1,4 +1,5 @@
 'use client';
+import ConsentFields from '../components/legal/consent-fields';
 import {useTranslation} from "@/lib/i18n/client";
 
 import {useState,useTransition} from 'react';
@@ -20,6 +21,7 @@ export default function AccountForm({mode,profile,email}:{mode:string;profile?:P
  {mode==='login'?<div className={a.passwordField}><label htmlFor="login-password">{translate("Пароль")}</label><div className={a.passwordInput}><input id="login-password" name="password" type={showPassword?'text':'password'} autoComplete="current-password" required minLength={1} maxLength={128}/><button type="button" className={a.reveal} aria-label={translate(showPassword?'Скрыть пароль':'Показать пароль')} aria-pressed={showPassword} onClick={()=>setShowPassword(!showPassword)}><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/>{showPassword&&<path d="m4 3 16 18"/>}</svg></button></div><Link className={a.forgot} href="/account/forgot">{translate("Не помню пароль")}</Link></div>:['register','reset'].includes(mode)&&<label>{translate(mode==='reset'?'Новый пароль':'Пароль')}<input name="password" type="password" autoComplete={mode==='login'?'current-password':'new-password'} required minLength={10} maxLength={128}/>{mode!=='login'&&<small>{translate("Не менее 10 символов.")}</small>}</label>}
  {personal&&type==='b2b'&&<><label>{translate("Компания / ИП")}<input name="company_name" autoComplete="organization" defaultValue={profile?.company_name} maxLength={100} required/></label><label>{translate("ИНН / БИН / регистрационный номер")}<input name="tax_id" defaultValue={profile?.tax_id} maxLength={100} required/></label></>}
  {mode==='profile'&&<><label>{translate("Телефон")}<input name="phone" type="tel" autoComplete="tel" defaultValue={profile?.phone} maxLength={40}/></label><label>{translate("Город")}<input name="city" autoComplete="address-level2" defaultValue={profile?.city} maxLength={100}/></label><label>{translate("Адрес")}<input name="address" autoComplete="street-address" defaultValue={profile?.address} maxLength={300}/></label></>}
+ {mode==='register'&&<ConsentFields disabled={pending}/>}
  {translate(result.error&&<p role="alert">{translate(result.error)}</p>)}{translate(result.message&&<p role="status">{translate(result.message)}</p>)}
  <button className={s.button} disabled={pending}>{translate(pending?'Подождите…':({login:'Войти ↗',register:'Создать кабинет ↗',forgot:'Получить ссылку ↗',reset:'Сохранить пароль ↗',profile:'Сохранить данные ↗'}[mode]))}</button>
  {mode==='login'&&<p className={a.signup}>{translate("Нет аккаунта?")} {" "}<Link href="/account/register">{translate("Зарегистрироваться ↗")}</Link></p>}

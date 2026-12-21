@@ -67,3 +67,7 @@
 @media(max-width:1000px){.overviewGrid{grid-template-columns:1fr}.draftsPanel{border-left:0}.metrics{margin-block:38px 44px}.editor{grid-template-columns:1fr}.editorSide{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}}
 @media(max-width:700px){.workspace{display:block}.sidebar{position:relative;height:auto;gap:24px;padding:22px 5vw}.sidebar .logo{font-size:30px}.sidebar nav{display:flex;gap:26px}.sidebar nav a{font-size:17px;gap:12px}.sidebarBottom{display:flex;align-items:center;gap:22px;flex-wrap:wrap;font-size:12px}.sidebarBottom>a:first-child{border:0;padding:0}.email{display:none}.workarea .main{padding:32px 5vw 44px}.overviewHeading h1{font-size:40px}.quickActions{gap:20px}.quickActions .primary{padding:14px 16px;font-size:14px}.metrics{justify-content:space-between;gap:12px}.metrics>a{padding:0 12px 0 0;flex:1;display:block}.metrics strong{font-size:44px}.metrics span{display:block;font-size:12px;margin-top:10px}.draftsPanel>h2{padding:20px}.draftsList{padding-inline:20px}.staffFooter{margin-inline:5vw}.editorSide{grid-template-columns:1fr}.fields{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.rowArrow,.sidebar nav a::after{transition:none}}
+/* The expanded navigation remains usable on short screens and phones. */
+.sidebar{overflow-y:auto;gap:clamp(24px,5vh,60px)}
+.sidebar nav{gap:12px}
+@media(max-width:700px){.sidebar nav{flex-wrap:wrap;gap:14px 22px}.sidebar nav a{font-size:16px;padding-bottom:8px}.metrics{flex-wrap:wrap}.metrics>a{flex-basis:40%}}

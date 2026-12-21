@@ -2,15 +2,9 @@
 import {useTranslation} from "@/lib/i18n/client";
 
 
-import { useRef } from "react";
+import FoldingSteps from "./folding-steps";
 import Image from "next/image";
 import ritualPhoto from "../../public/design1/2.png";
-import { gsap } from "gsap";
-import { useGSAP } from "@gsap/react";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
-import "./tea-ritual-steps.css";
-
-gsap.registerPlugin(useGSAP, ScrollTrigger);
 
 const steps = [
   { title: "CHOOSE", caption: "[ START WITH CURIOSITY ]", items: ["Find your flavor", "Explore an origin", "Follow your mood"], description: "Some days call for something bright and floral. Others, deep and roasted. Choose the leaves that feel right for this moment. There’s no perfect place to start — just your next favorite cup." },
@@ -22,35 +16,7 @@ const steps = [
 export default function TeaRitualSteps() {
  const {t:translate}=useTranslation();
 
-  const section = useRef<HTMLElement>(null);
-
-  useGSAP(() => {
-    const media = gsap.matchMedia();
-    media.add("(min-width: 701px) and (min-height: 550px) and (prefers-reduced-motion: no-preference)", () => {
-      const cards = gsap.utils.toArray<HTMLElement>(".tea-step", section.current);
-      if (cards.length < 2) return;
-      const last = cards[cards.length - 1];
-      const offset = () => Math.min(72, Math.max(44, window.innerWidth * .035));
-
-      cards.slice(0, -1).forEach((card, index) => {
-        gsap.to(card, {
-          y: () => Math.max(0, last.offsetTop - card.offsetTop - (cards.length - 1 - index) * offset()),
-          ease: "none",
-          scrollTrigger: {
-            trigger: card,
-            start: () => `top top+=${24 + index * offset()}`,
-            endTrigger: last,
-            end: () => `top top+=${24 + (cards.length - 1) * offset()}`,
-            scrub: true,
-            invalidateOnRefresh: true,
-          },
-        });
-      });
-    });
-    return () => media.revert();
-  }, { scope: section });
-
-  return <section ref={section} id="tea-ritual" className="tea-steps" aria-labelledby="tea-steps-title">
+  return <FoldingSteps id="tea-ritual">
     <div className="tea-steps-intro">
       <h2 id="tea-steps-title">{translate("[ A RITUAL OF YOUR OWN ]")}</h2>
       <p>{translate("Good tea doesn’t need to be complicated. A few thoughtful steps, a little curiosity, and a moment that’s yours. Here’s where it begins.")}</p>
@@ -64,5 +30,5 @@ export default function TeaRitualSteps() {
         <div className="tea-step-details"><p>{translate(step.caption)}</p><ul>{step.items.map(item => <li key={item}>{translate(item)}</li>)}</ul></div>
       </li>)}
     </ol>
-  </section>;
+  </FoldingSteps>;
 }

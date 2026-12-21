@@ -1,9 +1,11 @@
 'use server';
+import {legalReceipt} from '@/lib/legal/version';
 import {supabase} from '../../lib/supabase/server';
 export async function submitOrder(form: FormData): Promise<{number?:number;error?:string}> {
+ const receipt=legalReceipt(form,true);if(!receipt)return {error:'Подтвердите согласие на обработку данных и ознакомление с офертой. Если документы обновились, обновите страницу.'};
  const field=(name:string,max:number)=>String(form.get(name)??'').trim().slice(0,max);
  if(field('website',200))return {error:'Не удалось отправить заявку.'};
- const customer={name:field('name',100),phone:field('phone',40).replace(/[\s()\-]/g,''),email:field('email',254),delivery:field('delivery',20),city:field('city',100),address:field('address',300),comment:field('comment',2000)};
+ const customer={legal_receipt:receipt,name:field('name',100),phone:field('phone',40).replace(/[\s()\-]/g,''),email:field('email',254),delivery:field('delivery',20),city:field('city',100),address:field('address',300),comment:field('comment',2000)};
  if(customer.name.length<2 || !/^\+?\d{7,15}$/.test(customer.phone))return {error:'Укажите имя и корректный номер телефона.'};
  if(customer.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(customer.email))return {error:'Проверьте email.'};
  if(!['delivery','pickup'].includes(customer.delivery))return {error:'Выберите способ получения.'};

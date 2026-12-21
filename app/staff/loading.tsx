@@ -1,3 +1,4 @@
+import Spinner from '../components/spinner';
 export default function Loading() {
- return <p role="status" style={{ padding: '32px 0' }}>Загружаем товары…</p>;
+ return <Spinner label="Загружаем товары…"/>;
 }

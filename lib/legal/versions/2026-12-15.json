@@ -1,0 +1,554 @@
+{
+  "ru": {
+    "offer": {
+      "title": "Публичная оферта",
+      "intro": "Условия заказа, оплаты, доставки и возврата товаров интернет-магазина BUYCHAI.",
+      "sections": [
+        {
+          "title": "Продавец и область применения",
+          "paragraphs": [
+            "Продавец — Товарищество с ограниченной ответственностью «BuyChai», БИН 230640008579. Юридический адрес: Республика Казахстан, г. Алматы, ул. Кунаева, 32. Фактический адрес и пункт самовывоза: г. Алматы, ул. Казыбек би, 22, офис 114.",
+            "Эта оферта адресована покупателям, приобретающим товары для личных нужд. Корпоративные и оптовые поставки согласуются отдельно. Законные права потребителя не ограничиваются условиями оферты. Лица, не имеющие полной дееспособности, совершают сделки в порядке, установленном законодательством.",
+            "Контакты: +7 775 867 70 96, WhatsApp по этому номеру, buychai@yandex.kz. Поддержка работает с понедельника по пятницу, 09:00–19:00 по времени Алматы."
+          ]
+        },
+        {
+          "title": "Оформление и заключение договора",
+          "paragraphs": [
+            "Покупатель выбирает товар, фасовку и количество, указывает достоверные контактные данные и способ получения. Отправка заявки сохраняет выбор для согласования; сама по себе она не является оплатой. Продавец подтверждает наличие, итоговую сумму и условия получения в WhatsApp или по электронной почте.",
+            "Договор заключается с момента полной оплаты согласованного заказа на условиях оферты. Факт оплаты подтверждается чеком либо иными допустимыми доказательствами. Продавец направляет фискальный чек на email покупателя.",
+            "При отсутствии товара или ошибке в описании либо цене продавец связывается с покупателем. Замена, изменение количества, цены или сроков допускаются только по соглашению. Если продавец отменяет оплаченный заказ из-за отсутствия товара, деньги возвращаются полностью."
+          ]
+        },
+        {
+          "title": "Стоимость и оплата",
+          "paragraphs": [
+            "Расчёты производятся в тенге (KZT). Дополнительные комиссии продавца не взимаются. Стоимость доставки сообщается отдельно и включается в согласованную итоговую сумму. Если на сайте указано «по запросу», цена согласуется до оплаты.",
+            "Основное правило — 100% предоплата; частичная оплата не предусмотрена. Исключения: оплатить при получении можно у собственного водителя BUYCHAI и при самовывозе в офисе. В офисе доступны наличные и терминал BCC. Оплата при получении через другие службы доставки не предусмотрена. Выбранный способ согласуется до подтверждения заказа. Пока сайт принимает заявки без онлайн-оплаты; Halyk ePay ещё не подключён.",
+            "После подключения онлайн-оплаты реквизиты карты будут вводиться в платёжном интерфейсе банка. BUYCHAI не запрашивает PIN, CVV/CVC и коды подтверждения в WhatsApp или по электронной почте. Ошибочное или повторное списание рассматривается по обращению покупателя и возвращается после проверки.",
+            "Условия действующей акции или промокода сообщаются до оформления заказа. Отсутствие специальных условий акции не отменяет общие права покупателя."
+          ]
+        },
+        {
+          "title": "Доставка и самовывоз",
+          "paragraphs": [
+            "Доставка осуществляется по Казахстану. Отправка в страны ЕАЭС до пункта СДЭК или почтой согласуется с продавцом. По Алматы используются собственный курьер или Яндекс; межгород — СДЭК и Казпочта. Минимальная сумма заказа и общие ограничения веса или объёма продавцом не установлены; возможность конкретной перевозки согласуется заранее.",
+            "Сборка заказа, оформленного после 14:00, начинается на следующий рабочий день. Ориентировочная доставка по регионам — от 2 до 10 дней; конкретные сроки и стоимость подтверждаются до оплаты. Автоматического расчёта доставки на сайте пока нет. Бесплатная доставка зависит от адреса и суммы и действует только после подтверждения её условий продавцом.",
+            "Трек-номер направляется в WhatsApp или по электронной почте. При задержке продавец согласует с покупателем дальнейшие действия. При отсутствии получателя, ошибке в адресе, повреждении или утрате посылки расходы на повторную доставку продавец берёт на себя.",
+            "Самовывоз: Алматы, ул. Казыбек би, 22, офис 114, понедельник–пятница, 10:00–16:00 по времени Алматы. Перед поездкой согласуйте готовность и получение заказа. Обязательство по передаче товара исполняется при фактическом получении покупателем или уполномоченным получателем; подтверждением служат документы или электронные данные о вручении."
+          ]
+        },
+        {
+          "title": "Качество товара",
+          "paragraphs": [
+            "Товары должны соответствовать заявленным характеристикам, обязательным требованиям Республики Казахстан и техническим регламентам ЕАЭС. Сведения о составе, сроке годности и условиях хранения пищевой продукции предоставляются до покупки и на упаковке или этикетке.",
+            "Соблюдайте условия хранения. Недостатки пищевой продукции могут быть заявлены в пределах срока годности, в том числе после вскрытия упаковки. При браке, просрочке, повреждении до передачи или ошибке комплектации продавец предлагает замену за свой счёт с бесплатной доставкой; это не ограничивает иные предусмотренные законом требования покупателя."
+          ]
+        },
+        {
+          "title": "Отмена, обмен и возврат",
+          "paragraphs": [
+            "Для отмены до отправки свяжитесь с менеджером: уплаченная сумма возвращается полностью. Если заказ уже отправлен, но ещё не передан, возможность отказа и возмещение документально подтверждённых разумных расходов определяются применимым законодательством. Это условие не ограничивает права при недостатках товара.",
+            "Пищевые товары надлежащего качества, включая чай и матчу, не подлежат обмену или возврату по причине изменения предпочтений, независимо от вскрытия упаковки. Для товаров с недостатками действуют законные способы защиты покупателя.",
+            "Непродовольственный товар надлежащего качества можно обменять или вернуть в течение 14 календарных дней при соблюдении предусмотренных законом условий: товар не использовался, сохранены товарный вид, свойства, пломбы и ярлыки, подтверждён факт покупки. Отсутствие чека само по себе не исключает подтверждения покупки другими способами.",
+            "Напишите в WhatsApp +7 775 867 70 96 и укажите номер заказа. При необходимости продавец запросит сведения о недостатке. Возврат по Алматы согласуется на адрес ул. Казыбек би, 22, офис 114; для посылок — пункт СДЭК, ул. Назарбаева, 65. Не отправляйте товар до согласования способа возврата.",
+            "Возвратная доставка некачественного, повреждённого до передачи или ошибочно отправленного товара оплачивается продавцом; возврат непродовольственного товара надлежащего качества — покупателем. Обращения рассматриваются до двух рабочих дней. Деньги возвращаются тем же способом, которым внесена оплата; при оплате картой — на исходную карту. Срок зачисления зависит от банка и не отменяет обязательные сроки возврата по закону. К акциям и наборам применяются те же правила с учётом категории товара."
+          ]
+        },
+        {
+          "title": "Обращения и споры",
+          "paragraphs": [
+            "Претензию можно направить на buychai@yandex.kz, письменно или заказным письмом по юридическому адресу продавца. Для оперативного обращения доступен WhatsApp. При несогласии с требованиями покупателя продавец направляет мотивированный письменный ответ не позднее 10 календарных дней с момента получения претензии.",
+            "Стороны стремятся урегулировать спор переговорами. Покупатель вправе обратиться в органы защиты прав потребителей, к субъектам досудебного урегулирования либо в суд в порядке, установленном законодательством Республики Казахстан. Контакты уполномоченного органа доступны на gov.kz в разделе Комитета по защите прав потребителей."
+          ]
+        },
+        {
+          "title": "Ответственность и редакции",
+          "paragraphs": [
+            "Стороны несут ответственность в соответствии с законодательством Республики Казахстан. Освобождение от ответственности вследствие непреодолимой силы допускается только в предусмотренных законом случаях и не отменяет права на возврат средств, когда оно предусмотрено законом.",
+            "Новая редакция публикуется на сайте и применяется к договорам, заключённым после её вступления в силу. К ранее заключённым договорам применяется редакция, действовавшая при заключении. Условия оферты не заменяют отдельное согласие на обработку персональных данных или на рекламу."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Политика конфиденциальности",
+      "intro": "Какие данные получает BUYCHAI, для чего они нужны и как воспользоваться своими правами.",
+      "sections": [
+        {
+          "title": "Кто обрабатывает данные",
+          "paragraphs": [
+            "Собственник и оператор — ТОО «BuyChai», БИН 230640008579, Республика Казахстан, г. Алматы, ул. Кунаева, 32. Фактический адрес: Алматы, ул. Казыбек би, 22, офис 114. Обращения о персональных данных: buychai@yandex.kz; телефон +7 775 867 70 96."
+          ]
+        },
+        {
+          "title": "Какие сведения используются",
+          "paragraphs": [
+            "Данные аккаунта: имя, email, идентификатор аккаунта, сведения для входа и восстановления доступа. Пароль обрабатывается сервисом авторизации и не доступен сотрудникам магазина в открытом виде. В профиле можно указать телефон, город и адрес.",
+            "Данные заказа: имя и контакты покупателя, адрес и способ доставки, состав, фасовки, количество, комментарий, номер и дата заказа, согласованная сумма, статусы исполнения и оплаты. Для B2B также используются название компании и её регистрационный номер. Не указывайте в комментариях лишние или чувствительные сведения.",
+            "Технические сведения: IP-адрес, параметры браузера и запросов, сведения о сессии и безопасности, язык интерфейса, состав локальной корзины, версия и факт подтверждения документов. После подключения оплаты — идентификатор платежа, сумма, валюта и проверенный статус; полные карточные реквизиты магазин не хранит."
+          ]
+        },
+        {
+          "title": "Цели и основания обработки",
+          "paragraphs": [
+            "Данные нужны для регистрации и работы кабинета, оформления и исполнения заказов, доставки, оплаты, связи о заказе, поддержки, возвратов, бухгалтерского и налогового учёта, безопасности сайта и подтверждения согласий.",
+            "Основания — согласие субъекта и иные основания, прямо предусмотренные законодательством Республики Казахстан. Обрабатываются только сведения, необходимые для соответствующих целей. Маркетинг требует отдельного добровольного согласия; регистрация и заказ не означают подписку на рекламу."
+          ]
+        },
+        {
+          "title": "Получатели данных",
+          "paragraphs": [
+            "Доступ имеют уполномоченные сотрудники BUYCHAI и исполнители в объёме, необходимом для их задач: собственные и городские курьеры, Яндекс, СДЭК, Казпочта; поставщики бухгалтерских и информационных услуг. Сведения передаются только для конкретной услуги и при наличии законного основания.",
+            "Для сайта используются Supabase — база и авторизация, Vercel — размещение сайта; обращения на официальный email обрабатываются в почтовом сервисе Яндекс. Если вы обращаетесь через WhatsApp или Instagram, эти сервисы обрабатывают сведения по собственным правилам.",
+            "Halyk ePay предусмотрен для будущей онлайн-оплаты. До подключения платежи через него сайт не проводит. Передача государственным органам осуществляется при наличии законного требования. Публичное распространение персональных данных покупателей не предусмотрено."
+          ]
+        },
+        {
+          "title": "Хранение и трансграничная обработка",
+          "paragraphs": [
+            "В текущей технической конфигурации используются зарубежные облачные сервисы Vercel и Supabase; регион базы Supabase — Сингапур. Поэтому обработка не ограничивается территорией Казахстана. Использование международных каналов связи также может сопровождаться трансграничной передачей.",
+            "Законодательство Республики Казахстан предусматривает хранение персональных данных в базе на территории Казахстана. Текущую облачную конфигурацию необходимо привести в соответствие этому требованию до полноценного запуска магазина. Согласие на трансграничную передачу не заменяет обязанность локального хранения.",
+            "Сведения хранятся до достижения целей обработки; документы, необходимые по закону, — в течение установленных законом сроков. По завершении срока данные удаляются или обезличиваются, если отсутствует иное законное основание для хранения. Доступ сотрудников ограничивается их задачами."
+          ]
+        },
+        {
+          "title": "Cookies и данные браузера",
+          "paragraphs": [
+            "Авторизация использует технические cookies сессии Supabase (sb-…); они нужны для входа и защищённого доступа. Cookie buychai-language хранит выбранный язык. Корзина buychai-cart-v1 хранится в localStorage браузера до очистки или изменения покупателем.",
+            "В текущей версии не подключены рекламные пиксели и маркетинговая аналитика. При подключении необязательных технологий сведения о них и механизм отдельного согласия должны быть обновлены. Отключение cookies может нарушить вход в кабинет; очистка localStorage удаляет локальную корзину."
+          ]
+        },
+        {
+          "title": "Ваши права и отзыв согласия",
+          "paragraphs": [
+            "Вы вправе запросить сведения об обработке своих данных, их уточнение, дополнение, блокирование или удаление и отозвать согласие в предусмотренном законом порядке. Имя, телефон и адрес можно изменить в личном кабинете; данные уже оформленного заказа уточняются через поддержку.",
+            "Направьте запрос на buychai@yandex.kz. Укажите контакт аккаунта или номер заказа и суть обращения. Для защиты данных может потребоваться разумное подтверждение личности; не присылайте пароль или банковские коды.",
+            "При отзыве согласия обработка прекращается в течение 15 рабочих дней, если закон не требует её продолжения; при наличии законных оснований направляется мотивированный отказ. Удаление аккаунта или отзыв согласия не означают автоматического удаления документов, которые должны храниться по закону. Для других запросов действуют сроки, предусмотренные законодательством."
+          ]
+        },
+        {
+          "title": "Изменения политики",
+          "paragraphs": [
+            "Актуальная редакция размещается на этой странице с датой. Существенное изменение целей или состава обработки, требующее нового согласия, не считается разрешённым только потому, что пользователь продолжил просмотр сайта. По вопросам политики пишите на buychai@yandex.kz."
+          ]
+        }
+      ]
+    },
+    "consent": {
+      "title": "Согласие на обработку персональных данных",
+      "intro": "Отдельное согласие для регистрации и оформления заказа. Оно не включает рекламные рассылки.",
+      "sections": [
+        {
+          "title": "Кому и кем предоставляется согласие",
+          "paragraphs": [
+            "Я, пользователь, указавший свои данные в форме регистрации или заказа, даю ТОО «BuyChai», БИН 230640008579, Республика Казахстан, г. Алматы, ул. Кунаева, 32, согласие на сбор и обработку моих персональных данных для перечисленных ниже целей. Обращения: buychai@yandex.kz. Если я действую как законный представитель, подтверждаю наличие соответствующих полномочий."
+          ]
+        },
+        {
+          "title": "Данные и цели",
+          "paragraphs": [
+            "Согласие относится к указанным мной имени, email, телефону, городу и адресу доставки, данным заказа и обращения, а для корпоративного заказа — названию компании и регистрационному номеру; также к идентификатору аккаунта, сведениям о сессии, техническим данным безопасности и записи о согласии.",
+            "Цели: создать и обслуживать аккаунт, оформить, оплатить и исполнить заказ, организовать доставку, уведомить о заказе, оказать поддержку, обработать отмену или возврат, исполнить обязанности по учёту и защитить сайт. Банковские коды, CVV/CVC и полные реквизиты карты не запрашиваются в формах магазина."
+          ]
+        },
+        {
+          "title": "Операции и получатели",
+          "paragraphs": [
+            "Разрешаю необходимые для этих целей сбор, запись, систематизацию, хранение, уточнение, использование, передачу уполномоченным исполнителям, блокирование, удаление и обезличивание автоматизированным и неавтоматизированным способами.",
+            "Данные могут передаваться службам доставки — собственному курьеру, Яндекс, СДЭК, Казпочте; поставщикам учётных и информационных услуг, включая Supabase и Vercel, а после подключения онлайн-оплаты — Halyk ePay. Получателям передаётся только необходимый объём. Общедоступное распространение не разрешаю."
+          ]
+        },
+        {
+          "title": "Трансграничная передача",
+          "paragraphs": [
+            "Я ознакомлен с описанием инфраструктуры в политике конфиденциальности: Vercel и Supabase являются зарубежными сервисами, текущий регион базы Supabase — Сингапур. В пределах, допускаемых законодательством, согласие распространяется на необходимую для заявленных целей трансграничную передачу этим исполнителям и при использовании выбранного мной международного канала связи.",
+            "Это согласие не освобождает оператора от требований закона к хранению данных на территории Казахстана и иным мерам защиты."
+          ]
+        },
+        {
+          "title": "Срок и отзыв",
+          "paragraphs": [
+            "Согласие действует до достижения указанных целей или его отзыва, с учётом обязательных сроков хранения и иных законных оснований обработки. Отозвать согласие или направить запрос о данных можно по адресу buychai@yandex.kz.",
+            "В течение 15 рабочих дней после получения отзыва оператор прекращает обработку, если её продолжение не требуется законом, либо направляет мотивированный отказ. Без данных, необходимых для конкретной услуги, регистрация, доставка или исполнение заказа могут оказаться невозможны."
+          ]
+        },
+        {
+          "title": "Как подтверждается согласие",
+          "paragraphs": [
+            "Согласие предоставляется активной отметкой отдельного, заранее не выбранного поля перед отправкой формы. Сайт фиксирует редакцию документа, язык, время регистрации согласия и связь с аккаунтом или заказом. Просмотр сайта не считается таким согласием.",
+            "Согласие на рекламные email, SMS и сообщения в мессенджерах не предоставляется этим документом и не является условием покупки. Сервисные сообщения о заказе не относятся к рекламной подписке."
+          ]
+        }
+      ]
+    }
+  },
+  "en": {
+    "offer": {
+      "title": "Public offer",
+      "intro": "Terms for ordering, paying for, receiving and returning goods from BUYCHAI.",
+      "sections": [
+        {
+          "title": "Seller and scope",
+          "paragraphs": [
+            "The seller is BuyChai Limited Liability Partnership (ТОО «BuyChai»), BIN 230640008579. Registered address: 32 Kunaev Street, Almaty, Republic of Kazakhstan. Business and collection address: office 114, 22 Kazybek Bi Street, Almaty.",
+            "This offer covers purchases for personal use. Corporate and wholesale supplies are agreed separately. These terms do not restrict statutory consumer rights. Persons without full legal capacity enter into transactions as permitted by law.",
+            "Contact: +7 775 867 70 96, WhatsApp at the same number, buychai@yandex.kz. Support: Monday–Friday, 09:00–19:00, Almaty time."
+          ]
+        },
+        {
+          "title": "Ordering and contract formation",
+          "paragraphs": [
+            "Choose goods, pack sizes and quantities and provide accurate contact and delivery details. Submitting a request saves your selection for confirmation and is not a payment. The seller confirms availability, the total and delivery arrangements by WhatsApp or email.",
+            "The contract is concluded upon full payment for the agreed order under this offer. Payment is evidenced by a receipt or other admissible evidence. The seller sends the fiscal receipt to the customer’s email.",
+            "If goods are unavailable or a description or price is incorrect, the seller contacts the customer. Substitutions and changes to quantities, prices or timing require agreement. If the seller cancels a paid order because goods are unavailable, the payment is refunded in full."
+          ]
+        },
+        {
+          "title": "Prices and payment",
+          "paragraphs": [
+            "Payments are in Kazakhstan tenge (KZT). The seller charges no additional transaction fees. Delivery costs are disclosed separately and included in the agreed total. Prices marked “on request” are agreed before payment.",
+            "The standard rule is 100% advance payment; partial payments are unavailable. Exceptions: payment on receipt is available with BUYCHAI’s own driver and when collecting at the office. The office accepts cash and payment through a BCC terminal. Other delivery services do not offer payment on receipt. The method is agreed before confirmation. The website currently accepts requests without online payment; Halyk ePay is not yet connected.",
+            "Once online payment is connected, card details will be entered in the bank’s payment interface. BUYCHAI does not request PINs, CVV/CVC or verification codes through WhatsApp or email. Incorrect or duplicate charges are reviewed on request and refunded after verification.",
+            "Terms of any active promotion or promotional code are disclosed before ordering. Promotions do not remove the customer’s general rights."
+          ]
+        },
+        {
+          "title": "Delivery and collection",
+          "paragraphs": [
+            "Delivery is available throughout Kazakhstan. Shipping to EAEU countries by post or to a CDEK collection point is arranged with the seller. Almaty deliveries use the seller’s courier or Yandex; intercity services are CDEK and Kazpost. The seller sets no general minimum order value or weight/volume limit; feasibility of a specific shipment is agreed in advance.",
+            "Orders placed after 14:00 begin preparation on the next working day. Estimated regional delivery is 2–10 days; actual timing and costs are confirmed before payment. Automatic delivery calculation is not yet available. Free delivery depends on the address and order value and applies only after its terms are confirmed.",
+            "Tracking is sent through WhatsApp or email. Delays and next steps are discussed with the customer. The seller bears redelivery costs if the recipient is absent, the address is incorrect, or the parcel is damaged or lost.",
+            "Collection: office 114, 22 Kazybek Bi Street, Almaty, Monday–Friday, 10:00–16:00, Almaty time. Confirm readiness before travelling. The obligation to deliver is fulfilled when the customer or authorised recipient actually receives the goods, as evidenced by delivery documents or electronic delivery records."
+          ]
+        },
+        {
+          "title": "Product quality",
+          "paragraphs": [
+            "Goods must match their stated characteristics and mandatory Kazakhstan and EAEU quality and safety requirements. Food ingredients, shelf life and storage conditions are provided before purchase and on the packaging or label.",
+            "Observe storage conditions. Food defects may be reported within the shelf life, including after opening. For defects, expired goods, damage before receipt or incorrect contents, the seller offers replacement at its expense with free delivery; this does not restrict other statutory remedies."
+          ]
+        },
+        {
+          "title": "Cancellation, exchange and refunds",
+          "paragraphs": [
+            "Contact the seller to cancel before dispatch; payments are refunded in full. After dispatch but before receipt, withdrawal and reimbursement of documented reasonable costs are governed by applicable law. This does not limit remedies for defective goods.",
+            "Food of satisfactory quality, including tea and matcha, cannot be exchanged or returned merely because preferences changed, whether or not the packaging was opened. Statutory remedies remain available for defective goods.",
+            "Non-food goods of satisfactory quality may be exchanged or returned within 14 calendar days subject to statutory conditions: unused condition, preserved appearance, properties, seals and labels, and proof of purchase. A missing receipt does not by itself prevent other evidence of purchase.",
+            "Send the order number to WhatsApp +7 775 867 70 96. Further details about the issue may be requested. Almaty returns are arranged to office 114, 22 Kazybek Bi Street; parcel returns to the CDEK point at 65 Nazarbayev Street. Agree the return method before sending goods.",
+            "The seller pays return delivery for defective, incorrectly supplied or pre-receipt damaged goods. The customer pays return delivery for satisfactory non-food goods. Requests are reviewed within two working days. Refunds use the original payment method; card payments return to the original card. Bank processing affects the crediting time without overriding mandatory statutory refund deadlines. The same rules apply to promotions and sets, according to the product category."
+          ]
+        },
+        {
+          "title": "Complaints and disputes",
+          "paragraphs": [
+            "Send a complaint to buychai@yandex.kz or by written or registered post to the seller’s registered address. WhatsApp is available for prompt assistance. If the seller disagrees with a claim, it provides a reasoned written response within 10 calendar days of receipt.",
+            "The parties seek a negotiated resolution. Customers may contact consumer protection authorities, out-of-court consumer dispute resolution bodies or the courts under Kazakhstan law. Authority contact details are available in the Consumer Protection Committee section of gov.kz."
+          ]
+        },
+        {
+          "title": "Liability and revisions",
+          "paragraphs": [
+            "Liability is governed by Kazakhstan law. Relief due to force majeure applies only as provided by law and does not remove statutory refund rights.",
+            "New versions are published here and apply to contracts concluded after they take effect. Earlier contracts remain governed by the version in force when concluded. These terms do not replace separate consent for personal data processing or advertising."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Privacy policy",
+      "intro": "What information BUYCHAI receives, why it is needed and how to exercise your rights.",
+      "sections": [
+        {
+          "title": "Data owner and operator",
+          "paragraphs": [
+            "The data owner and operator is BuyChai LLP (ТОО «BuyChai»), BIN 230640008579, 32 Kunaev Street, Almaty, Republic of Kazakhstan. Business address: office 114, 22 Kazybek Bi Street, Almaty. Data enquiries: buychai@yandex.kz; +7 775 867 70 96."
+          ]
+        },
+        {
+          "title": "Information processed",
+          "paragraphs": [
+            "Account information: name, email, account ID, sign-in and recovery information. Passwords are processed by the authentication service and are not available in plain text to store staff. Profiles may include a phone number, city and address.",
+            "Order information: customer name and contacts, address and delivery method, goods, pack sizes, quantities, comments, order number and date, agreed total, fulfilment and payment statuses. B2B profiles also include the company name and registration number. Do not place unnecessary or sensitive information in comments.",
+            "Technical information: IP address, browser and request information, session and security data, language, local basket contents, and the document version and confirmation record. Once payments are connected, payment IDs, amount, currency and verified status are used; full card details are not stored by the store."
+          ]
+        },
+        {
+          "title": "Purposes and grounds",
+          "paragraphs": [
+            "Information is used to create and operate accounts, process and fulfil orders, arrange delivery and payment, communicate about orders, provide support and refunds, fulfil accounting and tax duties, protect the website and document consent.",
+            "Processing is based on consent and other grounds expressly permitted by Kazakhstan law, and is limited to the information needed for each purpose. Marketing requires separate voluntary consent; creating an account or ordering does not subscribe you to advertising."
+          ]
+        },
+        {
+          "title": "Recipients",
+          "paragraphs": [
+            "Authorised BUYCHAI staff and service providers receive only the information needed for their tasks: the seller’s and local couriers, Yandex, CDEK, Kazpost, and accounting and IT service providers. Disclosure is limited to a specific service and lawful grounds.",
+            "The website uses Supabase for its database and authentication, and Vercel for hosting. Official email enquiries are handled through Yandex mail. If you contact us through WhatsApp or Instagram, those services also process information under their own rules.",
+            "Halyk ePay is planned for future online payments; the website does not currently process payments through it. Disclosure to authorities takes place where legally required. Public disclosure of customers’ personal data is not intended."
+          ]
+        },
+        {
+          "title": "Storage and cross-border processing",
+          "paragraphs": [
+            "The current technical configuration uses foreign cloud providers Vercel and Supabase; the Supabase database region is Singapore. Processing is therefore not confined to Kazakhstan. International communication channels may also involve cross-border transfers.",
+            "Kazakhstan law requires personal data to be stored in a database in Kazakhstan. The current cloud configuration needs to be brought into compliance before full store launch. Consent to cross-border transfers does not replace the local storage obligation.",
+            "Data is kept until the processing purposes are achieved; legally required records are retained for statutory periods. After the relevant period, data is deleted or anonymised unless another lawful retention ground applies. Staff access is restricted to their tasks."
+          ]
+        },
+        {
+          "title": "Cookies and browser storage",
+          "paragraphs": [
+            "Supabase session cookies (sb-…) support sign-in and protected access. The buychai-language cookie stores the selected language. The buychai-cart-v1 basket is held in browser localStorage until you change or clear it.",
+            "The current version has no advertising pixels or marketing analytics. Information and a separate consent mechanism must be updated if optional tracking is added. Blocking cookies may disrupt account access; clearing localStorage removes the local basket."
+          ]
+        },
+        {
+          "title": "Your rights and withdrawal",
+          "paragraphs": [
+            "You may request information about processing, correction, supplementation, blocking or deletion and withdraw consent as provided by law. Profile details can be changed in your account; existing order details are corrected through support.",
+            "Contact buychai@yandex.kz with your account contact or order number and request. Reasonable identity verification may be needed to protect your data; do not send passwords or bank codes.",
+            "Following withdrawal, processing ceases within 15 working days unless legally required to continue; a reasoned refusal is provided where lawful grounds exist. Account deletion or withdrawal does not automatically delete records that must be retained by law. Other requests are handled within the periods prescribed by law."
+          ]
+        },
+        {
+          "title": "Policy changes",
+          "paragraphs": [
+            "The current version and its date appear on this page. A material change requiring new consent is not authorised merely by continued browsing. Questions can be sent to buychai@yandex.kz."
+          ]
+        }
+      ]
+    },
+    "consent": {
+      "title": "Consent to personal data processing",
+      "intro": "Separate consent for account registration and ordering. Advertising subscriptions are not included.",
+      "sections": [
+        {
+          "title": "Who gives and receives consent",
+          "paragraphs": [
+            "As the user supplying information in the registration or order form, I consent to the collection and processing of my personal data by BuyChai LLP (ТОО «BuyChai»), BIN 230640008579, 32 Kunaev Street, Almaty, Republic of Kazakhstan, for the purposes below. Contact: buychai@yandex.kz. If acting as a legal representative, I confirm my authority."
+          ]
+        },
+        {
+          "title": "Data and purposes",
+          "paragraphs": [
+            "Consent covers the name, email, phone, delivery city and address, order and enquiry details I provide; for corporate orders, company name and registration number; also account ID, session and technical security data and the consent record.",
+            "Purposes are account creation and operation, order processing, payment, fulfilment and delivery, order updates, support, cancellations and refunds, accounting obligations and site security. Bank verification codes, CVV/CVC and full card details are not requested in store forms."
+          ]
+        },
+        {
+          "title": "Operations and recipients",
+          "paragraphs": [
+            "I permit collection, recording, organisation, storage, correction, use, necessary disclosure to authorised providers, blocking, deletion and anonymisation for these purposes, using automated and non-automated methods.",
+            "Necessary data may be shared with the seller’s courier, Yandex, CDEK, Kazpost, accounting and IT providers including Supabase and Vercel, and Halyk ePay once online payment is connected. Only the required information is disclosed. I do not authorise public dissemination."
+          ]
+        },
+        {
+          "title": "Cross-border transfers",
+          "paragraphs": [
+            "I have read the infrastructure information in the privacy policy: Vercel and Supabase are foreign services and the current Supabase database region is Singapore. To the extent permitted by law, this consent covers transfers needed for the stated purposes to these providers and through an international communication channel I choose.",
+            "This consent does not exempt the operator from Kazakhstan data localisation and other protection requirements."
+          ]
+        },
+        {
+          "title": "Duration and withdrawal",
+          "paragraphs": [
+            "Consent continues until its purposes are achieved or it is withdrawn, subject to mandatory retention periods and other lawful processing grounds. Requests and withdrawals may be sent to buychai@yandex.kz.",
+            "Within 15 working days of withdrawal, the operator stops processing unless legally required to continue or provides a reasoned refusal. Without information necessary for a service, registration, delivery or order fulfilment may be impossible."
+          ]
+        },
+        {
+          "title": "How consent is recorded",
+          "paragraphs": [
+            "Consent is given by actively selecting a separate, initially unchecked field before submitting a form. The site records the document version, language, consent recording time and its connection to an account or order. Browsing alone is not consent.",
+            "This document does not grant consent for advertising emails, SMS or messenger campaigns, and such consent is not a purchase requirement. Necessary order messages are not an advertising subscription."
+          ]
+        }
+      ]
+    }
+  },
+  "kk": {
+    "offer": {
+      "title": "Жария оферта",
+      "intro": "BUYCHAI интернет-дүкенінде тауарға тапсырыс беру, төлеу, жеткізу және қайтару шарттары.",
+      "sections": [
+        {
+          "title": "Сатушы және қолданылу аясы",
+          "paragraphs": [
+            "Сатушы — «BuyChai» жауапкершілігі шектеулі серіктестігі, БСН 230640008579. Заңды мекенжайы: Қазақстан Республикасы, Алматы қ., Қонаев көшесі, 32. Нақты мекенжайы және алып кету орны: Алматы қ., Қазыбек би көшесі, 22, 114-кеңсе.",
+            "Оферта тауарларды жеке қажетіне сатып алатын тұтынушыларға арналған. Корпоративтік және көтерме жеткізілімдер бөлек келісіледі. Оферта тұтынушының заңды құқықтарын шектемейді. Толық әрекет қабілеттілігі жоқ адамдар мәмілелерді заңда белгіленген тәртіппен жасайды.",
+            "Байланыс: +7 775 867 70 96, осы нөмірдегі WhatsApp, buychai@yandex.kz. Қолдау қызметі дүйсенбі–жұма, Алматы уақытымен 09:00–19:00 жұмыс істейді."
+          ]
+        },
+        {
+          "title": "Тапсырыс және шарт жасасу",
+          "paragraphs": [
+            "Сатып алушы тауарды, қаптама салмағын және санын таңдап, дұрыс байланыс деректері мен алу тәсілін көрсетеді. Өтінімді жіберу таңдауды келісу үшін сақтайды және төлем болып табылмайды. Сатушы тауардың бар-жоғын, жалпы соманы және алу шарттарын WhatsApp немесе email арқылы растайды.",
+            "Шарт келісілген тапсырыс осы офертаға сәйкес толық төленген сәттен бастап жасалады. Төлем чекпен немесе басқа жол берілетін дәлелдермен расталады. Сатушы фискалдық чекті сатып алушының email мекенжайына жібереді.",
+            "Тауар болмаған немесе сипаттамада не бағада қате болған жағдайда сатушы сатып алушымен байланысады. Тауарды ауыстыру, санын, бағасын немесе мерзімін өзгерту тек келісіммен жүзеге асырылады. Тауар болмауына байланысты сатушы төленген тапсырысты жойса, ақша толық қайтарылады."
+          ]
+        },
+        {
+          "title": "Баға және төлем",
+          "paragraphs": [
+            "Есеп айырысу теңгемен (KZT) жүргізіледі. Сатушы қосымша комиссия алмайды. Жеткізу құны бөлек хабарланып, келісілген жалпы сомаға қосылады. «Сұрау бойынша» көрсетілген баға төлемге дейін келісіледі.",
+            "Негізгі ереже — 100% алдын ала төлем; ішінара төлеу қарастырылмаған. Ерекшеліктер: BUYCHAI өз жүргізушісінен алған кезде немесе кеңседен алып кеткенде төлеуге болады. Кеңседе қолма-қол ақша және BCC терминалы қабылданады. Басқа жеткізу қызметтері арқылы алған кезде төлеу қарастырылмаған. Тәсіл тапсырыс расталғанға дейін келісіледі. Қазір сайт онлайн төлемсіз өтінім қабылдайды; Halyk ePay әлі қосылмаған.",
+            "Онлайн төлем қосылғаннан кейін карта деректері банктің төлем интерфейсінде енгізіледі. BUYCHAI WhatsApp немесе email арқылы PIN, CVV/CVC және растау кодтарын сұрамайды. Қате немесе қайталанған ақша есептен шығару өтініш бойынша тексеріліп, тексеруден кейін қайтарылады.",
+            "Қолданыстағы акция немесе промокод шарттары тапсырысқа дейін хабарланады. Акциялар сатып алушының жалпы құқықтарын жоймайды."
+          ]
+        },
+        {
+          "title": "Жеткізу және алып кету",
+          "paragraphs": [
+            "Қазақстан бойынша жеткіземіз. ЕАЭО елдеріне СДЭК пунктіне немесе пошта арқылы жөнелту сатушымен келісіледі. Алматыда өз курьеріміз немесе Яндекс, қалааралық жеткізуде СДЭК пен Қазпошта пайдаланылады. Сатушы ең төменгі тапсырыс сомасын немесе салмақ пен көлемге жалпы шектеу белгілемейді; нақты жөнелтілім мүмкіндігі алдын ала келісіледі.",
+            "14:00-ден кейін берілген тапсырыс келесі жұмыс күні жинала бастайды. Өңірлерге болжамды жеткізу мерзімі — 2–10 күн; нақты мерзім мен құны төлемге дейін расталады. Сайтта жеткізу құнын автоматты есептеу әзірге жоқ. Тегін жеткізу мекенжай мен сомаға байланысты және шарттарын сатушы растағаннан кейін ғана қолданылады.",
+            "Трек-нөмір WhatsApp немесе email арқылы жіберіледі. Кідіріс болса, сатушы келесі әрекеттерді сатып алушымен келіседі. Алушы болмаған, мекенжай қате болған, сәлемдеме бүлінген немесе жоғалған жағдайда қайта жеткізу шығынын сатушы көтереді.",
+            "Алып кету: Алматы, Қазыбек би көшесі, 22, 114-кеңсе, дүйсенбі–жұма, Алматы уақытымен 10:00–16:00. Келмес бұрын тапсырыстың дайындығын келісіңіз. Тауарды беру міндеттемесі сатып алушы немесе уәкілетті алушы тауарды нақты алған кезде орындалады; бұл жеткізу құжаттарымен не электрондық деректермен расталады."
+          ]
+        },
+        {
+          "title": "Тауар сапасы",
+          "paragraphs": [
+            "Тауарлар мәлімделген сипаттамаларға, Қазақстан Республикасының міндетті талаптарына және ЕАЭО техникалық регламенттеріне сәйкес болуы тиіс. Азық-түлік құрамы, жарамдылық мерзімі және сақтау шарттары сатып алуға дейін және қаптамада немесе заттаңбада беріледі.",
+            "Сақтау шарттарын орындаңыз. Азық-түліктің кемшіліктері туралы жарамдылық мерзімі ішінде, соның ішінде қаптаманы ашқаннан кейін де хабарлауға болады. Ақау, мерзімінің өтуі, алғанға дейін бүлінуі немесе жинақталу қатесі кезінде сатушы өз есебінен ауыстыруды және тегін жеткізуді ұсынады; бұл заңда көзделген өзге талаптарды шектемейді."
+          ]
+        },
+        {
+          "title": "Бас тарту, айырбастау және қайтару",
+          "paragraphs": [
+            "Жөнелтуге дейін тапсырыстан бас тарту үшін менеджерге хабарласыңыз: төленген сома толық қайтарылады. Жөнелтілген, бірақ әлі берілмеген тауардан бас тарту және құжатпен расталған орынды шығындарды өтеу қолданылатын заңмен реттеледі. Бұл тауар кемшілігіне қатысты құқықтарды шектемейді.",
+            "Тиісті сападағы азық-түлік, оның ішінде шай мен матча, қаптамасы ашылғанына қарамастан, талғам өзгергені үшін айырбасталмайды және қайтарылмайды. Кемшілігі бар тауарларға заңды қорғау тәсілдері қолданылады.",
+            "Тиісті сападағы азық-түлік емес тауар заңдағы шарттар сақталса, 14 күнтізбелік күн ішінде айырбасталады немесе қайтарылады: пайдаланылмаған, тауарлық түрі, қасиеттері, пломбалары мен заттаңбалары сақталған және сатып алу фактісі расталған болуы керек. Чектің болмауы сатып алуды басқа тәсілдермен растауға кедергі емес.",
+            "WhatsApp +7 775 867 70 96 нөміріне тапсырыс нөмірін жазыңыз. Қажет болса, кемшілік туралы қосымша мәлімет сұралады. Алматы бойынша қайтару Қазыбек би көшесі, 22, 114-кеңсеге; сәлемдемелерді қайтару Назарбаев көшесі, 65-тегі СДЭК пунктіне келісіледі. Тәсілін келіспей тауарды жібермеңіз.",
+            "Сапасыз, алғанға дейін бүлінген немесе қате жіберілген тауарды кері жеткізуді сатушы төлейді; тиісті сападағы азық-түлік емес тауарды қайтаруды сатып алушы төлейді. Өтініш екі жұмыс күніне дейін қаралады. Ақша бастапқы төлем тәсілімен, карта төлемі бастапқы картаға қайтарылады. Есепке түсу уақыты банкке байланысты, бірақ заңның міндетті қайтару мерзімдерін өзгертпейді. Акциялар мен жиынтықтарға тауар санатына қарай осы ережелер қолданылады."
+          ]
+        },
+        {
+          "title": "Шағымдар мен даулар",
+          "paragraphs": [
+            "Шағымды buychai@yandex.kz мекенжайына, жазбаша немесе тапсырысты хатпен сатушының заңды мекенжайына жіберуге болады. Жедел көмек үшін WhatsApp қолжетімді. Сатып алушы талабымен келіспеген жағдайда сатушы шағымды алғаннан кейін 10 күнтізбелік күннен кешіктірмей дәлелді жазбаша жауап береді.",
+            "Тараптар дауды келіссөзбен шешуге ұмтылады. Сатып алушы Қазақстан заңнамасына сәйкес тұтынушылардың құқықтарын қорғау органдарына, дауды сотқа дейін реттеу субъектілеріне немесе сотқа жүгіне алады. Уәкілетті органның байланыс деректері gov.kz сайтындағы Тұтынушылардың құқықтарын қорғау комитеті бөлімінде берілген."
+          ]
+        },
+        {
+          "title": "Жауапкершілік және редакциялар",
+          "paragraphs": [
+            "Тараптардың жауапкершілігі Қазақстан заңнамасымен реттеледі. Еңсерілмейтін күшке байланысты жауапкершіліктен босату тек заңда көзделген жағдайларда қолданылады және заңды ақшаны қайтару құқығын жоймайды.",
+            "Жаңа редакция сайтта жарияланып, күшіне енгеннен кейін жасалған шарттарға қолданылады. Бұрын жасалған шарттарға сол кездегі редакция қолданылады. Оферта дербес деректерді өңдеуге немесе жарнамаға бөлек келісімді алмастырмайды."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Құпиялылық саясаты",
+      "intro": "BUYCHAI қандай деректер алады, олар не үшін қажет және құқықтарыңызды қалай пайдалануға болады.",
+      "sections": [
+        {
+          "title": "Деректердің меншік иесі және операторы",
+          "paragraphs": [
+            "Меншік иесі және оператор — «BuyChai» ЖШС, БСН 230640008579, Қазақстан Республикасы, Алматы қ., Қонаев көшесі, 32. Нақты мекенжайы: Алматы, Қазыбек би көшесі, 22, 114-кеңсе. Деректер туралы өтініштер: buychai@yandex.kz; +7 775 867 70 96."
+          ]
+        },
+        {
+          "title": "Өңделетін мәліметтер",
+          "paragraphs": [
+            "Аккаунт деректері: аты-жөні, email, аккаунт идентификаторы, кіру және қолжетімділікті қалпына келтіру мәліметтері. Құпиясөзді авторизация сервисі өңдейді; дүкен қызметкерлері оны ашық түрде көрмейді. Профильде телефон, қала және мекенжай көрсетілуі мүмкін.",
+            "Тапсырыс деректері: сатып алушының аты-жөні мен байланыстары, жеткізу мекенжайы мен тәсілі, тауарлар, қаптама салмақтары, саны, түсініктеме, тапсырыс нөмірі мен күні, келісілген сома, орындау және төлем мәртебелері. B2B үшін компания атауы мен тіркеу нөмірі де қолданылады. Түсініктемеге артық немесе сезімтал мәлімет жазбаңыз.",
+            "Техникалық мәліметтер: IP-мекенжай, браузер және сұрау параметрлері, сессия мен қауіпсіздік деректері, интерфейс тілі, жергілікті себет, құжат нұсқасы және оны растау жазбасы. Төлем қосылғаннан кейін төлем идентификаторы, сомасы, валютасы және тексерілген мәртебесі қолданылады; дүкен картаның толық деректемелерін сақтамайды."
+          ]
+        },
+        {
+          "title": "Мақсаттар және негіздер",
+          "paragraphs": [
+            "Деректер аккаунт ашу және жүргізу, тапсырысты рәсімдеу және орындау, жеткізу мен төлем, тапсырыс туралы байланыс, қолдау, қайтару, бухгалтерлік және салықтық есеп, сайт қауіпсіздігі және келісімді растау үшін қажет.",
+            "Негіздер — субъектінің келісімі және Қазақстан заңнамасында тікелей көзделген өзге негіздер. Әр мақсатқа қажетті мәліметтер ғана өңделеді. Маркетингке бөлек ерікті келісім керек; тіркелу немесе тапсырыс беру жарнамаға жазылу емес."
+          ]
+        },
+        {
+          "title": "Деректерді алушылар",
+          "paragraphs": [
+            "Деректерге BUYCHAI уәкілетті қызметкерлері және міндеттеріне қажет көлемде орындаушылар қол жеткізеді: өз және қалалық курьерлер, Яндекс, СДЭК, Қазпошта, есеп және ақпараттық қызмет жеткізушілері. Беру нақты қызмет пен заңды негіз шегінде жүргізіледі.",
+            "Сайтта Supabase деректер базасы мен авторизация үшін, Vercel сайтты орналастыру үшін қолданылады. Ресми email өтініштері Яндекс поштасында өңделеді. WhatsApp немесе Instagram арқылы хабарлассаңыз, бұл сервистер де өз ережелері бойынша деректерді өңдейді.",
+            "Halyk ePay болашақ онлайн төлемге жоспарланған; қазір сайт ол арқылы төлем жүргізбейді. Мемлекеттік органдарға деректер заңды талап болғанда беріледі. Сатып алушылардың дербес деректерін жалпыға жариялау көзделмеген."
+          ]
+        },
+        {
+          "title": "Сақтау және трансшекаралық өңдеу",
+          "paragraphs": [
+            "Қазіргі техникалық конфигурацияда шетелдік Vercel және Supabase бұлттық сервистері қолданылады; Supabase базасының өңірі — Сингапур. Сондықтан өңдеу Қазақстан аумағымен шектелмейді. Халықаралық байланыс арналары да трансшекаралық беруді қамтуы мүмкін.",
+            "Қазақстан заңнамасы дербес деректерді Қазақстан аумағындағы базада сақтауды талап етеді. Дүкен толық іске қосылғанға дейін қазіргі бұлттық конфигурацияны осы талапқа сәйкестендіру қажет. Трансшекаралық беруге келісім жергілікті сақтау міндетін алмастырмайды.",
+            "Мәліметтер өңдеу мақсаттарына жеткенге дейін, ал заңмен талап етілетін құжаттар заңдағы мерзімдер бойы сақталады. Мерзім аяқталған соң басқа заңды негіз болмаса, деректер жойылады немесе иесіздендіріледі. Қызметкерлердің қолжетімділігі міндеттерімен шектеледі."
+          ]
+        },
+        {
+          "title": "Cookies және браузер жады",
+          "paragraphs": [
+            "Supabase сессия cookies файлдары (sb-…) кіру және қорғалған қолжетімділік үшін керек. buychai-language cookie файлы таңдалған тілді сақтайды. buychai-cart-v1 себеті браузердің localStorage жадында оны өзгерткенге немесе тазалағанға дейін сақталады.",
+            "Қазіргі нұсқада жарнамалық пиксельдер мен маркетингтік аналитика қосылмаған. Міндетті емес қадағалау құралдары қосылса, олар туралы мәлімет пен бөлек келісім тетігі жаңартылуы тиіс. Cookies бұғаттау аккаунтқа кіруге әсер етуі мүмкін; localStorage тазалау жергілікті себетті жояды."
+          ]
+        },
+        {
+          "title": "Құқықтарыңыз және келісімді қайтарып алу",
+          "paragraphs": [
+            "Сіз өңдеу туралы ақпарат сұрауға, деректерді түзетуге, толықтыруға, бұғаттауға немесе жоюға және заңда көзделген тәртіппен келісімді қайтарып алуға құқылысыз. Профиль деректерін кабинетте өзгертуге болады; рәсімделген тапсырыс деректері қолдау арқылы нақтыланады.",
+            "buychai@yandex.kz мекенжайына аккаунт байланысын немесе тапсырыс нөмірін және өтініш мәнін жазыңыз. Деректерді қорғау үшін жеке басты орынды растау қажет болуы мүмкін; құпиясөз немесе банк кодтарын жібермеңіз.",
+            "Келісім қайтарылғаннан кейін, заң өңдеуді жалғастыруды талап етпесе, ол 15 жұмыс күні ішінде тоқтатылады; заңды негіздер болса, дәлелді бас тарту беріледі. Аккаунтты жою немесе келісімді қайтарып алу заң бойынша сақталатын құжаттарды автоматты жоюды білдірмейді. Өзге өтініштерге заңда белгіленген мерзімдер қолданылады."
+          ]
+        },
+        {
+          "title": "Саясаттың өзгеруі",
+          "paragraphs": [
+            "Өзекті редакция күнімен бірге осы бетте жарияланады. Жаңа келісімді қажет ететін елеулі өзгеріс сайтты әрі қарай қарау арқылы мақұлданған болып саналмайды. Сұрақтар: buychai@yandex.kz."
+          ]
+        }
+      ]
+    },
+    "consent": {
+      "title": "Дербес деректерді өңдеуге келісім",
+      "intro": "Тіркелу және тапсырыс беру үшін бөлек келісім. Жарнамалық хабарламаларға жазылуды қамтымайды.",
+      "sections": [
+        {
+          "title": "Келісімді кім және кімге береді",
+          "paragraphs": [
+            "Мен, тіркелу немесе тапсырыс нысанында өз деректерін көрсеткен пайдаланушы, «BuyChai» ЖШС-не, БСН 230640008579, Қазақстан Республикасы, Алматы қ., Қонаев көшесі, 32, төмендегі мақсаттар үшін дербес деректерімді жинауға және өңдеуге келісім беремін. Байланыс: buychai@yandex.kz. Заңды өкіл ретінде әрекет етсем, тиісті өкілеттігімді растаймын."
+          ]
+        },
+        {
+          "title": "Деректер мен мақсаттар",
+          "paragraphs": [
+            "Келісім өзім берген аты-жөніме, email, телефон, жеткізу қаласы мен мекенжайына, тапсырыс пен өтініш мәліметтеріне; корпоративтік тапсырыста компания атауы мен тіркеу нөміріне; сондай-ақ аккаунт идентификаторына, сессия және техникалық қауіпсіздік деректеріне, келісім жазбасына қатысты.",
+            "Мақсаттар: аккаунт ашу және жүргізу, тапсырысты рәсімдеу, төлеу, орындау және жеткізу, тапсырыс туралы хабарлау, қолдау, бас тарту мен қайтару, есеп жүргізу міндеттері және сайт қауіпсіздігі. Дүкен нысандары банк кодтарын, CVV/CVC және картаның толық деректемелерін сұрамайды."
+          ]
+        },
+        {
+          "title": "Әрекеттер мен алушылар",
+          "paragraphs": [
+            "Осы мақсаттарға қажетті жинауға, жазуға, жүйелеуге, сақтауға, түзетуге, пайдалануға, уәкілетті орындаушыларға беруге, бұғаттауға, жоюға және иесіздендіруге автоматтандырылған және автоматтандырылмаған тәсілдермен рұқсат беремін.",
+            "Қажетті деректер өз курьеріне, Яндекс, СДЭК, Қазпоштаға, Supabase пен Vercel қоса алғанда есеп және ақпараттық қызметтерге, онлайн төлем қосылғаннан кейін Halyk ePay-ге берілуі мүмкін. Тек қажетті көлем беріледі. Жалпыға таратуға рұқсат бермеймін."
+          ]
+        },
+        {
+          "title": "Трансшекаралық беру",
+          "paragraphs": [
+            "Құпиялылық саясатындағы инфрақұрылым сипаттамасымен таныстым: Vercel және Supabase — шетелдік сервистер, Supabase базасының қазіргі өңірі — Сингапур. Заң рұқсат ететін шекте келісім мәлімделген мақсаттарға қажетті осы орындаушыларға және өзім таңдаған халықаралық байланыс арнасы арқылы трансшекаралық беруді қамтиды.",
+            "Бұл келісім операторды Қазақстан аумағында сақтау және басқа қорғау талаптарынан босатпайды."
+          ]
+        },
+        {
+          "title": "Мерзім және қайтарып алу",
+          "paragraphs": [
+            "Келісім мақсаттарға жеткенге немесе қайтарып алынғанға дейін, міндетті сақтау мерзімдері мен өзге заңды негіздерді ескере отырып қолданылады. Өтініш не келісімді қайтарып алу buychai@yandex.kz мекенжайына жіберіледі.",
+            "Келісімді қайтарып алуды алғаннан кейін 15 жұмыс күні ішінде оператор заң өңдеуді жалғастыруды талап етпесе, оны тоқтатады немесе дәлелді бас тарту береді. Нақты қызметке қажетті деректерсіз тіркелу, жеткізу немесе тапсырысты орындау мүмкін болмауы ықтимал."
+          ]
+        },
+        {
+          "title": "Келісімді растау",
+          "paragraphs": [
+            "Келісім нысанды жіберер алдында алдын ала таңдалмаған бөлек өрісті белсенді белгілеу арқылы беріледі. Сайт құжат нұсқасын, тілін, келісімді тіркеу уақытын және аккаунтпен немесе тапсырыспен байланысын тіркейді. Сайтты қарау келісім болып саналмайды.",
+            "Бұл құжат жарнамалық email, SMS және мессенджер хабарламаларына келісім бермейді; мұндай келісім сатып алу шарты емес. Тапсырысқа қажетті қызметтік хабарламалар жарнамалық жазылымға жатпайды."
+          ]
+        }
+      ]
+    }
+  }
+}

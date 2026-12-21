@@ -8,18 +8,19 @@ export default async function StaffOverview({searchParams}:{searchParams:Promise
  const params=await searchParams;
  // Preserve bookmarks to the former product listing.
  if(params.q||params.status||params.page){const query=new URLSearchParams();for(const key of ['q','status','page'] as const)if(params[key])query.set(key,params[key]);redirect(`/staff/products?${query}`);}
- const [products, articles, productDrafts, articleDrafts]=await Promise.all([
+ const [products, articles, productDrafts, articleDrafts, orders]=await Promise.all([
   db.from('products').select('id,name,kind,image,published',{count:'exact'}).order('sort_order').order('id').limit(3),
   db.from('staff_blog_overview').select('id',{count:'exact',head:true}),
   db.from('products').select('id,name',{count:'exact'}).eq('published',false).order('id').limit(3),
   db.from('staff_blog_overview').select('id,title',{count:'exact'}).eq('published',false).order('id').limit(3),
+  db.from('orders').select('id',{count:'exact',head:true}).eq('status','new'),
  ]);
- if([products,articles,productDrafts,articleDrafts].some(result=>result.error))throw new Error('Не удалось загрузить обзор панели. Попробуйте ещё раз.');
+ if([products,articles,productDrafts,articleDrafts,orders].some(result=>result.error))throw new Error('Не удалось загрузить обзор панели. Попробуйте ещё раз.');
  const draftCount=(productDrafts.count??0)+(articleDrafts.count??0);
  const drafts=[...(articleDrafts.data??[]).map(p=>({id:`article-${p.id}`,name:p.title||'Без названия',type:'Статья',href:`/staff/blog/${p.id}`})),...(productDrafts.data??[]).map(p=>({id:`product-${p.id}`,name:p.name,type:'Товар',href:`/staff/products/${p.id}`}))];
  return <>
-  <header className={s.overviewHeading}><div><h1>Рабочий стол.</h1><p>Каталог / Публикации</p></div><div className={s.quickActions}><Link className={s.primary} href="/staff/products/new">Добавить товар +</Link><Link className={s.underlink} href="/staff/blog/new">Написать статью ↗</Link></div></header>
-  <div className={s.metrics}><Link href="/staff/products"><strong>{products.count??0}</strong><span>Товары</span></Link><Link href="/staff/blog"><strong>{articles.count??0}</strong><span>Статьи</span></Link><a href="#drafts"><strong>{draftCount}</strong><span>Черновики</span></a></div>
+  <header className={s.overviewHeading}><div><h1>Рабочий стол.</h1><p>Заказы / Каталог / Публикации</p></div><div className={s.quickActions}><Link className={s.primary} href="/staff/products/new">Добавить товар +</Link><Link className={s.underlink} href="/staff/blog/new">Написать статью ↗</Link></div></header>
+  <div className={s.metrics}><Link href="/staff/orders?status=new"><strong>{orders.count??0}</strong><span>Новые заказы</span></Link><Link href="/staff/products"><strong>{products.count??0}</strong><span>Товары</span></Link><Link href="/staff/blog"><strong>{articles.count??0}</strong><span>Статьи</span></Link><a href="#drafts"><strong>{draftCount}</strong><span>Черновики</span></a></div>
   <div className={s.overviewGrid}><section aria-labelledby="products-title"><div className={s.sectionHeading}><h2 id="products-title">Товары</h2><Link href="/staff/products">Все товары ↗</Link></div>
    <form className={s.overviewSearch} action="/staff/products"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 4 4"/></svg><input name="q" placeholder="Поиск по товарам…" aria-label="Поиск по названию товара" maxLength={100}/><button aria-label="Найти товары" type="submit">↗</button></form>
    <div className={s.previewProducts}>{products.data?.map(product=><Link className={s.previewProduct} key={product.id} href={`/staff/products/${product.id}`}>
