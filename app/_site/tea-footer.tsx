@@ -7,7 +7,6 @@ import s from "./tea-footer.module.css";
 export default function TeaFooter() {
  const {t:translate,locale}=useTranslation();
 
- const legalLinks = [{href:'/offer',label:'Публичная оферта'},{href:'/privacy',label:'Политика конфиденциальности'},{href:'/consent',label:'Согласие на обработку данных'}];
   return (
     <footer className={s.footer} lang={locale}>
       <div className={s.top}>
@@ -27,7 +26,7 @@ export default function TeaFooter() {
       <Link className={s.wordmark} href="/" aria-label={translate("BUYCHAI — home")}>{translate("buychai")}</Link>
       <div className={s.bottom}>
         <span>{translate("© 2026 BUYCHAI")}</span>
-        <nav className={s.legal} aria-label={translate("Правовая информация")}>{legalLinks.map(link=><Link key={link.href} href={link.href}>{translate(link.label)}</Link>)}</nav>
+        <Link className={s.legal} href="/legal">{translate("Правовая информация")} <span aria-hidden="true">↗</span></Link>
       </div>
     </footer>
   );

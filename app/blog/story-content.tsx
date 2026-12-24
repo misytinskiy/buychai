@@ -1,9 +1,12 @@
+import RecipeView from './recipe-view';
+import type { Recipe } from './recipe';
 import type { ReactNode } from 'react';
 import type { ArticleBlock } from './article-content';
 import { toDocument, validImage, validLink, type StoryNode, type StoryImage } from './document';
 import s from './story-content.module.css';
 
-export default function StoryContent({ blocks, translate = text => text }: { blocks: ArticleBlock[]; translate?: (text: string) => string }) {
+export default function StoryContent({ blocks, locale = 'ru', translate = text => text }: { blocks: ArticleBlock[]; locale?: string; translate?: (text: string) => string }) {
+ let recipeIndex = 0;
  function render(n: StoryNode, key: number): ReactNode {
   if (n.type === 'text') {
    let text: ReactNode = translate(n.text || '');
@@ -29,6 +32,15 @@ export default function StoryContent({ blocks, translate = text => text }: { blo
    case 'horizontalRule': return <hr key={key} />;
    case 'columns': return <div className={s.columns} data-count={n.content?.length} key={key}>{children}</div>;
    case 'column': return <div className={s.column} key={key}>{children}</div>;
+   case 'recipe': {
+    const recipe = n.attrs?.recipe as Recipe;
+    const localized = {
+     ...recipe, title: translate(recipe.title), instruction: recipe.photo ? recipe.instruction.split('\n').map(line => translate(line)).join('\n') : translate(recipe.instruction),
+     photo: recipe.photo && { ...recipe.photo, alt: translate(recipe.photo.alt) },
+     metrics: recipe.metrics.map(m => ({ ...m, label: translate(m.label), unit: translate(m.unit) })),
+    };
+    return <RecipeView key={key} recipe={localized} index={++recipeIndex} locale={locale} />;
+   }
    case 'gallery': return <div className={s.gallery} data-count={n.attrs?.columns || 1} data-format={n.attrs?.format} key={key}>{(n.attrs?.images as StoryImage[] ?? []).filter(im => validImage(im.src)).map((im, i) => <figure key={i}><img src={im.src} alt={translate(im.alt)} loading="lazy" /><figcaption>{im.caption && translate(im.caption)}</figcaption></figure>)}</div>;
    default: return null;
   }

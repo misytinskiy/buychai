@@ -1,4 +1,5 @@
 
+import { formatPrice } from './pricing';
 import {getTranslation} from "@/lib/i18n/server";
 import Link from 'next/link';
 import { brewedPreview } from './brewed-preview';
@@ -23,7 +24,7 @@ export default async function TeaSelectionGallery() {
       const tea = teas.find(tea => tea.id === id);
       if (!tea?.image) return null;
       return <ShopSelectionCard key={id} product={{ id, name, image: tea.image, brewedImage: brewedPreview(tea.kind, tea.name), slug: tea.slug, weight: tea.retail_weights[0] ?? null,
-        price: tea.price !== null && tea.currency ? new Intl.NumberFormat(locale, { style: 'currency', currency: tea.currency, maximumFractionDigits: 0 }).format(tea.price) : 'Price on request' }} />;
+        price: formatPrice(tea, locale) ?? 'Price on request' }} />;
     })}</SelectionCarousel>
   </section>;
 }

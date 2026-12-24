@@ -1,3 +1,4 @@
+import { whatsapp } from "../_site/whatsapp";
 import TeaFooter from '../_site/tea-footer';
 
 import {getTranslation} from "@/lib/i18n/server";
@@ -13,7 +14,7 @@ export async function generateMetadata(){const {t}=await getTranslation();return
   description: t("Свяжитесь с BUYCHAI: поможем выбрать чай, оформить заказ и обсудить оптовые поставки для вашего бизнеса."),
 };}
 
-const whatsapp = "https://wa.me/77758677096";
+
 const instagram = "https://www.instagram.com/buychai_/";
 
 export default async function ContactsPage() {

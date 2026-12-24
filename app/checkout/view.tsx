@@ -1,4 +1,5 @@
 'use client';
+import { cartTotal } from '../_site/pricing';
 import ConsentFields from '../components/legal/consent-fields';
 import Spinner from '../components/spinner';
 import InnerHeader from '../components/inner-header';
@@ -13,9 +14,10 @@ import type {Profile} from '../account/form';
 import {submitOrder} from './actions';
 import s from '../cart/shop.module.css';
 export default function Checkout({products,customer}:{products:Tea[];customer?:Profile & {email:string}}) {
- const {t:translate}=useTranslation();
+ const {t:translate,locale}=useTranslation();
 
  const {items,ready}=useCart();
+ const total=cartTotal(items,products,locale);
  const [delivery,setDelivery]=useState('delivery');
  const [error,setError]=useState('');const [number,setNumber]=useState<number>();const [pending,startTransition]=useTransition();
  const attempt=useRef<{payload:string;id:string} | null>(null);
@@ -43,6 +45,6 @@ export default function Checkout({products,customer}:{products:Tea[];customer?:P
  <ConsentFields offer disabled={pending}/>
  {translate(error&&<p className={s.error} role="alert">{translate(error)}</p>)}
  <button className={s.primary} type="submit" disabled={pending}>{translate(pending?'Сохраняем…':'Отправить заявку ↗')}</button><CartTrigger>{translate("← Вернуться в корзину")}</CartTrigger>
- </form><aside className={s.summary}><h2>{translate("Ваш выбор.")}</h2><ul>{items.map(item=><li key={`${item.id}-${item.weight}`}><span>{translate(products.find(p=>p.id===item.id)?.name)}<small>{translate(item.weight?`${item.weight} г`:'Фасовка / комплектация по запросу')}</small></span><span>× {item.quantity}</span></li>)}</ul><p className={s.total}>{translate("Итого — по запросу")}</p><p>{translate("Заявка без онлайн-оплаты. Сначала согласуем все детали.")}</p></aside></div>}</>}
+ </form><aside className={s.summary}><h2>{translate("Ваш выбор.")}</h2><ul>{items.map(item=><li key={`${item.id}-${item.weight}`}><span>{translate(products.find(p=>p.id===item.id)?.name)}<small>{translate(item.weight?`${item.weight} г`:'Фасовка / комплектация по запросу')}</small></span><span>× {item.quantity}</span></li>)}</ul><p className={s.total}>{total ? `${translate("Итого")} — ${total}` : translate("Итого — по запросу")}</p><p>{translate("Заявка без онлайн-оплаты. Сначала согласуем все детали.")}</p></aside></div>}</>}
  </main></div></>;
 }

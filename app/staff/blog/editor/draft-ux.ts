@@ -7,7 +7,7 @@ export function suggestSlug(title: string) {
  return [...title.toLowerCase()].map(c => transliteration[c] ?? c).join('').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 160).replace(/-$/g, '');
 }
 export const requiredFields = {
- title: 'Заголовок', intro: 'Анонс', image: 'Обложка', alt: 'Описание обложки', category: 'Категория', slug: 'Адрес статьи',
+ title: 'Заголовок', intro: 'Анонс', image: 'Фон статьи', alt: 'Описание фона', category: 'Категория', slug: 'Адрес статьи',
 } as const;
 export function publicationIssues(draft: StoryDraft) {
  const issues: Partial<Record<keyof StoryDraft, string>> = {};

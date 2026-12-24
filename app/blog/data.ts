@@ -15,5 +15,5 @@ export async function getArticles():Promise<Article[]> {
  if(!res.ok) throw new Error('Не удалось загрузить статьи');
  const page:BlogPost[]=await res.json();rows.push(...page);if(page.length<500)break;
  }
- return rows.map(row=>({...row,image:{src:row.image,width:800,height:600},sections:[],closing:''}));
+ return rows.map(row=>({...row,cover:row.blocks.find(block=>block.type==='document')?.document.cover,image:{src:row.image,width:800,height:600},sections:[],closing:''}));
 }

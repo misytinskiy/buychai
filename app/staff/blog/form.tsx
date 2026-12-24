@@ -6,13 +6,15 @@ import { initialDraft, validateDraft, type StoryDraft, type StoredDraft } from '
 import { saveBlogDraft, publishBlogDraft, unpublishBlogPost, uploadBlogImage } from './actions';
 import DocumentEditor from './editor/document-editor';
 import AutoTextarea from './editor/auto-textarea';
+import CardCover from './editor/card-cover';
+import type { Cover } from '../../blog/cover';
 import BlogPreview from './editor/preview';
 import { publicationIssues, requiredFields, suggestSlug } from './editor/draft-ux';
 import s from './editor/form.module.css';
 
 type LocalCopy = { id: string; data: StoryDraft; revision: number; updated: number };
 export default function BlogForm({ post, stored, userId }: { post?: BlogPost; stored?: StoredDraft; userId: string }) {
- const coverInput = useRef<HTMLInputElement>(null);
+ const backgroundInput = useRef<HTMLInputElement>(null);
  const [review, setReview] = useState(false);
  const [publishedSnapshot, setPublishedSnapshot] = useState(() => post ? JSON.stringify(initialDraft(post)) : '');
  const slugEdited = useRef(Boolean(stored?.data.slug || post?.slug));
@@ -107,10 +109,21 @@ export default function BlogForm({ post, stored, userId }: { post?: BlogPost; st
    postRevision.current = result.postRevision!; revision.current += 1; setPublished(false); setStatus('Снято с публикации');
   } catch { setError('Не удалось снять статью с публикации.'); } finally { setWorking(false); }
  }
- async function cover(file?: File) {
+ function setCover(cover?: Cover) {
+  setDraft(prev => ({ ...prev, document: { ...prev.document, cover } }));
+  setStatus('Есть изменения');
+ }
+ function setBackground(image: string) {
+  setDraft(prev => ({ ...prev, image, alt: '' }));
+  setStatus('Есть изменения');
+ }
+ async function upload(file?: File, card = false) {
   if (!file) return; busy(1); setError('');
-  try { const data = new FormData(); data.set('photo', file); const result = await uploadBlogImage(data); if (result.url) patch('image', result.url); else setError(result.error || 'Ошибка загрузки.'); }
-  catch { setError('Ошибка загрузки обложки.'); } finally { busy(-1); }
+  try { const data = new FormData(); data.set('photo', file); const result = await uploadBlogImage(data); if (result.url) {
+    if (card) setCover({ src: result.url, alt: '' });
+    else setBackground(result.url);
+   } else setError(result.error || 'Ошибка загрузки.'); }
+  catch { setError('Ошибка загрузки фото.'); } finally { busy(-1); }
  }
  function download() { const url = URL.createObjectURL(new Blob([JSON.stringify(latest.current, null, 2)], { type: 'application/json' })); const a = document.createElement('a'); a.href = url; a.download = 'story-draft.json'; a.click(); URL.revokeObjectURL(url); }
  const issues = publicationIssues(draft);
@@ -119,7 +132,8 @@ export default function BlogForm({ post, stored, userId }: { post?: BlogPost; st
   setPreview(false);
   if (['slug', 'category', 'tags', 'published_at', 'sort_order'].includes(key)) setSettings(true);
   window.setTimeout(() => {
-   const el = document.getElementById(`story-${key === 'alt' && !draft.image ? 'image' : key}`);
+   const field = key === 'document' && draft.document.cover && !draft.document.cover.alt.trim() ? 'cover-alt' : key === 'alt' && !draft.image ? 'image' : key;
+   const el = document.getElementById(`story-${field}`);
    el?.scrollIntoView({ behavior: 'smooth', block: 'center' }); el?.focus();
   }, 50);
  }
@@ -141,15 +155,20 @@ export default function BlogForm({ post, stored, userId }: { post?: BlogPost; st
      <AutoTextarea id="story-title" aria-required="true" aria-invalid={review && !!issues.title} aria-describedby="issue-title" className={s.title} value={draft.title} aria-label="Заголовок статьи" placeholder="Новая история" maxLength={200} onChange={e => patch('title', e.target.value)} />
      {fieldError('title')}<AutoTextarea id="story-intro" aria-required="true" aria-invalid={review && !!issues.intro} aria-describedby="issue-intro" className={s.intro} value={draft.intro} aria-label="Короткий анонс" placeholder="Короткий анонс для карточек блога…" maxLength={1500} onChange={e => patch('intro', e.target.value)} />
      {fieldError('intro')}
-     <input ref={coverInput} hidden type="file" accept="image/png,image/jpeg,image/webp" onChange={e => { void cover(e.target.files?.[0]); e.target.value = ''; }} />
-     <section id="story-image" tabIndex={-1} className={s.coverEditor} onDragOver={e => { if (e.dataTransfer.types.includes('Files')) e.preventDefault(); }} onDrop={e => { if (e.dataTransfer.files.length) { e.preventDefault(); if (!uploads) void cover(e.dataTransfer.files[0]); } }}>
-      {draft.image ? <><img className={s.cover} src={draft.image} alt={draft.alt} /><div className={s.coverActions}><button type="button" disabled={uploads > 0} onClick={() => coverInput.current?.click()}>Заменить обложку</button><button type="button" onClick={() => patch('image', '')}>Удалить</button><span>Обрезку для сайта смотрите в предпросмотре</span></div></> : <button className={s.addCover} type="button" disabled={uploads > 0} onClick={() => coverInput.current?.click()}>＋ Добавить обложку *<small>Выберите файл или перетащите сюда · JPG, PNG, WebP до 5 МБ</small></button>}
+     <input ref={backgroundInput} hidden type="file" accept="image/png,image/jpeg,image/webp" onChange={e => { void upload(e.target.files?.[0]); e.target.value = ''; }} />
+     <CardCover document={draft.document} disabled={uploads > 0} onChange={setCover} onUpload={file => void upload(file, true)} />
+     <section id="story-image" tabIndex={-1} className={s.coverEditor} onDragOver={e => { if (e.dataTransfer.types.includes('Files')) e.preventDefault(); }} onDrop={e => { if (e.dataTransfer.files.length) { e.preventDefault(); if (!uploads) void upload(e.dataTransfer.files[0]); } }}>
+      <strong>Фон в начале статьи *</strong>
+      {draft.image ? <><img className={s.cover} src={draft.image} alt={draft.alt} /><div className={s.coverActions}><button type="button" disabled={uploads > 0} onClick={() => backgroundInput.current?.click()}>Заменить фон</button><button type="button" onClick={() => setBackground('')}>Удалить</button><span>Обрезку для сайта смотрите в предпросмотре</span></div></> : <button className={s.addCover} type="button" disabled={uploads > 0} onClick={() => backgroundInput.current?.click()}>＋ Добавить фон *<small>Выберите файл или перетащите сюда · JPG, PNG, WebP до 5 МБ</small></button>}
       {fieldError('image')}
-      {draft.image && <label className={s.coverAlt}>Описание обложки *<input id="story-alt" aria-required="true" aria-invalid={review && !!issues.alt} aria-describedby="issue-alt" value={draft.alt} maxLength={500} placeholder="Коротко опишите, что изображено" onChange={e => patch('alt', e.target.value)} />{fieldError('alt')}</label>}
+      {draft.image && <label className={s.coverAlt}>Описание фона *<input id="story-alt" aria-required="true" aria-invalid={review && !!issues.alt} aria-describedby="issue-alt" value={draft.alt} maxLength={500} placeholder="Коротко опишите, что изображено" onChange={e => patch('alt', e.target.value)} />{fieldError('alt')}</label>}
      </section>
-     <p className={s.requiredHint}>Заголовок, анонс и обложка обязательны для публикации. Черновик сохраняется автоматически.</p>
+     <p className={s.requiredHint}>Заголовок, анонс и фон обязательны для публикации. Черновик сохраняется автоматически.</p>
      <div id="story-document" tabIndex={-1}>{fieldError('document')}</div>
-     {ready && <DocumentEditor key={editorKey} initial={draft.document} onChange={document => patch('document', document)} onBusy={busy} />}
+     {ready && <DocumentEditor key={editorKey} initial={draft.document} onChange={document => {
+      setDraft(prev => ({ ...prev, document: { ...document, cover: prev.document.cover } }));
+      setStatus('Есть изменения');
+     }} onBusy={busy} />}
     </>}
    </main>
    {settings && <aside className={s.settings}><header><h2>Настройки статьи</h2><button type="button" aria-label="Закрыть настройки" onClick={() => setSettings(false)}>×</button></header><fieldset disabled={working || !!recovery}>
@@ -158,7 +177,7 @@ export default function BlogForm({ post, stored, userId }: { post?: BlogPost; st
     <label>Теги через запятую<input id="story-tags" aria-invalid={review && !!issues.tags} aria-describedby="issue-tags" value={draft.tags} onChange={e => patch('tags', e.target.value)} />{fieldError('tags')}</label>
     <label>Дата статьи<input type="date" id="story-published_at" aria-invalid={review && !!issues.published_at} aria-describedby="issue-published_at" value={draft.published_at} onChange={e => patch('published_at', e.target.value)} />{fieldError('published_at')}</label>
     <label>Порядок в блоге<input type="number" id="story-sort_order" aria-invalid={review && !!issues.sort_order} aria-describedby="issue-sort_order" value={draft.sort_order} onChange={e => patch('sort_order', Number(e.target.value))} />{fieldError('sort_order')}</label>
-    <details><summary>Обложка по ссылке</summary><label>Ссылка на изображение<input value={draft.image} onChange={e => patch('image', e.target.value)} /></label></details>
+    <details><summary>Фон статьи по ссылке</summary><label>Ссылка на изображение<input value={draft.image} onChange={e => patch('image', e.target.value)} /></label></details>
     <h3>Публикация</h3><p>Изменения сохраняются в черновике. На сайте они появятся только после публикации.</p>
     {published && <><a href={`/blog/${post?.slug || draft.slug}`} target="_blank" rel="noreferrer">Открыть на сайте ↗</a><button type="button" disabled={uploads > 0} onClick={() => void unpublish()}>Снять с публикации</button></>}
    </fieldset></aside>}

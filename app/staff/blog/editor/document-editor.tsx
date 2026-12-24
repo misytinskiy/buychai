@@ -6,6 +6,8 @@ import { BubbleMenu } from '@tiptap/react/menus';
 import { DragHandle } from '@tiptap/extension-drag-handle-react';
 import StarterKit from '@tiptap/starter-kit';
 import Placeholder from '@tiptap/extension-placeholder';
+import { photoLatte } from '../../../blog/recipe';
+import { RecipeBlock } from './recipe-block';
 import { Gallery, Columns, Column } from './blocks';
 import type { StoryDocument } from '../../../blog/document';
 import { validLink } from '../../../blog/document';
@@ -16,14 +18,15 @@ const dragNesting: ComponentProps<typeof DragHandle>['nested'] = {
  rules: [{ id: 'stable-blocks', evaluate: ({ node, parent }) => node.type.name === 'column' || (parent && !['doc', 'column'].includes(parent.type.name)) ? 1000 : 0 }],
  defaultRules: false,
 };
-type InsertType = 'paragraph' | 'heading' | 'subheading' | 'bulletList' | 'orderedList' | 'blockquote' | 'gallery' | 'horizontalRule' | 'twoColumns' | 'threeColumns';
+type InsertType = 'paragraph' | 'heading' | 'subheading' | 'bulletList' | 'orderedList' | 'blockquote' | 'gallery' | 'recipe' | 'photoRecipe' | 'horizontalRule' | 'twoColumns' | 'threeColumns';
 const choices: { type: InsertType; label: string; icon: string }[] = [
  { type: 'paragraph', label: 'Текст', icon: 'Т' }, { type: 'heading', label: 'Заголовок', icon: 'H2' }, { type: 'subheading', label: 'Подзаголовок', icon: 'H3' },
  { type: 'bulletList', label: 'Маркированный список', icon: '•' }, { type: 'orderedList', label: 'Нумерованный список', icon: '1.' },
- { type: 'blockquote', label: 'Цитата', icon: '“' }, { type: 'gallery', label: 'Фото / галерея', icon: '▧' }, { type: 'horizontalRule', label: 'Разделитель', icon: '—' },
+ { type: 'blockquote', label: 'Цитата', icon: '“' }, { type: 'gallery', label: 'Фото / галерея', icon: '▧' }, { type: 'recipe', label: 'Рецепт', icon: '½' }, { type: 'photoRecipe', label: 'Рецепт с фото', icon: '◩' }, { type: 'horizontalRule', label: 'Разделитель', icon: '—' },
  { type: 'twoColumns', label: 'Две колонки', icon: 'Ⅱ' }, { type: 'threeColumns', label: 'Три колонки', icon: 'Ⅲ' },
 ];
 function newNode(type: InsertType): JSONContent {
+ if (type === 'photoRecipe') return { type: 'recipe', attrs: { recipe: photoLatte } };
  if (type === 'heading' || type === 'subheading') return { type: 'heading', attrs: { level: type === 'heading' ? 2 : 3 } };
  if (type === 'twoColumns' || type === 'threeColumns') return { type: 'columns', content: Array.from({ length: type === 'twoColumns' ? 2 : 3 }, () => ({ type: 'column', content: [{ type: 'paragraph' }] })) };
  if (type === 'bulletList' || type === 'orderedList') return { type, content: [{ type: 'listItem', content: [{ type: 'paragraph' }] }] };
@@ -82,7 +85,7 @@ export default function DocumentEditor({ initial, onChange, onBusy }: { initial:
  }
  const editor = useEditor({
   immediatelyRender: false,
-  extensions: [StarterKit.configure({ heading: { levels: [2, 3] }, codeBlock: false, link: { openOnClick: false, protocols: ['https', 'http', 'mailto', 'tel'] } }), Placeholder.configure({ placeholder: 'Начните писать или введите / для выбора блока…' }), Gallery.configure({ onBusy }), Columns, Column],
+  extensions: [StarterKit.configure({ heading: { levels: [2, 3] }, codeBlock: false, link: { openOnClick: false, protocols: ['https', 'http', 'mailto', 'tel'] } }), Placeholder.configure({ placeholder: 'Начните писать или введите / для выбора блока…' }), RecipeBlock.configure({ onBusy }), Gallery.configure({ onBusy }), Columns, Column],
   content: initial,
   editorProps: { attributes: { class: 'story-editor-document', 'aria-label': 'Содержание статьи' }, handleKeyDown: (_view, event) => keyHandler.current(event) },
   onUpdate: ({ editor }) => { changes.current(JSON.parse(JSON.stringify(editor.getJSON())) as StoryDocument); sync(editor); },
@@ -116,7 +119,7 @@ export default function DocumentEditor({ initial, onChange, onBusy }: { initial:
   if (insertion.current !== null) {
    const pos = insertion.current;
    chain = chain.insertContentAt(pos, newNode(type));
-   if (!['gallery', 'horizontalRule'].includes(type)) chain = chain.setTextSelection(pos + (type.endsWith('Columns') || type.endsWith('List') || type === 'blockquote' ? (type.endsWith('List') ? 3 : 2) : 1));
+   if (!['gallery', 'recipe', 'photoRecipe', 'horizontalRule'].includes(type)) chain = chain.setTextSelection(pos + (type.endsWith('Columns') || type.endsWith('List') || type === 'blockquote' ? (type.endsWith('List') ? 3 : 2) : 1));
    chain.run();
   }
   else chain.insertContent(newNode(type)).run();

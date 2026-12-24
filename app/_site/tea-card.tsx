@@ -1,4 +1,5 @@
 "use client";
+import { formatPrice } from './pricing';
 import {useTranslation} from "@/lib/i18n/client";
 
 import Link from "next/link";
@@ -19,9 +20,7 @@ export default function TeaCard({ tea, headingLevel = 2, sizes = "(max-width: 60
   const brew = tea.image ? brewedPreview(tea.kind, tea.name) : null;
   const Heading = headingLevel === 3 ? "h3" : "h2";
   const presentationPhoto = !!tea.image && /\.webp$/i.test(tea.image) && tea.image.startsWith('/design4/products/');
-  const price = tea.price !== null && tea.currency
-    ? new Intl.NumberFormat(locale, { style: 'currency', currency: tea.currency, maximumFractionDigits: 0 }).format(tea.price)
-    : 'По запросу';
+  const price = formatPrice(tea, locale) ?? 'По запросу';
   return <article className={s.card} id={tea.slug}>
     <Link className={`${s.photo} ${presentationPhoto ? s.presentationPhoto : ""}`} data-brew={brew ? "true" : undefined} href={`/catalog/${tea.slug}`} aria-label={translate(`Подробнее: ${tea.name}`)}>
       <ProductImage src={tea.image} name={tea.name} sizes={sizes} />

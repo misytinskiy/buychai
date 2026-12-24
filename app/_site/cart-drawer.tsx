@@ -1,4 +1,6 @@
 'use client';
+import { cartTotal, formatPrice } from './pricing';
+import { whatsapp } from './whatsapp';
 import Spinner from '../components/spinner';
 import {useTranslation} from "@/lib/i18n/client";
 
@@ -12,10 +14,10 @@ import ProductImage from './product-image';
 import s from './cart-drawer.module.css';
 import { matchaDemoProducts, isDemoMatcha } from './matcha-demo-products';
 
-type Product = Pick<Tea, 'id' | 'name' | 'slug' | 'kind' | 'image' | 'retail' | 'retail_weights'>;
+type Product = Pick<Tea, 'id' | 'name' | 'slug' | 'kind' | 'image' | 'retail' | 'retail_weights' | 'price' | 'currency'>;
 
 export default function CartDrawer() {
- const {t:translate}=useTranslation();
+ const {t:translate,locale}=useTranslation();
 
   const dialog = useRef<HTMLDialogElement>(null);
   const closing = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -107,6 +109,20 @@ export default function CartDrawer() {
     return isDemoMatcha(item.id) || !tea || (tea.retail_weights.length ? item.weight === null || !tea.retail_weights.includes(item.weight) : item.weight !== null);
   });
 
+  const total = cartTotal(items, products, locale) ?? translate("По запросу");
+  const canOrder = items.length > 0 && !loading && !error && !unavailable;
+  const message = canOrder ? [
+    translate("Здравствуйте! Хочу сделать заказ."),
+    "",
+    ...items.map((item, index) => {
+      const product = products.find(p => p.id === item.id)!;
+      const weight = item.weight === null ? "" : `, ${item.weight} ${translate("г")}`;
+      return `${index + 1}. ${translate(product.name)}${weight} × ${item.quantity}`;
+    }),
+    "",
+    `${translate("Итого")}: ${total}`,
+  ].join("\n") : "";
+
   return <dialog ref={dialog} className={s.dialog} data-leaving={leaving} aria-labelledby="cart-title"
     onCancel={event => { event.preventDefault(); close(); }}
     onClick={event => { if (event.target === event.currentTarget) close(); }}>
@@ -124,7 +140,7 @@ export default function CartDrawer() {
               <div className={s.photo}><ProductImage src={tea?.image ?? null} name={tea?.name ?? 'Товар'} sizes="(max-width: 600px) 80px, 110px"/></div>
               <div className={s.details}>
                 <h3>{translate(tea && isDemoMatcha(item.id) ? `${translate(tea.name)} · ${translate("Demo")}` : tea ? <Link href={tea.retail === false ? '/account/wholesale' : `/catalog/${tea.slug}`} onClick={close}>{translate(tea.name)}</Link> : 'Товар недоступен')}</h3>
-                <span className={s.price}>{translate("По запросу")}</span>
+                <span className={s.price}>{formatPrice(tea, locale) ?? translate("По запросу")}</span>
                 {tea && tea.retail_weights.length > 0 ? <select aria-label={translate(`Фасовка: ${tea.name}`)} value={item.weight ?? ''} onChange={event => setCartWeight(item, Number(event.target.value))}>
                   {(item.weight === null || !tea.retail_weights.includes(item.weight)) && <option value={item.weight ?? ''} disabled>{translate("Выберите фасовку")}</option>}
                   {tea.retail_weights.map(weight => <option key={weight} value={weight}>{weight} {translate("г")}</option>)}
@@ -139,10 +155,12 @@ export default function CartDrawer() {
           })}
       </div>
       {!!items.length && <footer className={s.footer}>
-        <div className={s.total}><span>{translate("Итого")}</span><span>{translate("По запросу")}</span></div>
-        <p>{translate("Подтвердим наличие, стоимость и доставку после оформления заявки.")}</p>
+        <div className={s.total}><span>{translate("Итого")}</span><span>{total}</span></div>
+        <p>{translate("Отправьте заказ в WhatsApp. Мы подтвердим наличие, стоимость и доставку.")}</p>
         {!loading && !error && unavailable && <p role="alert">{translate(items.some(item => isDemoMatcha(item.id)) ? 'Матча представлена для демонстрации. Удалите демо-товары перед оформлением заявки.' : 'Удалите недоступные товары или выберите актуальную фасовку.')}</p>}
-        {!loading && !error && !unavailable ? <Link className={s.checkout} href="/checkout" onClick={close}>{translate("Оформить заявку")}<span>↗</span></Link> : <button className={s.checkout} disabled>{translate("Оформить заявку ↗")}</button>}
+        {canOrder ? <a className={s.checkout} href={`${whatsapp}?text=${encodeURIComponent(message)}`} target="_blank" rel="noopener noreferrer">
+          {translate("Заказать в WhatsApp")}<span aria-hidden="true">↗</span>
+        </a> : <button className={s.checkout} disabled>{translate("Заказать в WhatsApp")}<span aria-hidden="true">↗</span></button>}
         <button className={s.continue} onClick={close}>{translate("Продолжить покупки")}</button>
       </footer>}
     </section>

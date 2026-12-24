@@ -2,10 +2,11 @@
 import {useTranslation} from "@/lib/i18n/client";
 
 
+import InlineSearch from "./inline-search";
 import CatalogSort from "./catalog-sort";
 import TeaCard from "./tea-card";
 import Link from "next/link";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import type { Tea } from "./teas";
 import InnerHeader from "../components/inner-header";
 import s from "./tea-selection.module.css";
@@ -20,14 +21,6 @@ export default function TeaSelection({ teas }: { teas: Tea[] }) {
   const [sort, setSort] = useState("default");
   const [query, setQuery] = useState("");
   const [searchOpen, setSearchOpen] = useState(false);
-  const searchInput = useRef<HTMLInputElement>(null);
-  const searchToggle = useRef<HTMLButtonElement>(null);
-  useEffect(() => { if (searchOpen) searchInput.current?.focus({ preventScroll: true }); }, [searchOpen]);
-  function closeSearch() {
-    setSearchOpen(false);
-    setQuery("");
-    searchToggle.current?.focus({ preventScroll: true });
-  }
   useEffect(() => {
     const activate = () => { if (new URLSearchParams(window.location.search).has("search")) setSearchOpen(true); };
     const openSearch = () => setSearchOpen(true);
@@ -54,9 +47,10 @@ export default function TeaSelection({ teas }: { teas: Tea[] }) {
         <nav className={s.breadcrumb} aria-label={translate("Хлебные крошки")}><Link href="/">{translate("Главная")}</Link><span>/</span><span aria-current="page">{translate("Каталог")}</span></nav>
         <div className={s.heading}>
           <div className={s.title}><h1>{translate("Каталог чая")}</h1><span aria-live="polite">{count} {translate(countLabel)}</span></div>
-          <div className={s.headingActions}><div className={s.inlineSearch} data-open={searchOpen}><button ref={searchToggle} className={s.searchToggle} aria-label={translate(searchOpen ? "Закрыть поиск" : "Поиск по каталогу")} aria-expanded={searchOpen} aria-controls="catalog-search" onClick={() => searchOpen ? closeSearch() : setSearchOpen(true)}>
-            <svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 6 6"/></svg>
-          </button><div className={s.searchField} inert={!searchOpen}><input ref={searchInput} id="catalog-search" className={s.search} type="search" aria-label={translate("Название или вкус чая")} placeholder={translate("Название или вкус")} value={query} onChange={event => setQuery(event.target.value)} onKeyDown={event => { if (event.key === "Escape") closeSearch(); }} /></div></div><CatalogSort value={sort} onChange={setSort} /></div>
+          <div className={s.headingActions}>
+           <InlineSearch id="catalog-search" open={searchOpen} onOpenChange={setSearchOpen} value={query} onChange={setQuery}
+            label={translate("Поиск по каталогу")} inputLabel={translate("Название или вкус чая")} placeholder={translate("Название или вкус")} />
+           <CatalogSort value={sort} onChange={setSort} /></div>
         </div>
         <div className={s.layout}>
           <aside className={s.filters} aria-label={translate("Фильтры каталога")}>

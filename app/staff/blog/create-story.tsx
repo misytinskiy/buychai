@@ -1,17 +1,17 @@
 'use client';
 import { useEffect, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
-import { initialDraft } from '../../blog/draft';
+import { initialDraft, type StoryDraft } from '../../blog/draft';
 import { saveBlogDraft } from './actions';
-export default function CreateStory() {
+export default function CreateStory({ seed }: { seed?: { id: string; data: StoryDraft } }) {
  const router = useRouter();
- const started = useRef(false), id = useRef('');
+ const started = useRef(false), id = useRef(seed?.id ?? '');
  const [error, setError] = useState('');
  async function create() {
   if (!id.current) id.current = crypto.randomUUID();
   setError('');
   try {
-   const result = await saveBlogDraft(id.current, 0, 0, initialDraft());
+   const result = await saveBlogDraft(id.current, 0, 0, seed?.data ?? initialDraft());
    if (result.error && !result.conflict) { setError(result.error); return; }
    router.replace(`/staff/blog/${id.current}`);
   } catch { setError('Не удалось создать черновик. Попробуйте ещё раз.'); }

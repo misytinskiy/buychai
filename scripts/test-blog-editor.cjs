@@ -39,3 +39,19 @@ assert.ok(publicationIssues({ ...d, image: 'javascript:alert(1)' }).image);
 assert.ok(publicationIssues({ ...d, published_at: '2026-02-31' }).published_at);
 assert.ok(publicationIssues({ ...d, document: gallery }).document);
 console.log('Blog UX: slug suggestions and field-specific publication errors — passed');
+
+const { articlePhotos } = require('../app/blog/cover.ts');
+const cover = { src: '/card.jpg', alt: 'Только для карточки' };
+const withCover = { ...converted, cover };
+assert.deepEqual(validateDraft({ ...d, document: withCover }, true).document, withCover);
+assert.deepEqual(initialDraft({ tags: [], blocks: [{ type: 'document', version: 1, document: withCover }] }).document, withCover);
+assert.equal(documentText(withCover), documentText(converted));
+assert.throws(() => validateDocument({ ...converted, cover: { ...cover, src: '//evil.test/a.jpg' } }));
+assert.throws(() => validateDocument({ ...converted, cover: { ...cover, alt: '' } }, true));
+const photo = { src: '/drink.jpg', alt: 'Напиток' };
+assert.deepEqual(articlePhotos({ ...withCover, content: [
+ ...converted.content,
+ { type: 'columns', content: [{ type: 'column', content: [converted.content[3], { type: 'gallery', attrs: { images: [{ ...photo, alt: '' }] } }] }] },
+ { type: 'recipe', attrs: { recipe: { photo } } },
+] }), [{ src: '/blog/matcha.jpg', alt: 'Матча' }, photo]);
+console.log('Blog covers: independent metadata, nested images and deduplication — passed');

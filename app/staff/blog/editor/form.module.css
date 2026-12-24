@@ -62,3 +62,16 @@
 .previewViewport { width: 100%; overflow: auto; background: #4035350a; padding: 12px 0; }
 .previewFrame { display: block; margin: auto; height: 800px; border: 1px solid #40353525; max-width: none; background: var(--background); }
 .previewFrame { border: 0; outline: 1px solid #40353525; }
+
+.cardCover { margin: 24px 0; padding-block: 20px; border-block: 1px solid #40353530; }
+.cardRow { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+.cardRow > div { flex: 1 1 310px; }
+.cardRow p { margin: 4px 0; }
+.cardThumb { width: 140px; aspect-ratio: 4/3; object-fit: cover; }
+.cardCover .coverActions button { font-size: 14px; padding: 8px 10px; }
+.photoPicker { display: grid; grid-template-columns: repeat(auto-fill,minmax(96px,1fr)); gap: 10px; margin-top: 18px; }
+.shell .photoPicker button { border: 0; border-radius: 0; padding: 0; }
+.photoPicker button:is(:hover, :focus-visible, [aria-pressed=true]) { outline: 2px solid currentColor; outline-offset: 2px; }
+.photoPicker img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; }
+.coverEditor > strong { display: block; margin-bottom: 10px; }
+.coverEditor .cover { aspect-ratio: 3/1; }

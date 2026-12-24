@@ -1,11 +1,14 @@
+import { validImage } from './image-source';
+import { validateRecipe, type Recipe } from './recipe';
 import type { ArticleBlock } from './article-content';
 
 export type RichMark = { type: 'bold' | 'italic' | 'strike' | 'underline' | 'code' | 'link'; attrs?: { href: string } };
 export type StoryImage = { src: string; alt: string; caption?: string };
 export type StoryNode = { type: string; text?: string; attrs?: Record<string, unknown>; marks?: RichMark[]; content?: StoryNode[] };
-export type StoryDocument = { type: 'doc'; content: StoryNode[] };
+// The publishing RPC copies the whole document. Keep cover metadata outside editable blocks.
+export type StoryDocument = { type: 'doc'; content: StoryNode[]; cover?: import('./cover').Cover };
 export const emptyDocument = (): StoryDocument => ({ type: 'doc', content: [{ type: 'paragraph' }] });
-export const validImage = (s: unknown): s is string => typeof s === 'string' && s.length <= 2000 && (/^\/(?!\/)[^\s\\]*$/.test(s) || /^https:\/\/[^\s\\]+$/.test(s));
+export { validImage };
 export const validLink = (s: unknown): s is string => typeof s === 'string' && s.length <= 2000 && /^(https?:\/\/|mailto:|tel:|\/(?!\/)|#)/i.test(s) && !/[\s\\]/.test(s);
 const inline = (text: string): StoryNode[] => text.split('\n').flatMap((line, i) => [...(i ? [{ type: 'hardBreak' }] : []), ...(line ? [{ type: 'text', text: line }] : [])]);
 export function toDocument(blocks: ArticleBlock[]): StoryDocument {
@@ -20,6 +23,10 @@ export function toDocument(blocks: ArticleBlock[]): StoryDocument {
  }).concat([{ type: 'paragraph' }]) };
 }
 export function documentText(node: StoryNode): string {
+ if (node.type === 'recipe') {
+  const recipe = node.attrs?.recipe as Recipe;
+  return [recipe.title, ...recipe.metrics.map(m => m.label), recipe.instruction].join(' ');
+ }
  return node.text ?? (node.content ?? []).map(documentText).join(node.type === 'paragraph' || node.type === 'heading' ? '' : ' ');
 }
 
@@ -29,7 +36,7 @@ export function validateDocument(input: unknown, publishing = false): StoryDocum
  const walk = (value: unknown, depth: number, parent: string): StoryNode => {
   if (++count > 6000 || depth > 12 || !value || typeof value !== 'object') throw Error('Слишком сложная структура статьи.');
   const n = value as StoryNode;
-  const blocks = ['paragraph', 'heading', 'blockquote', 'bulletList', 'orderedList', 'horizontalRule', 'gallery', 'columns'];
+  const blocks = ['paragraph', 'heading', 'blockquote', 'bulletList', 'orderedList', 'horizontalRule', 'gallery', 'recipe', 'columns'];
   const allowed = parent === '' ? ['doc'] : parent === 'paragraph' || parent === 'heading' ? ['text', 'hardBreak'] : parent === 'columns' ? ['column'] : parent === 'bulletList' || parent === 'orderedList' ? ['listItem'] : parent === 'listItem' ? ['paragraph', 'bulletList', 'orderedList'] : parent === 'blockquote' ? ['paragraph', 'heading', 'bulletList', 'orderedList'] : parent === 'column' ? blocks.filter(t => t !== 'columns') : blocks;
   if (!allowed.includes(n.type)) throw Error('Недопустимый блок статьи.');
   if (n.type === 'text') {
@@ -41,6 +48,7 @@ export function validateDocument(input: unknown, publishing = false): StoryDocum
    });
    return { type: 'text', text: n.text, ...(marks.length ? { marks } : {}) };
   }
+  if (n.type === 'recipe') return { type: 'recipe', attrs: { recipe: validateRecipe(n.attrs?.recipe, publishing) } };
   if (n.type === 'gallery') {
    const images = n.attrs?.images;
    if (!Array.isArray(images) || images.length > 12 || (publishing && !images.length)) throw Error('Добавьте фотографии в галерею (до 12).');
@@ -65,5 +73,11 @@ export function validateDocument(input: unknown, publishing = false): StoryDocum
  };
  const document = walk(input, 0, '') as StoryDocument;
  if (publishing && !documentText(document).trim()) throw Error('Добавьте текст статьи.');
+ const cover = (input as StoryDocument).cover;
+ if (cover !== undefined) {
+  if (!cover || !validImage(cover.src) || typeof cover.alt !== 'string' || cover.alt.length > 500) throw Error('Проверьте обложку карточки.');
+  if (publishing && !cover.alt.trim()) throw Error('Добавьте описание обложки карточки.');
+  document.cover = { src: cover.src, alt: cover.alt };
+ }
  return document;
 }
