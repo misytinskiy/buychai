@@ -8,7 +8,7 @@
 .actions>a{position:relative;display:grid;place-items:center;width:28px;height:28px;color:inherit}
 .actions svg{width:26px;height:26px;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
 .actions a::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:.5px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .38s cubic-bezier(.22,1,.36,1)}
-.count{position:absolute;top:-8px;right:-8px;display:grid;place-items:center;width:15px;height:15px;box-sizing:border-box;border-radius:50%;background:var(--ink);color:var(--background);text-align:center;font:10px/1 var(--font-roobert),sans-serif}
+.count{position:absolute;top:-8px;right:-8px;display:grid;place-items:center;width:15px;height:15px;box-sizing:border-box;border-radius:50%;background:var(--ink);color:var(--brand);text-align:center;font:10px/1 var(--font-roobert),sans-serif}
 .actions a:focus-visible,.nav>a:focus-visible{outline:2px solid currentColor;outline-offset:5px}
 @media(max-width:760px){.header{gap:20px;padding:24px 5vw;flex-wrap:wrap}.logo{font-size:28px}.nav{flex-wrap:wrap}}
 @media(max-width:600px){.nav{gap:14px}.nav>a{font-size:14px}.actions{gap:8px;margin-left:2px}.actions>a{width:23px;height:23px}.actions svg{width:22px;height:22px}}

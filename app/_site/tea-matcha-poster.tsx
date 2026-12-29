@@ -18,7 +18,7 @@ export default function TeaMatchaPoster() {
         <p>{translate("A little green.")}<br />{translate("A little time for yourself.")}</p>
         <Link className={s.link} href="/catalog">{translate("Explore matcha")}<span aria-hidden="true">↗</span></Link>
       </div>
-      <h2 id="matcha-poster-title" className={s.heading}>{translate("matcha")}</h2>
+      <h2 id="matcha-poster-title" className={s.heading} lang="en" translate="no">matcha</h2>
     </div>
   </section>;
 }

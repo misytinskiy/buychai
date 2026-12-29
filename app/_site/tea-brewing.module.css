@@ -17,13 +17,10 @@
 .slider input { display: block; appearance: none; width: calc(100% + 16px); height: 28px; margin: 0 -8px; padding: 0; border: 0; background: transparent; cursor: pointer; outline: none; }
 .slider input::-webkit-slider-runnable-track { height: 1px; background: var(--ink); }
 .slider input::-moz-range-track { height: 1px; background: var(--ink); }
-.slider input::-webkit-slider-thumb { appearance: none; width: 16px; height: 16px; margin-top: -7.5px; opacity: 0; }
-.slider input::-moz-range-thumb { width: 16px; height: 16px; border: 0; opacity: 0; }
-.thumb { position: absolute; top: 50%; transform: translate(-50%, -50%); width: 16px; height: 16px; border-radius: 50%; background: var(--ink); pointer-events: none; }
-.slider input:focus-visible + .thumb { outline: 2px solid var(--ink); outline-offset: 3px; }
-@media (prefers-reduced-motion: no-preference) {
- .thumb { transition: left 140ms cubic-bezier(.2,.75,.3,1); }
-}
+.slider input::-webkit-slider-thumb { appearance: none; width: 16px; height: 16px; margin-top: -7.5px; border-radius: 50%; background: var(--brand); }
+.slider input::-moz-range-thumb { width: 16px; height: 16px; border: 0; border-radius: 50%; background: var(--brand); }
+.slider input:focus-visible::-webkit-slider-thumb { outline: 2px solid var(--ink); outline-offset: 3px; }
+.slider input:focus-visible::-moz-range-thumb { outline: 2px solid var(--ink); outline-offset: 3px; }
 .bounds { display: flex; justify-content: space-between; font: 400 12px/1.3 var(--font-source-code), monospace; }
 .metrics { display: grid; grid-template-columns: 1fr 1.2fr 1.2fr; margin: 12px 0 35px; gap: 18px; }
 .metrics > div { position: relative; min-width: 0; }
@@ -36,7 +33,7 @@
 .bottom { margin-top: auto; padding-top: 24px; border-top: 1px solid currentColor; display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; }
 .bottom p { margin: 4px 0 0; max-width: 36ch; font: 300 12px/1.5 var(--font-source-code), monospace; }
 .start { display: inline-flex; gap: 16px; align-items: center; border: 0; padding: 0; background: none; color: inherit; font: 400 18px/1.3 var(--font-roobert), sans-serif; cursor: pointer; text-align: left; }
-.play { display: grid; place-items: center; width: 40px; height: 40px; flex: none; background: var(--ink); color: var(--background); transition: transform .25s ease; }
+.play { display: grid; place-items: center; width: 40px; height: 40px; flex: none; background: var(--brand); color: var(--ink); transition: transform .25s ease; }
 .play svg { width: 16px; height: 16px; fill: currentColor; }
 .start:hover .play { transform: scale(1.06); }
 .timer { flex-shrink: 0; max-width: 55%; }

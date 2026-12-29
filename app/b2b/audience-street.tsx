@@ -1,7 +1,7 @@
 import s from "./audience.module.css";
 
-const lime = "#d1e75a";
-const paper = "#eef7bd";
+const lime = "var(--brand)";
+const paper = "var(--background)";
 const ink = "currentColor";
 
 function Tree({ x, y, scale = 1 }: { x: number; y: number; scale?: number }) {

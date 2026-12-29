@@ -1,11 +1,12 @@
 "use client";
 
-import Image from "next/image";
+import ArtReveal from "./art-reveal";
+import ServiceBar from "./service-bar";
 import { useTranslation } from "@/lib/i18n/client";
 import ActionLink from "./action-link";
 import s from "./services.module.css";
 
-// Anchor coordinates use the same drawing units as service-bar.svg.
+// Anchor coordinates use the same drawing units as ServiceBar.
 const services = [
   { key: "retail", number: "05", y: 221, dot: [743, 263] },
   { key: "training", number: "04", y: 369, dot: [781, 414] },
@@ -53,12 +54,12 @@ export default function Services() {
     <section id="services" className={s.section} aria-labelledby="services-title">
       <div className={s.layout}>
         <h2 id="services-title">{content.title}</h2>
-        <div className={s.drawing} aria-hidden="true">
-          <Image src="/b2b/service-bar.svg" alt="" width={880} height={941} unoptimized />
+        <ArtReveal className={s.drawing}>
+          <ServiceBar />
           {services.map(({ key, number, dot }) => (
             <span key={key} style={{ top: `${dot[1] / 941 * 100}%` }}>{number}</span>
           ))}
-        </div>
+        </ArtReveal>
         <svg className={s.lines} viewBox="0 0 1672 941" aria-hidden="true">
           {services.map(({ key, y, dot: [x, end] }) => (
             <g key={key}>

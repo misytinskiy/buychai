@@ -1,3 +1,4 @@
+import ArtFilters from "./art-filters";
 import Image from "next/image";
 import { getLocale } from "@/lib/i18n/server";
 import SiteHeader from "../components/site-header";
@@ -43,6 +44,7 @@ export default async function BusinessPage() {
   const content = copy[locale];
   return <SmoothScroll>
     <main id="design-two-top" lang={locale}>
+      <ArtFilters />
       <section className={s.hero}>
         <SiteHeader current="b2b" />
         <h1 className={s.title}>

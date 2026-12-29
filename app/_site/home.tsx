@@ -38,7 +38,12 @@ export default async function HomePage() {
         </section> */}
         <section id="design-two-top" className={`${styles.hero} ${styles.heroPhoto}`} aria-label={translate("BUYCHAI")}>
           <SiteHeader />
-          <h1 className={styles.wordmark}>{translate("buychai")}</h1>
+          <div className={styles.heroBottom}>
+            <h1 className={styles.wordmark}>{translate("buychai")}</h1>
+            <span className={styles.index} aria-hidden="true">01 / 03</span>
+            <span className={styles.rule} aria-hidden="true" />
+            <span>{translate("Современная культура чая")}</span>
+          </div>
         </section>
        
         <TeaManifesto />

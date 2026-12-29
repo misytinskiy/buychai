@@ -33,13 +33,13 @@
  gap: 3.6vw;
  padding-bottom: 2svh;
 }
-.photo, .thumbs button { overflow: hidden; background: #cbbfae55; }
+.mediaColumn { min-width: 0; }
+.photo, .thumbs button { overflow: clip; }
 .photo { aspect-ratio: 1.05; }
 .photo > div { border-radius: 0; }
 .gallery img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .gallery img[src*=".png"], .gallery img[src*=".webp"] { object-fit: contain; }
 .thumbs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1vw; margin-top: 1.2vw; }
-.gallery .thumbs button { aspect-ratio: 1.2; background: #cbbfae55; }
 .thumbs button[aria-pressed=false]:not(:hover) img { opacity: .72; }
 .thumbs button:not(:focus-visible) { outline: none; }
 .thumbs button:focus-visible { outline: 1px solid currentColor; outline-offset: 3px; }
@@ -69,7 +69,7 @@
 .quantity button { flex: 1; height: 100%; min-width: 42px; font: inherit; }
 .quantity button:disabled { opacity: .45; cursor: default; }
 .quantity output { text-align: center; min-width: 2ch; font-variant-numeric: tabular-nums; }
-.page .order { background: var(--ink); color: var(--background); flex: 1; padding: .6em; font: inherit; font-weight: 700; }
+.page .order { background:var(--brand); color:  var(--ink) ; flex: 1; padding: .6em; font: inherit; font-weight: 700; }
 .information { --divider: 1px solid color-mix(in srgb, currentColor 28%, transparent); margin-top: var(--space); border-top: var(--divider); }
 .detail { border-bottom: var(--divider); }
 .detail button { display: flex; width: 100%; justify-content: space-between; gap: 16px; align-items: center; padding-block: .72em; text-align: left; }
@@ -92,6 +92,7 @@
  .page { --header-height: clamp(70px, 11svh, 108px); --crumb-height: clamp(42px, 6svh, 64px); }
  .page > header { min-height: var(--header-height); padding-block: calc((var(--header-height) - 36px) / 2); }
  .breadcrumb { height: var(--crumb-height); padding: 0; align-items: center; }
+ .category { display: flex; align-items: center; min-height: var(--crumb-height); }
  .gallery {
   --thumb-height: min(11svh, 8.8vw);
   --gap: min(1.2vw, 1.8svh);

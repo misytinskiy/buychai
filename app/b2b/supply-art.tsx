@@ -1,8 +1,8 @@
 import s from "./supply.module.css";
 
-const lime = "#d1e75a";
-const shade = "#b6ce43";
-const light = "#edf6c5";
+const lime = "var(--brand)";
+const shade = "color-mix(in srgb, var(--brand) 85%, var(--ink))";
+const light = "var(--background)";
 
 function Pouch() {
   return (

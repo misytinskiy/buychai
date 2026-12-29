@@ -19,23 +19,42 @@
 
 .terms {
   display: grid;
-  grid-template-columns: 33.3% 32.2% 34.5%;
+  grid-template-columns: 557fr 538fr 577fr;
   margin: 0;
   padding: 0;
   list-style: none;
 }
-.terms::before, .terms li::before {
-  background: url("/b2b/partner-panorama.webp") center / 100% 100% no-repeat;
-  mix-blend-mode: darken;
-}
-.terms::before {
+.scene { position: relative; }
+.scene::before {
   content: "";
-  grid-column: 1 / -1;
-  aspect-ratio: 1672 / 396;
+  position: absolute;
+  inset: 0;
+  background: url("/b2b/partner-panorama.webp") left / auto 100% no-repeat;
+  filter: url("#b2b-panorama");
 }
-.terms li { padding-inline: var(--page-padding) .6vw; }
-.terms li:nth-child(2) { padding-left: 3.9vw; }
-.terms li:last-child { padding-inline: 6.8vw var(--page-padding); }
+.terms li:nth-child(2) .scene::before { background-position: 49.12% center; }
+.terms li:last-child .scene::before { background-position: right; }
+.scene svg { mix-blend-mode: multiply; position: relative; display: block; width: 100%; }
+.scene path { fill: var(--brand); opacity: 0; }
+@media (prefers-reduced-motion: no-preference) {
+  .scene[data-revealed="false"]::before { opacity: 0; }
+  .scene[data-revealed="true"]::before { animation: openShop .65s ease-out backwards; }
+  .scene[data-revealed="true"] path { animation: lightOn .5s ease-out forwards; }
+  .scene[data-revealed="true"]:hover path { fill: #d6ed82; }
+  @media (min-width: 741px) {
+    .terms li:nth-child(2) .scene { --delay: .14s; }
+    .terms li:last-child .scene { --delay: .28s; }
+    .scene[data-revealed="true"]::before { animation-delay: var(--delay, 0s); }
+  }
+}
+@keyframes openShop {
+  from { clip-path: inset(0 0 100%); }
+  to { clip-path: inset(0); }
+}
+@keyframes lightOn { to { opacity: .32; } }
+.copy { padding-inline: var(--page-padding) .6vw; }
+.terms li:nth-child(2) .copy { padding-left: 3.9vw; }
+.terms li:last-child .copy { padding-inline: 6.8vw var(--page-padding); }
 .terms h3 {
   font-size: 3vw;
   line-height: 1.08;
@@ -77,28 +96,8 @@
     line-height: .94;
   }
   .terms { display: block; }
-  .terms::before { content: none; }
-  .terms li, .terms li:nth-child(2), .terms li:last-child {
-    padding: 0;
-    text-align: center;
-    margin-bottom: 11vw;
-  }
-  /* The storefront pillars divide the panorama at x=557 and x=1095. */
-  .terms li::before {
-    content: "";
-    display: block;
-    aspect-ratio: 557 / 396;
-    background-size: auto 100%;
-    background-position: left;
-  }
-  .terms li:nth-child(2)::before {
-    aspect-ratio: 538 / 396;
-    background-position: 49.12% center;
-  }
-  .terms li:last-child::before {
-    aspect-ratio: 577 / 396;
-    background-position: right;
-  }
+  .terms li { text-align: center; margin-bottom: 11vw; }
+  .terms li:nth-child(n) .copy { padding: 0; }
   .terms h3 { font-size: 7.7vw; }
   .terms li:nth-child(n) h3::before { margin: 0 auto .25em; height: 9vw; }
   .terms p { font-size: clamp(16px, 4.2vw, 23px); margin: 2vw var(--page-padding) 0; text-wrap: balance; }

@@ -39,6 +39,7 @@
   position: relative;
   width: 100%;
   height: auto;
+  filter: url("#b2b-shelf");
   mask: url("/b2b/tea-shelf-mask.svg") center / 100% 100% no-repeat;
   margin: -2.4% 0 .4%;
   pointer-events: none;

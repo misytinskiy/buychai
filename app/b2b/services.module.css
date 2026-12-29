@@ -32,7 +32,7 @@
   left: 40.67%;
   width: 52.63%;
 }
-.drawing img { display: block; width: 100%; height: auto; }
+.drawing svg { display: block; width: 100%; height: auto; }
 .drawing span { display: none; }
 .lines { position: absolute; inset: 0; width: 100%; pointer-events: none; }
 
@@ -116,4 +116,20 @@
   .list { grid-area: 2 / 1; }
   .list li { font-size: clamp(15px, 2cqw, 21px); }
   .drawing span { font-size: 2cqw; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .drawing[data-revealed="false"] svg > g { opacity: 0; }
+  .drawing[data-revealed="true"] svg > g {
+    animation: assemble .68s cubic-bezier(.2,.75,.3,1) backwards;
+  }
+  .drawing[data-revealed="true"] svg > g:nth-of-type(1) { animation-delay: .5s; }
+  .drawing[data-revealed="true"] svg > g:nth-of-type(3) { animation-delay: .1s; }
+  .drawing[data-revealed="true"] svg > g:nth-of-type(4) { animation-delay: .2s; }
+  .drawing[data-revealed="true"] svg > g:nth-of-type(5) { animation-delay: .3s; }
+  .drawing[data-revealed="true"] svg > g:nth-of-type(6) { animation-delay: .4s; }
+}
+@keyframes assemble {
+  from { opacity: 0; transform: translateY(38px); }
+  to { opacity: 1; transform: translateY(0); }
 }

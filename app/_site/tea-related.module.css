@@ -26,7 +26,7 @@
   overflow-wrap: anywhere;
 }
 .intro a { color: inherit; text-decoration: none; }
-.stage { position: relative; height: var(--size); margin-top: calc(var(--product-title) * -.22); touch-action: pan-y pinch-zoom; }
+.stage { position: relative; height: var(--size); margin-top: clamp(12px, 1.2vw, 24px); touch-action: pan-y pinch-zoom; }
 .dish, .center, .preview, .arrow {
   position: absolute;
   top: 50%;
@@ -81,7 +81,7 @@
 }
 
 .purchase > div { border: 0; padding: 0; }
-.purchase > div > button { border: 1px solid currentColor; color: inherit; }
+.purchase > div > button { border: 1px solid currentColor; color: inherit; background: var(--brand); }
 .purchase > div > span { font-size: var(--product-body); }
 .section button:focus-visible, .section a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 @media (hover: hover) {

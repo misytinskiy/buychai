@@ -15,44 +15,45 @@
   z-index: -1;
 }
 
-.wordmark {
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  margin: 0;
-  font: 700 13.89vw/1 var(--font-roobert), sans-serif;
-  letter-spacing: 0;
-  color: #cfc3b0;
-  -webkit-text-stroke: 1px #171211;
-  paint-order: stroke fill;
-}
-
 .heroPhoto {
-  background: #191c12 url("/mainBg.jpg") center / cover no-repeat;
+  background: var(--background) url("/hero-tea-trio.webp") center / contain no-repeat;
 }
 
-.heroPhoto :global(.site-header),
-.heroPhoto :global(.site-header button),
-.heroPhoto :global(.site-nav > a),
-.heroPhoto .wordmark {
-  color: var(--background);
-}
-
-.heroPhoto .wordmark {
-  -webkit-text-stroke: 0;
-}
-
-.heroPhoto :global(.site-cart-count) {
-  background: var(--background);
+.heroBottom {
+  position: absolute;
+  inset: auto 2.65vw 2.3vw;
+  display: flex;
+  align-items: center;
+  gap: 1.8vw;
   color: var(--ink);
+  font: 400 1.6vw/1.2 var(--font-roobert), sans-serif;
 }
 
-@media (max-width: 600px) {
-  .wordmark { font-size: 26vw; }
+.wordmark {
+  margin: 0 1.8vw 0 0;
+  font: 700 7.5vw/1 var(--font-roobert), sans-serif;
+  letter-spacing: -.045em;
+}
 
-  .heroPhoto {
-    background: #191c12 url(/mainBg.jpg) 34% / cover no-repeat;
+.index {
+  font: 400 1.15vw/1 var(--font-source-code), monospace;
+  word-spacing: .35em;
+}
+
+.rule {
+  flex: 1;
+  height: 1px;
+  background: currentColor;
+}
+
+@media (max-width: 760px) {
+  .heroBottom {
+    inset: auto var(--page-padding) max(24px, env(safe-area-inset-bottom));
+    flex-wrap: wrap;
+    gap: 16px 3vw;
+    font-size: clamp(13px, 3.6vw, 20px);
   }
-}
-@media (max-width: 380px) {
+
+  .wordmark { flex-basis: 100%; font-size: 16vw; }
+  .index { font-size: 12px; }
 }

@@ -1,3 +1,4 @@
+import ArtReveal from "./art-reveal";
 import { getLocale } from "@/lib/i18n/server";
 import ActionLink from "./action-link";
 import s from "./partnership.module.css";
@@ -38,16 +39,33 @@ const copy = {
   },
 };
 
+// Lamp centres in the three original panorama crops.
+const scenes = [
+  { width: 557, lamps: [[149, 134], [433, 136], [516, 138]] },
+  { width: 538, lamps: [[35, 140], [180, 141], [324, 141], [390, 141], [459, 142]] },
+  { width: 577, lamps: [[89, 143], [242, 142], [430, 143]] },
+];
+
 export default async function Partnership() {
   const content = copy[await getLocale()];
   return (
     <section id="partnership" className={s.section} aria-labelledby="partnership-title">
       <h2 id="partnership-title">{content.title}</h2>
       <ul className={s.terms}>
-        {content.terms.map(([title, details]) => (
+        {content.terms.map(([title, details], index) => (
           <li key={title}>
-            <h3>{title}</h3>
-            <p>{details}</p>
+            <ArtReveal className={s.scene}>
+              <svg viewBox={`0 0 ${scenes[index].width} 396`}>
+                {scenes[index].lamps.map(([x, y], lamp) => (
+                  <path key={x} d={`M${x-6} ${y}h12l39 111h-90Z`}
+                    style={{ animationDelay: `${lamp * 110 + 320}ms` }} />
+                ))}
+              </svg>
+            </ArtReveal>
+            <div className={s.copy}>
+              <h3>{title}</h3>
+              <p>{details}</p>
+            </div>
           </li>
         ))}
       </ul>

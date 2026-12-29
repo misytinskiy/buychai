@@ -1,4 +1,4 @@
-:root { --background: #e3f2af; --ink: #3c3c31; --page-padding: 4vw; }
+:root { --background: #f1f8ea; --brand: #e3f2af; --ink: #3c3c31; --page-padding: 4vw; }
 @media (max-width: 760px) { :root { --page-padding: 5vw; } }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--background); color: var(--ink); font-family: var(--font-raleway), sans-serif; -webkit-font-smoothing: antialiased; }

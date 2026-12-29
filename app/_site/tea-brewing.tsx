@@ -1,7 +1,7 @@
 'use client';
 
 import Image from 'next/image';
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { useTranslation } from '@/lib/i18n/client';
 import type { Tea } from './teas';
 import s from './tea-brewing.module.css';
@@ -26,6 +26,7 @@ export default function TeaBrewing({ tea }: { tea: Tea }) {
 
 function BrewingControls({ tea, isMatcha }: { tea: Tea; isMatcha: boolean }) {
  const { t, locale } = useTranslation();
+ const gramFormat = useMemo(() => new Intl.NumberFormat(locale, { maximumFractionDigits: 1 }), [locale]);
  const [method, setMethod] = useState(0);
  const [volume, setVolume] = useState(isMatcha ? 60 : 300);
  const [remaining, setRemaining] = useState<number | null>(null);
@@ -78,12 +79,11 @@ function BrewingControls({ tea, isMatcha }: { tea: Tea; isMatcha: boolean }) {
      <label htmlFor="brewing-volume">{t('Объём воды')}<output htmlFor="brewing-volume">{volume} {t('мл')}</output></label>
      <div className={s.slider}>
       <input id="brewing-volume" type="range" min={min} max={max} step={1} value={volume} aria-valuetext={`${volume} ${t('мл')}`} onChange={event => { setVolume(Number(event.target.value)); reset(); }} />
-      <span className={s.thumb} aria-hidden="true" style={{ left: `${(volume - min) / (max - min) * 100}%` }} />
      </div>
      <div className={s.bounds} aria-hidden="true"><span>{min}</span><span>{max}</span></div>
     </div>
     <dl className={s.metrics}>
-     <div><dd>{new Intl.NumberFormat(locale, { maximumFractionDigits: 1 }).format(grams)} <small>{t('г')}</small></dd><dt>{t(isMatcha ? 'Матча' : 'Листья')}</dt></div>
+     <div><dd>{gramFormat.format(grams)} <small>{t('г')}</small></dd><dt>{t(isMatcha ? 'Матча' : 'Листья')}</dt></div>
      <div><dd>{temperature}<small> °C</small></dd><dt>{t('Температура')}</dt></div>
      <div><dd>{seconds >= 60 ? seconds / 60 : seconds} <small>{t(seconds >= 60 ? 'мин' : 'сек')}</small></dd><dt>{t(isMatcha ? 'Взбивание' : gongfu ? 'Первый пролив' : 'Заваривание')}</dt></div>
     </dl>

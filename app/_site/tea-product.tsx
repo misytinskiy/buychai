@@ -7,7 +7,7 @@ import SmoothScroll from "../components/smooth-scroll";
 import TeaRelated from "./tea-related";
 import TeaBrewing from "./tea-brewing";
 import TeaFooter from "./tea-footer";
-import TeaFlavorProfile from "./tea-flavor-profile";
+import { teaCharacters } from "./tea-character";
 import { brewedPreview } from "./brewed-preview";
 import ProductImage from "./product-image";
 import Link from "next/link";
@@ -46,7 +46,7 @@ function ProductDetail({ title, children }: { title: string; children: ReactNode
 export default function TeaProduct({ tea: sourceTea, related = [] }: { tea: Tea; related?: Tea[] }) {
  const {t:translate,locale}=useTranslation();
 
-  const tea = { ...sourceTea, name: translate(sourceTea.name), description: translate(sourceTea.description), brewing: translate(sourceTea.brewing), region: translate(sourceTea.region), harvest: translate(sourceTea.harvest), note: translate(sourceTea.note) };
+  const tea = { ...sourceTea, name: translate(sourceTea.name), description: translate(sourceTea.description), region: translate(sourceTea.region), harvest: translate(sourceTea.harvest), note: translate(sourceTea.note) };
   const [weight, setWeight] = useState<number | null>(tea.retail_weights[0] ?? null);
   const [quantity, setQuantity] = useState(1);
   const [photoIndex, setPhotoIndex] = useState(0);
@@ -59,33 +59,37 @@ export default function TeaProduct({ tea: sourceTea, related = [] }: { tea: Tea;
   ].filter((src): src is string => !!src))];
   const photo = photos[photoIndex] ?? null;
   const intro = tea.description.split(/(?<=[.!?])\s+/)[0] || tea.note;
-  const brewing = tea.brewing
-    ? (tea.brewing_basis === "type_reference" ? translate("Базовая рекомендация для этого вида чая.") + " " : "") + tea.brewing
-    : translate("Рекомендации для этой партии уточняются. Напишите нам — поможем с приготовлением.");
+  const flavors = sourceTea.flavors.filter(value => value.trim());
+  const notes = flavors.length ? flavors : teaCharacters(sourceTea);
   const facts = [
     { label: "Оригинальное название", value: tea.original_name },
-    { label: "Происхождение", value: tea.region },
+    { label: accessory ? "Происхождение" : "Регион", value: tea.region },
     { label: "Урожай", value: tea.harvest },
   ].filter(fact => fact.value);
+  const origin = facts.length > 0 && <dl>{facts.map(fact => <div key={fact.label}>
+    <dt>{translate(fact.label)}</dt><dd>{fact.value}</dd>
+  </div>)}</dl>;
   const price = formatPrice(tea, locale) ?? translate("Стоимость по запросу");
 
   return <SmoothScroll><div id="design-two-top" className={s.page} lang={locale}>
     <InnerHeader current="catalog" />
     <main>
-      <nav className={s.breadcrumb} aria-label={translate("Хлебные крошки")}><Link href="/">{translate("Главная")}</Link><span>/</span><Link href="/catalog">{translate("Каталог")}</Link><span>/</span><span aria-current="page">{translate(tea.name)}</span></nav>
       <div className={s.composition}>
-        <div className={s.gallery}>
-          <div className={s.photo} data-cutout={isCutout(photo)}>
-            <ProductImage src={photo} name={tea.name} sizes="(max-width: 760px) 90vw, 45vw" preload={photoIndex === 0} />
+        <div className={s.mediaColumn}>
+          <nav className={s.breadcrumb} aria-label={translate("Хлебные крошки")}><Link href="/">{translate("Главная")}</Link><span>/</span><Link href="/catalog">{translate("Каталог")}</Link><span>/</span><span aria-current="page">{translate(tea.name)}</span></nav>
+          <div className={s.gallery}>
+            <div className={s.photo} data-cutout={isCutout(photo)}>
+              <ProductImage src={photo} name={tea.name} sizes="(max-width: 760px) 90vw, 45vw" preload={photoIndex === 0} />
+            </div>
+            {photos.length > 1 && <div className={s.thumbs}>
+              {photos.map((src, index) => (
+                <button data-cutout={isCutout(src)} key={src} type="button" aria-pressed={index === photoIndex}
+                  aria-label={`${tea.name} · ${index + 1} / ${photos.length}`} onClick={() => setPhotoIndex(index)}>
+                  <ProductImage src={src} name="" sizes="(max-width: 760px) 21vw, 11vw" />
+                </button>
+              ))}
+            </div>}
           </div>
-          {photos.length > 1 && <div className={s.thumbs}>
-            {photos.map((src, index) => (
-              <button data-cutout={isCutout(src)} key={src} type="button" aria-pressed={index === photoIndex}
-                aria-label={`${tea.name} · ${index + 1} / ${photos.length}`} onClick={() => setPhotoIndex(index)}>
-                <ProductImage src={src} name="" sizes="(max-width: 760px) 21vw, 11vw" />
-              </button>
-            ))}
-          </div>}
         </div>
         <section className={s.purchase} aria-labelledby="product-title">
           <div>
@@ -106,21 +110,26 @@ export default function TeaProduct({ tea: sourceTea, related = [] }: { tea: Tea;
           <div id="tea-information" className={s.information}>
             <ProductDetail title={translate(accessory ? "О товаре" : "О чае")}>
               <p>{tea.description}</p>
-              {facts.length > 0 && <dl>{facts.map(fact => <div key={fact.label}>
-                <dt>{translate(fact.label)}</dt><dd>{fact.value}</dd>
-              </div>)}</dl>}
+              {accessory && origin}
             </ProductDetail>
-            {!accessory && <ProductDetail title={translate("Как заваривать")}>
-              <p>{brewing}</p>
-            </ProductDetail>}
-            <ProductDetail title={translate("Доставка и оплата")}>
-              <p>{translate("Напишите нам, чтобы уточнить наличие, стоимость и варианты доставки в ваш город.")}</p>
-              <Link href="/contacts">{translate("Контакты")} ↗</Link>
-            </ProductDetail>
+            {accessory ? (
+              <ProductDetail title={translate("Доставка и оплата")}>
+                <p>{translate("Напишите нам, чтобы уточнить наличие, стоимость и варианты доставки в ваш город.")}</p>
+                <Link href="/contacts">{translate("Контакты")} ↗</Link>
+              </ProductDetail>
+            ) : <>
+              <ProductDetail title={translate("Вкус и аромат")}>
+                <p>{notes.map(note => translate(note)).join(" · ")}</p>
+                {flavors.length > 0 && tea.note && !notes.includes(sourceTea.note) && <p>{tea.note}</p>}
+              </ProductDetail>
+              <ProductDetail title={translate("Происхождение")}>
+                {origin}
+                {!tea.region && <Link href="/contacts">{translate("Уточнить происхождение партии")} ↗</Link>}
+              </ProductDetail>
+            </>}
           </div>
         </section>
       </div>
-      {/* <TeaFlavorProfile tea={sourceTea} />  */}
       {!accessory && <TeaBrewing tea={sourceTea} />}
       <TeaRelated teas={related.slice(0, 3)} />
     </main>

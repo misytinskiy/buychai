@@ -1,4 +1,4 @@
-.section { padding: 65px var(--page-padding) 100px; color: #302a21; background: var(--background); }
+.section { padding: 65px var(--page-padding) 100px; color: var(--ink); background: var(--background); }
 .top { display: flex; align-items: center; gap: 35px; margin-bottom: 35px; font: 600 clamp(11px, 1.1vw, 18px)/1.4 var(--font-source-code), monospace; text-transform: uppercase; }
 .top > span { flex-shrink: 0; }
 .top i { height: 1px; background: currentColor; flex: 1; }
